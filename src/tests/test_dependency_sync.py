@@ -3151,6 +3151,32 @@ _PIP_CONNECTION_FAILURE = (
     "HTTPSConnection object at 0x104>: Failed to establish a new connection: [Errno 8] "
     "nodename nor servname provided, or not known')': /simple/mlx/\n" + _PIP_NO_MLX_DISTRIBUTION
 )
+# A dependency whose capped range has no wheel: pip reports ResolutionImpossible
+# rather than "No matching distribution found" (CI, 2026-11-27).
+_PIP_CAPPED_DEPENDENCY_WITHOUT_WHEEL = (
+    "ERROR: Cannot install check_models because these package versions have conflicting "
+    "dependencies.\n\n"
+    "The conflict is caused by:\n"
+    "    skylos 5.8.0 depends on tree-sitter<0.27 and >=0.25.2\n"
+    "    skylos 5.7.0 depends on tree-sitter<0.27 and >=0.25.2\n\n"
+    "Additionally, some packages in these conflicts have no matching distributions "
+    "available for your environment:\n"
+    "    tree-sitter\n\n"
+    "To fix this you could try to:\n"
+    "1. loosen the range of package versions you've specified\n\n"
+    "ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/"
+    "dependency-resolution/#dealing-with-dependency-conflicts\n"
+)
+# A conflict among wheels that all exist is a real failure, not a missing wheel.
+_PIP_CONFLICT_AMONG_WHEELS = (
+    "ERROR: Cannot install check_models because these package versions have conflicting "
+    "dependencies.\n\n"
+    "The conflict is caused by:\n"
+    "    skylos 5.8.0 depends on tree-sitter<0.27\n"
+    "    check-models depends on tree-sitter>=0.27\n\n"
+    "ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/"
+    "dependency-resolution/#dealing-with-dependency-conflicts\n"
+)
 _PIP_BUILD_FAILURE = (
     "  error: subprocess-exited-with-error\n"
     "ERROR: Failed to build installable wheels for some pyproject.toml based projects "
@@ -3225,6 +3251,16 @@ def _run_ci_install_step(
         pytest.param(
             "true", 1, _PIP_NO_MLX_DISTRIBUTION, (0, "false"), id="next-missing-dist-skips"
         ),
+        pytest.param(
+            "true",
+            1,
+            _PIP_CAPPED_DEPENDENCY_WITHOUT_WHEEL,
+            (0, "false"),
+            id="next-capped-dependency-without-wheel-skips",
+        ),
+        pytest.param(
+            "true", 1, _PIP_CONFLICT_AMONG_WHEELS, (1, None), id="next-wheel-conflict-fails"
+        ),
         pytest.param("true", 1, _PIP_BUILD_FAILURE, (1, None), id="next-build-failure-fails"),
         pytest.param(
             "true", 1, _PIP_CERTIFICATE_FAILURE, (1, None), id="next-certificate-failure-fails"
@@ -3264,7 +3300,8 @@ def test_ci_install_step_skips_only_a_missing_distribution_on_the_next_python_la
         assert outputs == f"available={available}\n"
         assert npm_ran is (available == "true")
     if available == "false":
-        assert "No wheel for Python 3.15.0 yet: mlx>=0.32.3." in result.stdout
+        named = "tree-sitter" if "ResolutionImpossible" in pip_output else "mlx>=0.32.3"
+        assert f"No wheel for Python 3.15.0 yet: {named}." in result.stdout
     pip_installs = [line for line in calls.splitlines() if "src/.[dev]" in line]
     assert len(pip_installs) == 1
     # Only the next-Python lane refuses sdists, so it never compiles libraries.

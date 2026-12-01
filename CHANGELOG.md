@@ -2025,6 +2025,13 @@ Notable changes to this project will be documented in this file.
 
 ### Fixed
 
+- CI: the Python 3.15 lane failed on every main push from 20 November
+  instead of skipping. Skylos 5.5+ caps tree-sitter below 0.27, and the
+  capped range has no 3.15 wheel, so pip reported ResolutionImpossible
+  ("no matching distributions available for your environment") rather
+  than "No matching distribution found". The install step now treats both
+  as a missing wheel and names the package; a conflict among wheels that
+  exist still fails the lane.
 - `tools/hub_precheck.py` (0.17.147) no longer reports a gated repo's
   unreadable files as missing. A listed file the hub will not serve (a 401
   until the repo's terms are accepted, as for `sensenova/SenseNova-Loop-9B`)

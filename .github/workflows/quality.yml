@@ -108,11 +108,15 @@ jobs:
         # The next-Python lane installs wheels only (--only-binary :all:;
         # the local editable project still builds), so it never compiles
         # libraries from sdists. Only that lane may skip, and only when pip
-        # found no wheel for some requirement. Any other install failure (a build, resolver or packaging
-        # error) fails the lane like every other. Pip also ends with "No
-        # matching distribution found" when it could not read the index
-        # (connection, certificate, proxy or HTTP errors), so any sign of
-        # those fails the lane first.
+        # found no wheel for some requirement: "No matching distribution
+        # found" for a direct requirement, or a ResolutionImpossible that
+        # lists packages with "no matching distributions available" (a
+        # dependency whose capped range has no wheel, such as Skylos's
+        # tree-sitter<0.27). Any other install failure (a build, a conflict
+        # among available wheels, a packaging error) fails the lane like
+        # every other. Pip also reports missing distributions when it could
+        # not read the index (connection, certificate, proxy or HTTP
+        # errors), so any sign of those fails the lane first.
         run: |
           set -o pipefail
           if [[ "$NEXT_PYTHON" == "true" && "$(date -u +%F)" < "${NEXT_PYTHON_HOLD_UNTIL:-}" ]]; then
@@ -128,10 +132,16 @@ jobs:
           fi
           if ! pip install "${binary_only[@]}" -e "src/.[dev]" 2>&1 | tee "$pip_log"; then
             index_errors='Retrying \(Retry\(|Could not fetch URL|Max retries exceeded|HTTP error [0-9]{3}|SSLError|certificate verify failed|ssl certificate|ProxyError|NewConnectionError|ConnectTimeoutError|ReadTimeoutError|Connection(Error|ResetError| refused| aborted)|Temporary failure in name resolution|Name or service not known|nodename nor servname|Network is unreachable|not a trusted or secure host'
-            if [[ "$NEXT_PYTHON" != "true" ]] || grep -Eiq "$index_errors" "$pip_log" || ! grep -q "No matching distribution found for" "$pip_log"; then
+            if [[ "$NEXT_PYTHON" != "true" ]] || grep -Eiq "$index_errors" "$pip_log"; then
               exit 1
             fi
-            missing="$(grep -o "No matching distribution found for [^[:space:]]*" "$pip_log" | sed 's/^No matching distribution found for //' | sort -u | paste -sd, -)"
+            missing="$( {
+              grep -o "No matching distribution found for [^[:space:]]*" "$pip_log" | sed 's/^No matching distribution found for //' || true
+              awk '/no matching distributions available for your environment:/ { listed = 1; next } listed && NF == 0 { listed = 0 } listed { print $1 }' "$pip_log"
+            } | sort -u | paste -sd, -)"
+            if [[ -z "$missing" ]]; then
+              exit 1
+            fi
             echo "::warning title=Next Python not installable yet::No wheel for $(python -V) yet: ${missing}. Its static checks are skipped until one is published."
             echo "available=false" >> "$GITHUB_OUTPUT"
             exit 0
