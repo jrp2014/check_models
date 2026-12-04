@@ -98,12 +98,19 @@ section() {
     echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 }
 
-if [[ "$PROBE_RECREATE" == "1" ]] && conda env list | grep -qE "^${PROBE_ENV}\s"; then
+# Read the complete listing first: a conda failure must stop the probe, not look like a missing env.
+env_names="$(conda env list | awk '{print $1}')"
+if ! grep -Fxq -- "$PROBE_ENV" <<< "$env_names"; then
+    create_probe=1
+elif [[ "$PROBE_RECREATE" == "1" ]]; then
     echo "[probe] Removing existing $PROBE_ENV (PROBE_RECREATE=1)..."
     conda env remove -n "$PROBE_ENV" -y >/dev/null
+    create_probe=1
+else
+    create_probe=0
 fi
 
-if ! conda env list | grep -qE "^${PROBE_ENV}\s"; then
+if [[ "$create_probe" == "1" ]]; then
     echo "[probe] Creating $PROBE_ENV with python=${PROBE_PYTHON}.* ..."
     conda create -n "$PROBE_ENV" -y "python=${PROBE_PYTHON}.*" pip >/dev/null
     # Resolve the prefix from conda itself, canonicalise it, and require the

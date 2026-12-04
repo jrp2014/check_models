@@ -2025,6 +2025,9 @@ Notable changes to this project will be documented in this file.
 
 ### Fixed
 
+- The next-Python probe checks the complete conda environment list once,
+  matches names literally, and stops before creating or removing an
+  environment if the listing fails.
 - Suppress Skylos 5.10.0's false XSS warning only on the embedded raster
   preview: the MIME type is allowlisted and both it and the base64 payload
   are HTML-escaped. Remove the suppression when the audit flags it as stale.

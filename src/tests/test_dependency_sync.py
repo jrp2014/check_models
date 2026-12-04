@@ -2135,7 +2135,8 @@ def _run_probe_python_next(
             f"""\
             #!/bin/bash
             case "$1" in
-                env) printf 'base  /opt/conda\\nmlx-vlm-315  /opt/conda/envs/mlx-vlm-315\\n' ;;
+                env) printf 'base  /opt/conda\\nmlx-vlm-315  /opt/conda/envs/mlx-vlm-315\\n'
+                     exit "${{FAKE_ENV_LIST_STATUS:-0}}" ;;
                 run) if [[ "$*" == *sys.executable* ]]; then echo "{fake_py}"; else echo "Python 3.14.9"; fi ;;
                 *) echo "unexpected conda $*" >&2; exit 2 ;;
             esac
@@ -2181,6 +2182,16 @@ def _run_probe_python_next(
 
 def _probe_call_index(calls: list[str], needle: str) -> int:
     return next(i for i, line in enumerate(calls) if needle in line)
+
+
+def test_probe_python_next_stops_on_failed_env_list(tmp_path: Path) -> None:
+    result, calls, _ = _run_probe_python_next(
+        tmp_path, FAKE_ENV_LIST_STATUS="7", PROBE_RECREATE="1"
+    )
+    assert result.returncode == 7
+    assert "Removing existing" not in result.stdout
+    assert "Creating" not in result.stdout
+    assert not calls
 
 
 def test_probe_python_next_builds_mlx_in_a_clone_before_the_pypi_install(tmp_path: Path) -> None:
