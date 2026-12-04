@@ -99,13 +99,14 @@ from importlib.metadata import (
 )
 from importlib.resources import as_file, files
 from importlib.util import find_spec
-from itertools import islice
+from itertools import pairwise
 from pathlib import Path, PurePosixPath
 from shlex import join as shlex_join
 from statistics import median
 from typing import (
     TYPE_CHECKING,
     Any,
+    BinaryIO,
     ClassVar,
     Final,
     Literal,
@@ -3418,7 +3419,7 @@ class TimeoutManager(ContextDecorator):
 
         """
         self.seconds: float = seconds
-        self.timer: signal._HANDLER | None = None
+        self._previous_handler: signal._HANDLER | None = None
 
     def _timeout_handler(
         self,
@@ -3433,7 +3434,7 @@ class TimeoutManager(ContextDecorator):
         if hasattr(signal, "SIGALRM"):
             if self.seconds > 0:
                 try:
-                    self.timer = signal.signal(
+                    self._previous_handler = signal.signal(
                         signal.SIGALRM,
                         self._timeout_handler,
                     )
@@ -3445,14 +3446,12 @@ class TimeoutManager(ContextDecorator):
                         "Timeout disabled - operations may hang indefinitely.",
                         e,
                     )
-                    self.seconds = 0
         elif self.seconds > 0:
             logger.warning(
                 "Timeout functionality requires signal.SIGALRM, "
                 "not available on this platform (e.g., Windows). "
                 "Timeout disabled.",
             )
-            self.seconds = 0
         return self
 
     def __exit__(
@@ -3462,10 +3461,14 @@ class TimeoutManager(ContextDecorator):
         _exc_tb: types.TracebackType | None,
     ) -> None:
         """Exit the timeout context manager and clear the alarm."""
-        # Reset signal handler only if we successfully set it up
-        if hasattr(signal, "SIGALRM") and self.seconds > 0 and self.timer is not None:
+        # Only the main thread can own a handler; another call may share this decorator.
+        if (
+            self._previous_handler is not None
+            and threading.current_thread() is threading.main_thread()
+        ):
             signal.alarm(0)
-            signal.signal(signal.SIGALRM, self.timer)
+            signal.signal(signal.SIGALRM, self._previous_handler)
+            self._previous_handler = None
 
 
 # Logging uses the module-level logger initialized with the other constants.
@@ -7157,7 +7160,7 @@ def _html_status_attrs(row: GalleryRow) -> str:
             _html_attr("data-final-title", row.final_title),
             _html_attr("data-final-description", row.final_description),
             _html_attr("data-final-keywords", row.final_keywords),
-            _html_attr("data-final-answer", row.final_answer),
+            _html_attr("data-final-answer", row.final_answer) if row.final_answer else "",
             _html_class_attr((row.execution, row.usability)),
         )
     )
@@ -8586,7 +8589,9 @@ def _gallery_row(result: PerformanceResult, assessment: ResultAssessment) -> Gal
         final_title=final_title,
         final_description=final_description,
         final_keywords=final_keywords,
-        final_answer=answer if reasoning else "",
+        final_answer=answer
+        if reasoning and not any((final_title, final_description, final_keywords))
+        else "",
     )
 
 
@@ -9497,7 +9502,7 @@ class GalleryRow:
     final_title: str = ""
     final_description: str = ""
     final_keywords: str = ""
-    # The answer after a removed thinking trace; empty when nothing was removed.
+    # Compare fallback when a trace was removed and no parsed fields can be displayed.
     final_answer: str = ""
 
 
@@ -11727,7 +11732,7 @@ function renderComparePanel() {
             });
         } else {
             // A thinking model's readable output starts with its trace, so the
-            // row carries the answer after the trace whenever one was removed.
+            // row carries the answer after the trace when no parsed fields can be shown.
             const pre = document.createElement('pre');
             const article = row.dataset.articleId ? document.getElementById(row.dataset.articleId) : null;
             const evidence = article ? article.querySelector('.model-output-readable') : null;
@@ -12462,15 +12467,10 @@ def get_system_info() -> tuple[str, str | None]:
     return arch, gpu_info
 
 
-def _run_macos_toolchain_command(
-    command: Sequence[str],
-    *,
-    timeout: int = 2,
-    empty_output: str | None = None,
-) -> str | None:
-    """Run a macOS toolchain probe and return stripped stdout on success."""
+def _capture_command_stdout(command: Sequence[str], *, timeout: float) -> str | None:
+    """Return a read-only probe's unstripped UTF-8 stdout, or None on failure."""
     try:
-        result = subprocess.run(  # noqa: S603 - fixed macOS toolchain probes only
+        result = subprocess.run(  # noqa: S603 - read-only git and system probes
             list(command),
             capture_output=True,
             text=True,
@@ -12478,12 +12478,20 @@ def _run_macos_toolchain_command(
             timeout=timeout,
             check=False,
         )
-    except (subprocess.TimeoutExpired, FileNotFoundError, OSError):
+    except (OSError, subprocess.SubprocessError, UnicodeDecodeError):
         return None
-    if result.returncode != 0:
-        return None
-    output = result.stdout.strip()
-    return output or empty_output
+    return result.stdout if result.returncode == 0 else None
+
+
+def _run_macos_toolchain_command(
+    command: Sequence[str],
+    *,
+    timeout: int = 2,
+    empty_output: str | None = None,
+) -> str | None:
+    """Run a macOS toolchain probe and return stripped stdout on success."""
+    output = _capture_command_stdout(command, timeout=timeout)
+    return (output.strip() or empty_output) if output is not None else None
 
 
 @lru_cache(maxsize=1)
@@ -16367,6 +16375,17 @@ def _close_stream(stream: object, *, pending: BaseException | None, token_seen: 
         pending.add_note(f"Upstream stream cleanup also failed: {cleanup_err!r}")
 
 
+def _echo_stream_chunk(chunk: GenerationResult, next_flush: float) -> float:
+    """Capture every chunk, but don't flush the terminal for every decoded token."""
+    if chunk.text and not getattr(chunk, "text_already_printed", False):
+        sys.stdout.write(chunk.text)
+        now = time.monotonic()
+        if now >= next_flush or "\n" in chunk.text:
+            sys.stdout.flush()
+            return now + 0.05
+    return next_flush
+
+
 def _generate_with_repetition_guard(
     model: nn.Module,
     processor: ProcessorLike | PreTrainedTokenizer,
@@ -16414,6 +16433,7 @@ def _generate_with_repetition_guard(
     aborted = False
     token_seen = False
     chunk_count = 0
+    next_flush = -math.inf
     stream: Iterator[GenerationResult] | None = None
     pending: BaseException | None = None
     try:
@@ -16439,9 +16459,7 @@ def _generate_with_repetition_guard(
                 observations.observe_text(chunk.text)
             pieces.append(chunk.text)
             tail = (tail + chunk.text)[-_REPETITION_ABORT_TAIL_CHARS:]
-            if chunk.text and not getattr(chunk, "text_already_printed", False):
-                sys.stdout.write(chunk.text)
-                sys.stdout.flush()
+            next_flush = _echo_stream_chunk(chunk, next_flush)
             chunk_count += 1
             if _stream_tail_repeats(tail, chunk, chunk_count):
                 aborted = True
@@ -16962,6 +16980,7 @@ def _build_exception_process_result(
 
 _TELEMETRY_CPU_SPEED_RE: Final[re.Pattern[str]] = re.compile(r"CPU_Speed_Limit\s*=\s*(\d+)")
 _TELEMETRY_SAMPLE_INTERVAL_S: Final[float] = 2.0
+_PMSET_TIMEOUT_S: Final[int] = 3
 # Snapshot mode takes one probe before load and one after cleanup.
 _TELEMETRY_SNAPSHOT_PROBES: Final[int] = 2
 # kern.memorystatus_vm_pressure_level: 1 = normal, 2 = warning, 4 = critical.
@@ -16976,7 +16995,9 @@ def _sample_thermal_cpu_speed_limit_pct() -> float | None:
     On Apple Silicon, nominal thermals report "No CPU power status has been
     recorded" instead of a CPU_Speed_Limit line; that means unthrottled.
     """
-    output = _run_macos_toolchain_command(("/usr/bin/pmset", "-g", "therm"), timeout=3)
+    output = _run_macos_toolchain_command(
+        ("/usr/bin/pmset", "-g", "therm"), timeout=_PMSET_TIMEOUT_S
+    )
     if output is None:
         return None
     match = _TELEMETRY_CPU_SPEED_RE.search(output)
@@ -16987,18 +17008,39 @@ def _sample_thermal_cpu_speed_limit_pct() -> float | None:
     return None
 
 
-def _sample_memory_pressure_level() -> int | None:
-    """Read kern.memorystatus_vm_pressure_level (1 normal, 2 warning, 4 critical)."""
-    output = _run_macos_toolchain_command(
-        ("/usr/sbin/sysctl", "-n", "kern.memorystatus_vm_pressure_level"),
-        timeout=3,
-    )
-    if output is None:
+@functools.cache
+def _memory_pressure_reader() -> Callable[[], int | None] | None:
+    """Bind the read-only macOS sysctl once; never cache the reading itself."""
+    if sys.platform != "darwin":
         return None
     try:
-        return int(output)
-    except ValueError:
+        sysctl = ctypes.CDLL("/usr/lib/libSystem.B.dylib").sysctlbyname
+    except (AttributeError, OSError):
         return None
+    sysctl.argtypes = [
+        ctypes.c_char_p,
+        ctypes.c_void_p,
+        ctypes.POINTER(ctypes.c_size_t),
+        ctypes.c_void_p,
+        ctypes.c_size_t,
+    ]
+    sysctl.restype = ctypes.c_int
+
+    def read() -> int | None:
+        value = ctypes.c_int()
+        size = ctypes.c_size_t(ctypes.sizeof(value))
+        status = sysctl(
+            b"kern.memorystatus_vm_pressure_level", ctypes.byref(value), ctypes.byref(size), None, 0
+        )
+        return value.value if status == 0 and size.value == ctypes.sizeof(value) else None
+
+    return read
+
+
+def _sample_memory_pressure_level() -> int | None:
+    """Read kern.memorystatus_vm_pressure_level (1 normal, 2 warning, 4 critical)."""
+    reader = _memory_pressure_reader()
+    return None if reader is None else reader()
 
 
 _POWER_SOURCE_RE: Final[re.Pattern[str]] = re.compile(r"Now drawing from '([^']+)'")
@@ -17007,15 +17049,21 @@ _WALL_CLOCK_GAP_THRESHOLD_S: Final[float] = 5.0
 _PMSET_LOW_POWER_MODE: Final[int] = 1
 
 
-def _sample_power_state() -> tuple[str | None, int | None]:
+def _sample_power_state(stop: threading.Event | None = None) -> tuple[str | None, int | None]:
     """Read the power source ("ac" / "battery") and pmset power mode (0 automatic, 1 low)."""
     source: str | None = None
-    battery = _run_macos_toolchain_command(("/usr/bin/pmset", "-g", "batt"), timeout=3)
+    if stop is not None and stop.is_set():
+        return None, None
+    battery = _run_macos_toolchain_command(
+        ("/usr/bin/pmset", "-g", "batt"), timeout=_PMSET_TIMEOUT_S
+    )
     if battery is not None and (match := _POWER_SOURCE_RE.search(battery)):
         drawing = match.group(1).lower()
         source = "battery" if "battery" in drawing else "ac" if "ac" in drawing else None
     mode: int | None = None
-    settings = _run_macos_toolchain_command(("/usr/bin/pmset", "-g"), timeout=3)
+    if stop is not None and stop.is_set():
+        return source, None
+    settings = _run_macos_toolchain_command(("/usr/bin/pmset", "-g"), timeout=_PMSET_TIMEOUT_S)
     if settings is not None and (match := _POWER_MODE_RE.search(settings)):
         mode = int(match.group(1))
     return source, mode
@@ -17236,7 +17284,7 @@ def _telemetry_wall_clock_gap(telemetry: Mapping[str, object] | None) -> float |
 class _SystemTelemetrySampler:
     """Opt-in continuous sampler for thermal and memory-pressure state.
 
-    Each tick shells out to `pmset -g therm` and `sysctl` (sudo-free reads).
+    Each tick shells out to pmset for CPU limit, power source and power mode.
     Because those subprocesses run while inference is being timed, continuous
     mode is opt-in; the default is a before/after snapshot pair taken outside
     the timed sections.
@@ -17247,6 +17295,7 @@ class _SystemTelemetrySampler:
         self._stop_event = threading.Event()
         self._thread: threading.Thread | None = None
         self._probes: list[_TelemetryProbe] = []
+        self._probes_lock = threading.Lock()
 
     def start(self) -> None:
         """Begin sampling until stop() is called."""
@@ -17258,34 +17307,31 @@ class _SystemTelemetrySampler:
         self._thread.start()
 
     def stop(self) -> None:
-        """Stop sampling and join; the timeout outlasts both 3s probe caps."""
+        """Allow one in-flight pmset call to time out, with a margin for cleanup."""
         self._stop_event.set()
         if self._thread is not None:
-            self._thread.join(timeout=self._interval_s + 7.0)
-            self._thread = None
+            self._thread.join(timeout=_PMSET_TIMEOUT_S + 1.0)
+            if not self._thread.is_alive():
+                self._thread = None
 
     def _run(self) -> None:
         while not self._stop_event.is_set():
             cpu_limit = _sample_thermal_cpu_speed_limit_pct()
-            if self._stop_event.is_set():
-                self._probes.append(_TelemetryProbe(cpu_limit, None))
-                return
-            source, mode = _sample_power_state()
-            self._probes.append(
-                _TelemetryProbe(
-                    cpu_limit,
-                    _sample_memory_pressure_level(),
-                    source,
-                    mode,
-                    _sample_thermal_state(),
-                )
-            )
+            source, mode = _sample_power_state(self._stop_event)
+            pressure = thermal = None
+            if not self._stop_event.is_set():
+                pressure = _sample_memory_pressure_level()
+                thermal = _sample_thermal_state()
+            with self._probes_lock:
+                self._probes.append(_TelemetryProbe(cpu_limit, pressure, source, mode, thermal))
             self._stop_event.wait(self._interval_s)
 
     def snapshot(self) -> SystemTelemetryRecord:
         """Aggregate captured probes; zero sample counts stay visible."""
+        with self._probes_lock:
+            probes = tuple(self._probes)
         return _system_telemetry_record_from_probes(
-            self._probes,
+            probes,
             mode="continuous",
             interval_s=self._interval_s,
         )
@@ -17766,6 +17812,22 @@ def _isolated_params_from_spec(spec: Mapping[str, JsonLike]) -> ProcessImagePara
     return _dataclass_from_json(ProcessImageParams, payload)
 
 
+def _wait_for_isolated_worker(command: list[str], *, stderr: int, timeout: float) -> int:
+    """Wait for a private worker process group; stop its helpers too on timeout or interrupt."""
+    with subprocess.Popen(  # noqa: S603 - this interpreter, this script, a temp spec
+        command, stderr=stderr, start_new_session=True
+    ) as worker:
+        try:
+            return worker.wait(timeout=timeout)
+        except BaseException:
+            # Its unreaped PID is the private process group ID, never the parent's group.
+            if worker.returncode is None:
+                with suppress(ProcessLookupError):
+                    os.killpg(worker.pid, signal.SIGKILL)
+                worker.wait()  # Also reap on KeyboardInterrupt, when Popen.__exit__ may not.
+            raise
+
+
 def _run_model_isolated(args: argparse.Namespace, params: ProcessImageParams) -> PerformanceResult:
     """Run one model in a fresh child interpreter and return its PerformanceResult.
 
@@ -17791,23 +17853,16 @@ def _run_model_isolated(args: argparse.Namespace, params: ProcessImageParams) ->
         ]
         logger.debug("Isolated worker: %s", shlex_join(command))
         start = time.perf_counter()
-        _write_text_file(stderr_path, "")
         timed_out = False
         returncode = 0
-        with stderr_path.open("a", encoding="utf-8") as stderr_file:
+        fd = _open_regular_file(stderr_path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        with os.fdopen(fd, "wb") as stderr_file:
             try:
-                completed = subprocess.run(  # noqa: S603 - this interpreter, this script, a temp spec
-                    command,
-                    check=False,
-                    stdout=None,
-                    stderr=stderr_file,
-                    timeout=deadline_s,
+                returncode = _wait_for_isolated_worker(
+                    command, stderr=stderr_file.fileno(), timeout=deadline_s
                 )
             except subprocess.TimeoutExpired:
-                # subprocess.run has already killed the child; classify below.
                 timed_out = True
-            else:
-                returncode = completed.returncode
         stderr_text = _read_text_tail(stderr_path, _ISOLATED_STDERR_TAIL_CHARS)
         if stderr_text.strip():
             logger.debug("[isolated worker stderr] %s\n%s", params.model_identifier, stderr_text)
@@ -17877,12 +17932,19 @@ def _isolated_failure_result(
 
 
 def _read_text_tail(path: Path, max_chars: int) -> str:
-    """Return up to the last ``max_chars`` of a regular text file, or '' when absent."""
-    try:
-        text = _read_text_file(path)
-    except (OSError, ValueError):
+    """Read only the UTF-8 suffix of a regular file, even when worker output is huge."""
+    if max_chars <= 0:
         return ""
-    return text[-max_chars:]
+    byte_limit = 4 * max_chars  # A UTF-8 code point occupies at most four bytes.
+    try:
+        fd = _open_regular_file(path, os.O_RDONLY | os.O_NONBLOCK)
+        with os.fdopen(fd, "rb") as handle:
+            size = handle.seek(0, os.SEEK_END)
+            handle.seek(max(0, size - byte_limit))
+            data = handle.read(byte_limit)
+    except OSError:
+        return ""
+    return data.decode("utf-8", errors="replace")[-max_chars:]
 
 
 def _run_isolated_worker(spec_path: Path) -> int:
@@ -17905,7 +17967,7 @@ def _run_isolated_worker(spec_path: Path) -> int:
 
     def _record_phase(phase: str) -> None:
         try:
-            _write_text_file(phase_path, phase)
+            _replace_text_file(phase_path, phase)
         except OSError:
             logger.debug("Unable to record worker phase %s", phase, exc_info=True)
 
@@ -22001,21 +22063,9 @@ def _run_git_capture(args: Sequence[str], cwd: Path) -> str | None:
     git = shutil.which("git")
     if git is None:
         return None
-    try:
-        completed = subprocess.run(  # noqa: S603 - fixed git binary, read-only subcommands
-            [git, *args],
-            cwd=cwd,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            check=False,
-            timeout=_COMPARISON_GIT_TIMEOUT_SECONDS,
-        )
-    except (OSError, subprocess.SubprocessError):
-        return None
-    if completed.returncode != 0:
-        return None
-    return completed.stdout
+    return _capture_command_stdout(
+        [git, "-C", str(cwd), *args], timeout=_COMPARISON_GIT_TIMEOUT_SECONDS
+    )
 
 
 def _git_tracked_relpath(path: Path) -> tuple[Path, str] | None:
@@ -22376,38 +22426,64 @@ def _history_band_tps_sample(facts: object) -> float | None:
     return None
 
 
-def _read_history_records(
-    history_path: Path | None, *, exclude_last: bool
-) -> tuple[object, ...] | None:
-    """Decode each retained history line once, oldest first, for every history reader.
+def _history_rows(stream: BinaryIO) -> Iterator[object]:
+    """One value per nonempty JSONL row; drain a bad/oversized row as one unknown."""
+    limit = safe_io.MAX_SAFE_TEXT_FILE_BYTES
+    while line := stream.readline(limit + 1):
+        if len(line) > limit and not line.endswith(b"\n"):
+            while line and not line.endswith(b"\n"):
+                line = stream.readline(safe_io.SAFE_TEXT_FILE_READ_CHUNK_BYTES)
+            yield None
+        elif line not in (b"\n", b"\r\n"):
+            try:
+                yield json.loads(line.decode("utf-8"))
+            except (ValueError, RecursionError):
+                yield None
 
-    A line that is not JSON stays in place as ``None`` (as a JSON ``null``
-    line would), so readers can count it as unreadable rather than lose it.
-    ``exclude_last`` drops the record just appended for the current run so it
-    cannot vouch for itself; callers pass it only after a confirmed append.
-    None when there is no history file or it cannot be read.
-    """
-    if history_path is None or not history_path.is_file():
-        return None
-    try:
-        rows = [line for line in _read_text_file(history_path).splitlines() if line]
-    except OSError:
-        return None
-    if exclude_last and rows:
-        rows = rows[:-1]
-    records: list[object] = []
-    for line in rows:
+
+class _HistoryEvidence(NamedTuple):
+    recent_runs: tuple[dict[str, Any], ...]
+    version_count: tuple[int, int] | None
+
+
+def _read_history_records(
+    history_path: Path | None,
+    *,
+    exclude_last: bool,
+    fingerprint: str | None,
+    mlx_version: str | None,
+) -> _HistoryEvidence:
+    """Count versions across the file but retain only the last matching throughput window."""
+    recent: deque[dict[str, Any]] = deque(maxlen=_COMPARISON_HISTORY_WINDOW)
+    count = unread = 0
+    if history_path is not None:
         try:
-            records.append(json.loads(line))
-        except json.JSONDecodeError:
-            records.append(None)
-    return tuple(records)
+            fd = _open_regular_file(history_path, os.O_RDONLY | os.O_NONBLOCK)
+            with os.fdopen(fd, "rb") as stream:
+                rows = _history_rows(stream)
+                # A confirmed append is the current run: never let it vouch for itself.
+                for row in (before for before, _ in pairwise(rows)) if exclude_last else rows:
+                    versions = row.get("library_versions") if isinstance(row, dict) else None
+                    version = versions.get("mlx") if isinstance(versions, dict) else None
+                    unread += not isinstance(version, str)
+                    count += version == mlx_version
+                    if (
+                        isinstance(row, dict)
+                        and row.get("_type") == "run"
+                        and (not fingerprint or row.get("comparison_fingerprint") == fingerprint)
+                    ):
+                        recent.append(row)
+            return _HistoryEvidence(
+                tuple(recent), (count, unread) if mlx_version is not None else None
+            )
+        except OSError:
+            pass  # A failed read is unavailable history, not a partial count.
+    return _HistoryEvidence((), None)
 
 
 def _history_tps_bands(
-    history: Sequence[object] | None,
+    runs: Sequence[dict[str, Any]],
     *,
-    fingerprint: str | None,
     current_revisions: Mapping[str, str | None] | None = None,
     current_settings: Mapping[str, str | None] | None = None,
 ) -> tuple[dict[str, tuple[float, float, int]], int]:
@@ -22421,22 +22497,9 @@ def _history_tps_bands(
     the median. A model's samples must also come from the revision now under
     test when ``current_revisions`` names one, and from the same effective
     per-model generation settings when ``current_settings`` carries their
-    canonical form (see ``_canonical_generation_settings``). ``history`` comes
+    canonical form (see ``_canonical_generation_settings``). ``runs`` comes
     from ``_read_history_records``.
     """
-    if history is None:
-        return {}, 0
-    # Newest first, stopping at the window: older records are never examined.
-    # Rows without a matching fingerprint cannot be shown to be the same
-    # workload; a band must only be built from runs known to match.
-    matching = (
-        record
-        for record in reversed(history)
-        if isinstance(record, dict)
-        and record.get("_type") == "run"
-        and (not fingerprint or record.get("comparison_fingerprint") == fingerprint)
-    )
-    runs = list(islice(matching, _COMPARISON_HISTORY_WINDOW))
     samples: dict[str, list[float]] = {}
     for record in runs:
         model_results = record.get("model_results")
@@ -22466,42 +22529,6 @@ def _history_tps_bands(
         high = max(q3 + 1.5 * iqr, median * (1.0 + _COMPARISON_TPS_BAND_MIN_HALF_WIDTH))
         bands[model] = (max(low, 0.0), high, len(values))
     return bands, len(runs)
-
-
-def _earlier_runs_on_version(
-    history: Sequence[object] | None, package: str, version: str | None
-) -> tuple[int, int] | None:
-    """Count earlier retained runs whose recorded ``package`` version equals ``version``.
-
-    Reads every record in the history, whatever its prompt or image: the
-    count is about the installed build, not the workload. Returns the count
-    and how many records could not be read or name no ``package`` version,
-    so a zero is not mistaken for complete coverage. None when the version
-    or the history is unavailable.
-    """
-    if version is None or history is None:
-        return None
-    count = unread = 0
-    for record in history:
-        versions = record.get("library_versions") if isinstance(record, dict) else None
-        recorded = versions.get(package) if isinstance(versions, dict) else None
-        if not isinstance(recorded, str):
-            unread += 1
-        count += recorded == version
-    return count, unread
-
-
-def _mlx_version_history_fields(
-    history: Sequence[object] | None, current_metadata: JsonlMetadataRecord | None
-) -> dict[str, Any]:
-    """RunComparison's mlx version, earlier same-version count and unread records."""
-    version = _metadata_library_version(current_metadata, "mlx")
-    counted = _earlier_runs_on_version(history, "mlx", version)
-    return {
-        "mlx_version": version,
-        "earlier_runs_on_mlx_version": None if counted is None else counted[0],
-        "mlx_version_history_unread": 0 if counted is None else counted[1],
-    }
 
 
 def _current_model_revisions(
@@ -23213,10 +23240,15 @@ def compare_run_results(
     baseline_by = {record["model"]: record for record in baseline.results}
     shared = [model for model in current_by if model in baseline_by]
     # One read serves both history uses; each keeps its own selection rule.
-    history = _read_history_records(history_path, exclude_last=history_excludes_current)
-    bands, history_runs = _history_tps_bands(
-        history,
+    mlx_version = _metadata_library_version(current_metadata, "mlx")
+    history = _read_history_records(
+        history_path,
+        exclude_last=history_excludes_current,
         fingerprint=comparison_fingerprint,
+        mlx_version=mlx_version,
+    )
+    bands, history_runs = _history_tps_bands(
+        history.recent_runs,
         current_revisions=_current_model_revisions(current),
         current_settings=_current_model_settings(current),
     )
@@ -23274,7 +23306,9 @@ def compare_run_results(
         throughput_flags=tuple(flags),
         memory_changes=tuple(memory),
         history_runs_used=history_runs,
-        **_mlx_version_history_fields(history, current_metadata),
+        mlx_version=mlx_version,
+        earlier_runs_on_mlx_version=history.version_count[0] if history.version_count else None,
+        mlx_version_history_unread=history.version_count[1] if history.version_count else 0,
         baseline_execution_mode=str(baseline.metadata.get("execution_mode", "in_process")),
         current_execution_mode=current_execution_mode,
         baseline_hardware=baseline_hardware,
@@ -23795,7 +23829,6 @@ _COMPARISON_FIELD_READERS: Final[Mapping[object, Callable[[JsonLike], object]]] 
 }
 
 
-# Reflection runs once per plain record class, not once per retained record.
 _COMPARISON_RECORD_FIELDS: dict[
     type, tuple[tuple[str, Callable[[JsonLike], object], object], ...]
 ] = {}
@@ -23885,8 +23918,8 @@ def _run_comparison_from_json(value: dict[str, JsonLike]) -> RunComparison:
         current_hardware=_comparison_opt_str(hardware.get("current")),
         comparability=comparability,
         compared_models=_comparison_req_int(value.get("compared_models", 0)),
-        models_added=_comparison_str_items(value.get("models_added") or []),
-        models_removed=_comparison_str_items(value.get("models_removed") or []),
+        models_added=_comparison_opt_str_items(value.get("models_added")),
+        models_removed=_comparison_opt_str_items(value.get("models_removed")),
         changes=tuple(
             _model_change_from_json(row) for row in _comparison_rows(value.get("changes"))
         ),
@@ -23908,8 +23941,8 @@ def _run_comparison_from_json(value: dict[str, JsonLike]) -> RunComparison:
         mlx_version=_comparison_opt_str(value.get("mlx_version")),
         earlier_runs_on_mlx_version=_comparison_opt_int(value.get("earlier_runs_on_mlx_version")),
         mlx_version_history_unread=_comparison_req_int(value.get("mlx_version_history_unread", 0)),
-        unverified_facts=_comparison_str_items(value.get("unverified_facts") or []),
-        incomparable_reasons=_comparison_str_items(value.get("incomparable_reasons") or []),
+        unverified_facts=_comparison_opt_str_items(value.get("unverified_facts")),
+        incomparable_reasons=_comparison_opt_str_items(value.get("incomparable_reasons")),
         models_removed_status=tuple(
             (model, _comparison_req_str(status))
             for model, status in _comparison_mapping(value.get("models_removed_status")).items()
@@ -23917,7 +23950,7 @@ def _run_comparison_from_json(value: dict[str, JsonLike]) -> RunComparison:
         crash_continuity=_comparison_records_from_json(
             CrashContinuity, value.get("crash_continuity")
         ),
-        harness_versions=_comparison_str_items(value.get("harness_versions") or []),
+        harness_versions=_comparison_opt_str_items(value.get("harness_versions")),
         architecture_commits=_comparison_records_from_json(
             ArchitectureCommits, value.get("architecture_commits")
         ),
@@ -23934,8 +23967,8 @@ def _run_comparison_from_json(value: dict[str, JsonLike]) -> RunComparison:
             for entry in _comparison_rows(value.get("revision_changes"))
         ),
         throughput_comparable=_comparison_req_bool(value.get("throughput_comparable", True)),
-        environment_notes=_comparison_str_items(value.get("environment_notes") or []),
-        text_changed_models=_comparison_str_items(value.get("text_changed_models") or []),
+        environment_notes=_comparison_opt_str_items(value.get("environment_notes")),
+        text_changed_models=_comparison_opt_str_items(value.get("text_changed_models")),
         text_divergence=_comparison_records_from_json(TextDivergence, value.get("text_divergence")),
         component_changes=tuple(
             ComponentChange(
@@ -23943,7 +23976,7 @@ def _run_comparison_from_json(value: dict[str, JsonLike]) -> RunComparison:
                 _comparison_req_str(entry["baseline"]),
                 _comparison_req_str(entry["current"]),
                 _comparison_req_int(entry.get("commits", 0)),
-                _comparison_str_items(entry.get("subjects") or []),
+                _comparison_opt_str_items(entry.get("subjects")),
             )
             for entry in _comparison_rows(value.get("component_changes"))
         ),
@@ -29993,11 +30026,11 @@ def _add_runtime_workflow_console_arguments(parser: argparse.ArgumentParser) -> 
             "model's speed is left out of timing comparisons while its output is still "
             "recorded and assessed), memory pressure, CPU speed limit, "
             "power source and energy mode. Read-only and sudo-free (NSProcessInfo, "
-            "pmset -g, sysctl -n; no system settings are changed; macOS only). Default: "
+            "pmset -g, sysctlbyname; no system settings are changed; macOS only). Default: "
             "two checks per model, one before load and one after cleanup, both outside "
             "timed inference. --system-telemetry adds background readings every 2 s "
             "during each run, which catch heat that builds and fades mid-model; their "
-            "pmset/sysctl subprocesses overlap timed inference. --no-system-telemetry "
+            "pmset subprocesses overlap timed inference. --no-system-telemetry "
             "turns it off. Results are recorded per model in results.jsonl and shown in "
             "diagnostics."
         ),

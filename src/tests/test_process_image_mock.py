@@ -10,6 +10,7 @@ import json
 import logging
 import os
 import signal
+import socket
 import subprocess
 import sys
 import time
@@ -1573,16 +1574,85 @@ class TestIsolatedExecution:
         assert check_models._signal_name_for_returncode(1) is None
         assert check_models._signal_name_for_returncode(0) is None
 
+    def test_oversized_stderr_keeps_unicode_suffix(self, tmp_path: Path) -> None:
+        """A noisy child retains its last full characters without following symlinks."""
+        path = tmp_path / "stderr.txt"
+        with os.fdopen(
+            check_models._open_regular_file(path, os.O_WRONLY | os.O_CREAT), "wb"
+        ) as log:
+            log.seek(17 * 1024 * 1024)
+            log.write(("🌲" * 6 + "💥\n").encode())
+        assert check_models._read_text_tail(path, 4) == "🌲🌲💥\n"
+        link = tmp_path / "link"
+        link.symlink_to(path)
+        assert check_models._read_text_tail(link, 4) == ""
+
+    def test_worker_publishes_phase_without_overwriting_previous_readers(
+        self, test_image: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        """Each phase publication leaves the previous complete record intact."""
+        args = self._args(test_image)
+        params = check_models._process_image_params_from_args(
+            args, model_identifier="org/m", image_path=test_image, prompt="p"
+        )
+        spec = tmp_path / "spec.json"
+        phase_path = tmp_path / "phase.txt"
+        check_models._write_text_file(
+            spec, json.dumps(check_models._isolated_worker_spec(args, params))
+        )
+        monkeypatch.setattr(check_models, "_ISOLATION_PHASE_SINK", None)
+
+        def _run_model(params: check_models.ProcessImageParams) -> check_models.PerformanceResult:
+            sink = check_models._ISOLATION_PHASE_SINK
+            assert sink is not None
+            sink("model_load")
+            with os.fdopen(
+                check_models._open_regular_file(phase_path, os.O_RDONLY), "rb"
+            ) as reader:
+                sink("decode")
+                assert reader.read(100) == b"model_load"
+            assert check_models._read_text_file(phase_path) == "decode"
+            return check_models.PerformanceResult(
+                model_name=params.model_identifier, success=True, generation=None
+            )
+
+        monkeypatch.setattr(check_models, "process_image_with_model", _run_model)
+        assert check_models._run_isolated_worker(spec) == 0
+
+    @pytest.mark.subprocess
+    def test_timeout_closes_descendants_as_well_as_worker(self) -> None:
+        """A timed-out worker cannot leave same-group helpers running into the next model."""
+        # A descendant reports readiness over stderr, then waits for the test to exit.
+        # Closing our observer unblocks it even if cleanup regresses.
+        script = (
+            "import os, signal, socket\n"
+            "if os.fork() == 0:\n"
+            "    s = socket.socket(fileno=2)\n"
+            "    s.sendall(b'R'); s.recv(1)\n"
+            "else:\n"
+            "    signal.pause()\n"
+        )
+        observer, endpoint = socket.socketpair()
+        with observer, endpoint:
+            with pytest.raises(subprocess.TimeoutExpired):
+                check_models._wait_for_isolated_worker(
+                    [sys.executable, "-c", script], stderr=endpoint.fileno(), timeout=2.0
+                )
+            endpoint.close()
+            observer.settimeout(1)
+            assert observer.recv(1) == b"R"  # The descendant actually started.
+            assert observer.recv(1) == b""  # No descendant still holds the worker socket.
+
     def test_crashed_child_becomes_phase_tagged_failure(self, test_image: Path) -> None:
         """A child dying natively is recorded with the phase it reached, not fatal."""
         args = self._args(test_image)
 
-        def _fake_run(command: list[str], **_: object) -> subprocess.CompletedProcess[str]:
+        def _fake_run(command: list[str], **_: object) -> int:
             worker_dir = Path(command[-1]).parent
             check_models._write_text_file(worker_dir / "phase.txt", "decode")
-            return subprocess.CompletedProcess(command, -11)
+            return -11
 
-        with patch.object(check_models.subprocess, "run", side_effect=_fake_run):
+        with patch.object(check_models, "_wait_for_isolated_worker", side_effect=_fake_run):
             result = check_models._run_model_isolated(
                 args,
                 check_models._process_image_params_from_args(
@@ -1607,15 +1677,15 @@ class TestIsolatedExecution:
             generation_time=0.2,
         )
 
-        def _fake_run(command: list[str], **_: object) -> subprocess.CompletedProcess[str]:
+        def _fake_run(command: list[str], **_: object) -> int:
             worker_dir = Path(command[-1]).parent
             check_models._write_text_file(
                 worker_dir / "result.json",
                 json.dumps(check_models._performance_result_to_json(child_result)),
             )
-            return subprocess.CompletedProcess(command, 0)
+            return 0
 
-        with patch.object(check_models.subprocess, "run", side_effect=_fake_run):
+        with patch.object(check_models, "_wait_for_isolated_worker", side_effect=_fake_run):
             result = check_models._run_model_isolated(
                 args,
                 check_models._process_image_params_from_args(
@@ -1631,14 +1701,14 @@ class TestIsolatedExecution:
         """A child that exceeds the model timeout plus grace is a phase-tagged timeout."""
         args = self._args(test_image)
 
-        def _fake_run(command: list[str], **kwargs: object) -> subprocess.CompletedProcess[str]:
+        def _fake_run(command: list[str], **kwargs: object) -> int:
             worker_dir = Path(command[-1]).parent
             check_models._write_text_file(worker_dir / "phase.txt", "model_load")
             deadline = kwargs.get("timeout")
             assert isinstance(deadline, float)
             raise subprocess.TimeoutExpired(command, deadline)
 
-        with patch.object(check_models.subprocess, "run", side_effect=_fake_run):
+        with patch.object(check_models, "_wait_for_isolated_worker", side_effect=_fake_run):
             result = check_models._run_model_isolated(
                 args,
                 check_models._process_image_params_from_args(
@@ -1718,7 +1788,7 @@ class TestIsolatedExecution:
         """A worker deadline that expired mid-download stays indeterminate, not actionable."""
         args = self._args(test_image)
 
-        def _fake_run(command: list[str], **kwargs: object) -> subprocess.CompletedProcess[str]:
+        def _fake_run(command: list[str], **kwargs: object) -> int:
             worker_dir = Path(command[-1]).parent
             check_models._write_text_file(worker_dir / "phase.txt", "model_load")
             check_models._write_text_file(
@@ -1729,7 +1799,7 @@ class TestIsolatedExecution:
             assert isinstance(deadline, float)
             raise subprocess.TimeoutExpired(command, deadline)
 
-        with patch.object(check_models.subprocess, "run", side_effect=_fake_run):
+        with patch.object(check_models, "_wait_for_isolated_worker", side_effect=_fake_run):
             result = check_models._run_model_isolated(
                 args,
                 check_models._process_image_params_from_args(
@@ -2630,6 +2700,24 @@ class TestRepetitionGuard:
         streamed = capsys.readouterr().out
         assert streamed == "Title: Boathouse\n"
         assert "draft-noise" not in streamed
+
+    def test_stream_echo_flushes_first_line_deadline_and_end(
+        self, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        """Keep live feedback and all text without flushing every token."""
+        chunks = self._chunks(["a", "b", "c\n", "d", "e", "f"])
+        clock = iter([1.0, 1.01, 1.02, 1.03, 1.08, 1.09])
+        output = io.StringIO()
+        flushed: list[str] = []
+        monkeypatch.setattr(check_models, "stream_generate", lambda **_kw: iter(chunks))
+        monkeypatch.setattr(time, "monotonic", lambda: next(clock))
+        monkeypatch.setattr(sys, "stdout", output)
+        monkeypatch.setattr(output, "flush", lambda: flushed.append(output.getvalue()))
+        result = check_models._generate_with_repetition_guard(
+            model=cast("Any", object()), processor=_FakeProcessor(), prompt="p"
+        )
+        assert flushed == ["a", "abc\n", "abc\nde", "abc\ndef\n"]
+        assert result.text == "abc\ndef"
 
     def test_wrapper_applies_processor_clean_output_hook(
         self, monkeypatch: pytest.MonkeyPatch

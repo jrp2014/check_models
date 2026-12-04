@@ -198,6 +198,21 @@ Notable changes to this project will be documented in this file.
 
 ### Changed
 
+- Run comparisons stream history with a per-record limit, so crossing 16 MiB
+  no longer loses the throughput bands or earlier MLX build counts. Malformed
+  history rows remain visible in the unread count; invalid retained comparison
+  lists are no longer interpreted as empty. Unreadable Git history stops at
+  that revision without losing newer evidence.
+- Isolated timeouts stop the worker's process group, preserve its last
+  published phase, and retain the stderr tail even for files over 16 MiB.
+  A timeout context that could not arm can be used again.
+- Continuous telemetry takes a consistent snapshot and can stop between
+  probes. Memory pressure no longer launches a subprocess. Streamed answers
+  still show the first chunk immediately; later chunks flush on a newline,
+  after 50 ms of output, or on completion instead of on every token.
+- The HTML chooser no longer embeds an extra copy of the answer when it
+  already has parsed metadata to compare.
+
 - Quality gate (0.17.143): the Skylos danger scan runs alongside the Skylos
   quality scan instead of after the dependency scan; the dependency scan now
   follows both. *Behaviour preserved:* the same three Skylos commands run

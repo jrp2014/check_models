@@ -3,12 +3,16 @@
 from __future__ import annotations
 
 import argparse
+import ctypes
 import functools
 import io
 import json
 import logging
 import re
+import signal
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import ExitStack
 from dataclasses import replace
 from typing import TYPE_CHECKING, Literal, cast
@@ -1418,6 +1422,26 @@ def test_success_details_log_every_quality_warning(
         assert message in messages
 
 
+@pytest.mark.skipif(not hasattr(signal, "SIGALRM"), reason="Unix signal timer")
+def test_timeout_decorator_retries_after_non_main_thread_call() -> None:
+    """A call that cannot install a signal handler must not disable future calls."""
+    manager = check_models.TimeoutManager(60)
+
+    @manager
+    def timer_active() -> bool:
+        return signal.getitimer(signal.ITIMER_REAL)[0] > 0
+
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        assert not pool.submit(timer_active).result()
+    assert timer_active()
+    assert signal.getitimer(signal.ITIMER_REAL)[0] == 0
+    with manager, ThreadPoolExecutor(max_workers=1) as pool:
+        # SIGALRM is process-wide: a concurrent call that cannot arm a
+        # timer must not disarm or attempt to restore the main thread's.
+        assert pool.submit(timer_active).result()
+        assert signal.getitimer(signal.ITIMER_REAL)[0] > 0
+
+
 class TestSystemTelemetry:
     """System-pressure telemetry must aggregate per-probe and expose gaps."""
 
@@ -1678,6 +1702,35 @@ class TestSystemTelemetry:
 
         assert check_models._sample_thermal_cpu_speed_limit_pct() == 62.0
 
+    def test_stop_during_power_read_keeps_only_completed_readings(
+        self, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        """Stopping in pmset batt must not launch a further pmset for power mode."""
+        sampler = check_models._SystemTelemetrySampler(interval_s=60)
+        battery_started = threading.Event()
+
+        def command(args: Sequence[str], **_kwargs: object) -> str:
+            if args[-1] == "therm":
+                return "CPU_Speed_Limit = 72"
+            if args[-1] == "batt":
+                battery_started.set()
+                assert sampler._stop_event.wait(5)
+                return "Now drawing from 'Battery Power'"
+            return "powermode 1"
+
+        monkeypatch.setattr(check_models, "_run_macos_toolchain_command", command)
+        monkeypatch.setattr(check_models, "_sample_memory_pressure_level", lambda: 1)
+        monkeypatch.setattr(check_models, "_sample_thermal_state", lambda: 0)
+        sampler.start()
+        try:
+            assert battery_started.wait(5)
+        finally:
+            sampler.stop()
+        record = sampler.snapshot()
+        assert record["cpu_speed_limit_min_pct"] == 72
+        assert record["on_battery_samples"] == 1
+        assert "low_power_samples" not in record
+
     def test_thermal_sample_treats_no_power_status_as_unthrottled(
         self, monkeypatch: pytest.MonkeyPatch
     ) -> None:
@@ -1694,17 +1747,37 @@ class TestSystemTelemetry:
 
         assert check_models._sample_thermal_cpu_speed_limit_pct() == 100.0
 
-    def test_pressure_sample_rejects_non_numeric_output(
-        self, monkeypatch: pytest.MonkeyPatch
+    @pytest.mark.parametrize(
+        ("status", "size", "expected"), [(0, 4, 2), (-1, 4, None), (0, 1, None)]
+    )
+    def test_pressure_sample_reads_native_integer_without_spawning(
+        self, monkeypatch: pytest.MonkeyPatch, status: int, size: int, expected: int | None
     ) -> None:
-        """Unexpected sysctl output degrades to None instead of raising."""
-        monkeypatch.setattr(
-            check_models,
-            "_run_macos_toolchain_command",
-            lambda *_args, **_kwargs: "not-a-number",
-        )
+        """A failed or short sysctl read must not be counted as normal pressure."""
 
-        assert check_models._sample_memory_pressure_level() is None
+        def sysctl(
+            name: bytes, value: ctypes.c_void_p, length: ctypes.c_void_p, new: object, new_len: int
+        ) -> int:
+            assert (name, new, new_len) == (b"kern.memorystatus_vm_pressure_level", None, 0)
+            ctypes.cast(value, ctypes.POINTER(ctypes.c_int))[0] = 2
+            ctypes.cast(length, ctypes.POINTER(ctypes.c_size_t))[0] = size
+            return status
+
+        monkeypatch.setattr(check_models.sys, "platform", "darwin")
+        with (
+            patch.object(ctypes, "CDLL") as library,
+            patch.object(
+                check_models,
+                "_run_macos_toolchain_command",
+                side_effect=AssertionError("spawned sysctl"),
+            ),
+        ):
+            library.return_value.sysctlbyname.side_effect = sysctl
+            check_models._memory_pressure_reader.cache_clear()
+            try:
+                assert check_models._sample_memory_pressure_level() == expected
+            finally:
+                check_models._memory_pressure_reader.cache_clear()
 
     def test_jsonl_record_carries_system_telemetry(self) -> None:
         """Per-model telemetry lands in the results.jsonl record when present."""

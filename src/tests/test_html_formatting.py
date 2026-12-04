@@ -182,6 +182,14 @@ def test_html_report_workbench_filters_compare_and_note_copy(tmp_path: Path) -> 
     assert "4 (2 new / 2 hint)" in content
     assert "<th>" not in content or "Hint text" in content
     assert 'data-has-reasoning="yes"' in content
+    compare_row = content.split('data-model="org/thinking-model"', 1)[1].split(">", 1)[0]
+    assert 'data-final-title="Small dog sitting indoors"' in compare_row
+    assert (
+        'data-final-description="A small dog sits indoors looking at the camera in soft light."'
+        in compare_row
+    )
+    assert 'data-final-keywords="dog, indoors, living room, portrait"' in compare_row
+    assert "data-final-answer=" not in compare_row
     assert 'data-peak-gb="6.5000"' in content
     assert "Copy add_accuracy_note command" in content
     assert "tools.add_accuracy_note" in content
@@ -264,4 +272,4 @@ def test_html_compare_fallback_carries_the_final_answer_without_reasoning(
     assert 'data-final-answer="A small dog."' in thinker_row
     assert "Scratch work" not in thinker_row
     # Without a removed trace the readable output already is the answer.
-    assert 'data-final-answer=""' in plain_row
+    assert "data-final-answer=" not in plain_row

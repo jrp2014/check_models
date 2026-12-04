@@ -1792,6 +1792,18 @@ def _retained_comparison_payload() -> dict[str, object]:
         ({"comparability": "sideways"}, "not a known value"),
         ({"baseline_timestamp": 5}, "not a string or null"),
         ({"baseline_components": "bad"}, "not an object"),
+        ({"models_added": False}, "not a list"),
+        ({"models_removed": {}}, "not a list"),
+        ({"incomparable_reasons": ""}, "not a list"),
+        ({"text_changed_models": 0}, "not a list"),
+        (
+            {
+                "component_changes": [
+                    {"component": "mlx", "baseline": "v1", "current": "v2", "subjects": False}
+                ]
+            },
+            "not a list",
+        ),
         (
             {
                 "throughput_flags": [
@@ -7267,6 +7279,27 @@ def test_observation_history_dates_each_problem_from_head_runs(tmp_path: Path) -
     }
 
 
+def test_observation_history_stops_at_invalid_utf8_without_losing_newer_runs(
+    tmp_path: Path,
+) -> None:
+    """Unusable bytes stop the walk at that revision, just like unusable JSON."""
+    repo = tmp_path / "repo"
+    repo.mkdir()
+    _test_git(repo, "init", "-q")
+    path = repo / "results.jsonl"
+    _git_commit_results(repo, _retained_version("older"), "older")
+    check_models._write_bytes_file(path, b"\xff\n")
+    _test_git(repo, "add", "results.jsonl")
+    _test_git(repo, "commit", "-qm", "invalid UTF-8")
+    _git_commit_results(repo, _retained_version("newer"), "newer")
+
+    assert check_models._retained_observation_runs(path, current_timestamp="today") == (
+        "HEAD:results.jsonl",
+        (check_models.RetainedRunObservations("newer", {}),),
+        False,
+    )
+
+
 def test_observation_history_counts_one_run_per_capture(tmp_path: Path) -> None:
     """A report-only correction of a captured run is the same run, not another one."""
     repo = tmp_path / "repo"
@@ -7512,13 +7545,31 @@ def test_one_history_read_keeps_each_selection_rule(tmp_path: Path) -> None:
     recent = [line for _ in range(10) for line in (run("f", 100.0), run("other", 1.0))]
     history = tmp_path / "results.history.jsonl"
     history.write_text("\n".join(["not json", *old, *recent]) + "\n", encoding="utf-8")
-    records = check_models._read_history_records(history, exclude_last=False)
-    assert records is not None
-    bands, runs = check_models._history_tps_bands(records, fingerprint="f")
+    records = check_models._read_history_records(
+        history, exclude_last=False, fingerprint="f", mlx_version="0.32.4"
+    )
+    bands, runs = check_models._history_tps_bands(records.recent_runs)
     assert runs == 10  # the window, newest first; the two slow old runs fall outside it
     assert bands["org/m"] == pytest.approx((90.0, 110.0, 10))
     # Every workload counts toward the version, and the malformed line is reported.
-    assert check_models._earlier_runs_on_version(records, "mlx", "0.32.4") == (22, 1)
+    assert records.version_count == (22, 1)
+
+
+def test_history_size_limit_applies_per_record_not_per_file(tmp_path: Path) -> None:
+    history = tmp_path / "history.jsonl"
+    run = b'{"_type":"run","library_versions":{"mlx":"current"}}'
+    with history.open("wb") as output:
+        for _ in range(17):
+            output.write(run.ljust(1024 * 1024) + b"\n")
+        # One oversized (even though valid) record, then invalid UTF-8, then a
+        # good row. The malformed rows must each count once, without hiding it.
+        output.write(run.ljust(check_models.safe_io.MAX_SAFE_TEXT_FILE_BYTES + 8) + b"\n")
+        output.write(b'{"bad":"\xff"}\n' + run)
+    records = check_models._read_history_records(
+        history, exclude_last=False, fingerprint=None, mlx_version="current"
+    )
+    assert records.version_count == (18, 2)
+    assert len(records.recent_runs) == 10
 
 
 def test_history_bands_ignore_hashless_rows_and_respect_confirmed_append(tmp_path: Path) -> None:
@@ -9627,8 +9678,9 @@ def _history_bands(
 ) -> tuple[dict[str, tuple[float, float, int]], int]:
     """Read retained history the way compare_run_results does, then build the bands."""
     return check_models._history_tps_bands(
-        check_models._read_history_records(path, exclude_last=exclude_last),
-        fingerprint=fingerprint,
+        check_models._read_history_records(
+            path, exclude_last=exclude_last, fingerprint=fingerprint, mlx_version=None
+        ).recent_runs,
         current_revisions=current_revisions,
         current_settings=current_settings,
     )
@@ -10256,17 +10308,17 @@ def test_comparison_counts_earlier_retained_runs_on_the_same_mlx_version(tmp_pat
     ]
     check_models._write_text_file(history, "".join(json.dumps(row) + "\n" for row in rows))
 
-    def count(path: Path, package: str, version: str | None, *, exclude_last: bool) -> object:
-        return check_models._earlier_runs_on_version(
-            check_models._read_history_records(path, exclude_last=exclude_last), package, version
-        )
+    def count(path: Path, version: str | None, *, exclude_last: bool) -> object:
+        return check_models._read_history_records(
+            path, exclude_last=exclude_last, fingerprint=None, mlx_version=version
+        ).version_count
 
     # The versionless row is counted as unread, not as another version.
-    assert count(history, "mlx", "0.32.4+new", exclude_last=True) == (1, 1)
-    assert count(history, "mlx", "0.32.4+new", exclude_last=False) == (2, 1)
-    assert count(history, "mlx", "0.32.4+newest", exclude_last=True) == (0, 1)
-    assert count(history, "mlx", None, exclude_last=True) is None
-    assert count(tmp_path / "missing.jsonl", "mlx", "0.32.4+new", exclude_last=True) is None
+    assert count(history, "0.32.4+new", exclude_last=True) == (1, 1)
+    assert count(history, "0.32.4+new", exclude_last=False) == (2, 1)
+    assert count(history, "0.32.4+newest", exclude_last=True) == (0, 1)
+    assert count(history, None, exclude_last=True) is None
+    assert count(tmp_path / "missing.jsonl", "0.32.4+new", exclude_last=True) is None
 
     baseline = _comparison_baseline([_comparison_record("org/a")])
     current_metadata = cast(
@@ -10322,9 +10374,10 @@ def test_mlx_version_count_never_claims_a_first_run_from_incomplete_history(
         history,
         "not json\n" + json.dumps({"_type": "run"}) + "\n" + json.dumps({"_type": "run"}) + "\n",
     )
-    records = check_models._read_history_records(history, exclude_last=True)
-    assert records == (None, {"_type": "run"})  # the malformed line is kept, not dropped
-    assert check_models._earlier_runs_on_version(records, "mlx", "0.32.4+x") == (0, 2)
+    records = check_models._read_history_records(
+        history, exclude_last=True, fingerprint=None, mlx_version="0.32.4+x"
+    )
+    assert records.version_count == (0, 2)  # the malformed line is counted, not dropped
     baseline = _comparison_baseline([_comparison_record("org/a")])
     compared = check_models.compare_run_results(
         [cast("check_models.JsonlResultRecord", _comparison_record("org/a"))],
