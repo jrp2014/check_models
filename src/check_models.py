@@ -11851,7 +11851,7 @@ def _html_embedded_image(image_path: Path | None) -> str:
         return ""
     _suffix, mime_type, image_bytes = preview
     image_data = base64.b64encode(image_bytes).decode("utf-8")
-    return (
+    return (  # skylos: ignore[SKY-D228] 5.10.0: fixed raster MIME and base64 payload, both quote-escaped
         '<section id="test-image"><h2>Test Image</h2>'
         f'<img src="data:{html.escape(mime_type, quote=True)};base64,'
         f'{html.escape(image_data, quote=True)}" class="embedded-image" '

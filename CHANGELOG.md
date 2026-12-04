@@ -2025,6 +2025,9 @@ Notable changes to this project will be documented in this file.
 
 ### Fixed
 
+- Suppress Skylos 5.10.0's false XSS warning only on the embedded raster
+  preview: the MIME type is allowlisted and both it and the base64 payload
+  are HTML-escaped. Remove the suppression when the audit flags it as stale.
 - CI: the Python 3.15 lane failed on every main push from 20 November
   instead of skipping. Skylos 5.5+ caps tree-sitter below 0.27, and the
   capped range has no 3.15 wheel, so pip reported ResolutionImpossible
