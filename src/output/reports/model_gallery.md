@@ -1,15 +1,15 @@
 # Model Output Gallery
 
-Generated on: 2026-11-27 13:18:03 GMT
+Generated on: 2026-12-04 14:23:40 GMT
 
-- *Evaluation lane:* blind
-- *Prompt hints:* no description or keyword hints
+- *Evaluation lane:* assisted
+- *Prompt hints:* the image's description and keyword hints were included in the prompt, so field content may be copied from them rather than seen
 - *Assessment:* General checks + metadata fields and duplicate keywords; length limits and factual accuracy not assessed
-- *Input image:* JPEG, 640 x 480 pixels (0.3 MP), 0.2 MB
-- *Human accuracy notes:* 0 of 42 outputs reviewed by a person for this exact image, model revision and output (accuracy_notes.yaml); the others are unreviewed; 1 earlier note out of date
+- *Input image:* JPEG, 9,984 x 5,616 pixels (56.1 MP), 60.4 MB
+- *Human accuracy notes:* 0 of 42 outputs reviewed by a person for this exact image, model revision and output (accuracy_notes.yaml); the others are unreviewed; 1 note for other images or models
 
 This run records model responses to one shared image and prompt (evaluation
-lane: blind). Mechanical checks are not factual-accuracy judgments; inspect
+lane: assisted). Mechanical checks are not factual-accuracy judgments; inspect
 the image, prompt and final answers before choosing a model. Results do not
 establish fitness for other tasks.
 
@@ -19,7 +19,7 @@ model.
 
 ## Reference Image
 
-![Reference image](assets/source-image-c4aeb8d18432656f.jpg)
+![Reference image](assets/source-image-5f12471ad0289aec.jpg)
 
 ## Current-run Chooser
 
@@ -27,57 +27,57 @@ Mechanical observations and captured resource facts for this run only. No concer
 
 <!-- markdownlint-disable MD034 MD037 MD049 -->
 
-| Model                                                                                                                               | Mechanical checks               | Total s | Gen TPS             | Prefill/first s | Peak GB | Prompt tok | Gen tok | Keywords | Observations                                                                                                                         |
-|-------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|---------|---------------------|-----------------|---------|------------|---------|----------|--------------------------------------------------------------------------------------------------------------------------------------|
-| [`ibm-granite/granite-vision-4.1-4b`](#model-ibm-granite-granite-vision-41-4b)                                                      | `no concerns detected`          | 3.15s   | 63.7 tok/s          | 1.14            | 9.7     | 734        | 56      | 10       | none                                                                                                                                 |
-| [`LiquidAI/LFM2.5-VL-450M-MLX-bf16`](#model-liquidai-lfm25-vl-450m-mlx-bf16)                                                        | `no concerns detected`          | 0.64s   | 569 tok/s           | 0.07            | 1.3     | 350        | 47      | 6        | none                                                                                                                                 |
-| [`mlx-community/AREX-2-4bit`](#model-mlx-community-arex-2-4bit)                                                                     | `no concerns detected`          | 21.25s  | 32.4 tok/s          | 2.01            | 17      | 461        | 551     | 15       | none                                                                                                                                 |
-| [`mlx-community/aya-vision-8b-4bit`](#model-mlx-community-aya-vision-8b-4bit)                                                       | `no concerns detected`          | 4.01s   | 102 tok/s           | 1.43            | 6.6     | 2,909      | 82      | 10       | none                                                                                                                                 |
-| [`mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit`](#model-mlx-community-ernie-45-vl-28b-a3b-thinking-4bit)                        | `no concerns detected`          | 6.96s   | 116 tok/s           | 0.91            | 19      | 545        | 495     | 12       | none                                                                                                                                 |
-| [`mlx-community/gemma-4-12B-it-4bit`](#model-mlx-community-gemma-4-12b-it-4bit)                                                     | `no concerns detected`          | 3.77s   | 63.3 tok/s          | 0.56            | 7.5     | 390        | 84      | 17       | none                                                                                                                                 |
-| [`mlx-community/gemma-4-e4b-it-4bit`](#model-mlx-community-gemma-4-e4b-it-4bit)                                                     | `no concerns detected`          | 2.74s   | 124 tok/s           | 0.38            | 6.0     | 386        | 72      | 14       | none                                                                                                                                 |
-| [`mlx-community/GLM-4.6V-Flash-4bit`](#model-mlx-community-glm-46v-flash-4bit)                                                      | `no concerns detected`          | 8.12s   | 82.6 tok/s          | 0.87            | 8.0     | 495        | 499     | 11       | none                                                                                                                                 |
-| [`mlx-community/granite-4.0-3b-vision-4bit`](#model-mlx-community-granite-40-3b-vision-4bit)                                        | `no concerns detected`          | 1.48s   | 186 tok/s           | 0.27            | 4.7     | 734        | 68      | 10       | none                                                                                                                                 |
-| [`mlx-community/InternVL3-14B-4bit`](#model-mlx-community-internvl3-14b-4bit)                                                       | `no concerns detected`          | 5.38s   | 55.4 tok/s          | 2.44            | 10      | 3,435      | 87      | 17       | none                                                                                                                                 |
-| [`mlx-community/LFM2.5-VL-3B-OptiQ-4bit`](#model-mlx-community-lfm25-vl-3b-optiq-4bit)                                              | `no concerns detected`          | 1.89s   | 220 tok/s           | 0.64            | 3.6     | 344        | 77      | 10       | none                                                                                                                                 |
-| [`mlx-community/MiniCPM-o-4_5-4bit`](#model-mlx-community-minicpm-o-45-4bit)                                                        | `no concerns detected`          | 5.09s   | 105 tok/s           | 0.33            | 7.0     | 173        | 368     | 16       | none                                                                                                                                 |
-| [`mlx-community/MiniCPM-V-4.7-1B-4bit`](#model-mlx-community-minicpm-v-47-1b-4bit)                                                  | `no concerns detected`          | 3.08s   | 325 tok/s           | 0.87            | 3.5     | 330        | 368     | 16       | none                                                                                                                                 |
-| [`mlx-community/MiniCPM-V-4.7-35B-A3B-4bit`](#model-mlx-community-minicpm-v-47-35b-a3b-4bit)                                        | `no concerns detected`          | 8.77s   | 87.7 tok/s          | 0.41            | 24      | 330        | 477     | 16       | none                                                                                                                                 |
-| [`mlx-community/Ministral-3-14B-Instruct-2512-mxfp4`](#model-mlx-community-ministral-3-14b-instruct-2512-mxfp4)                     | `no concerns detected`          | 3.30s   | 69.9 tok/s          | 0.75            | 8.9     | 1,070      | 81      | 10       | none                                                                                                                                 |
-| [`mlx-community/Ministral-3-3B-Instruct-2512-4bit`](#model-mlx-community-ministral-3-3b-instruct-2512-4bit)                         | `no concerns detected`          | 1.61s   | 212 tok/s           | 0.22            | 3.7     | 1,069      | 103     | 13       | none                                                                                                                                 |
-| [`mlx-community/Mistral-Small-4-119B-2603-4bit`](#model-mlx-community-mistral-small-4-119b-2603-4bit)                               | `no concerns detected`          | 13.96s  | 93.1 tok/s          | 4.34            | 69      | 549        | 82      | 17       | none                                                                                                                                 |
-| [`mlx-community/Molmo2-8B-4bit`](#model-mlx-community-molmo2-8b-4bit)                                                               | `no concerns detected`          | 4.39s   | 73.6 tok/s          | 1.55            | 7.9     | 873        | 124     | 11       | none                                                                                                                                 |
-| [`mlx-community/MolmoPoint-8B-4bit`](#model-mlx-community-molmopoint-8b-4bit)                                                       | `no concerns detected`          | 5.19s   | 31.4 tok/s          | 1.52            | 12      | 860        | 70      | 10       | none                                                                                                                                 |
-| [`mlx-community/North-Micro-Vision-Instruct-4bit`](#model-mlx-community-north-micro-vision-instruct-4bit)                           | `no concerns detected`          | 1.59s   | 266 tok/s           | 0.18            | 3.3     | 418        | 57      | 10       | none                                                                                                                                 |
-| [`mlx-community/Phi-3.5-vision-instruct-bf16`](#model-mlx-community-phi-35-vision-instruct-bf16)                                    | `no concerns detected`          | 3.13s   | 59.0 tok/s          | 0.44            | 9.1     | 883        | 94      | 19       | none                                                                                                                                 |
-| [`mlx-community/Qwen3-Omni-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-omni-30b-a3b-instruct-4bit)                           | `no concerns detected`          | 3.87s   | 95.3 tok/s          | 0.37            | 23      | 409        | 87      | 18       | none                                                                                                                                 |
-| [`mlx-community/Qwen3-VL-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-vl-30b-a3b-instruct-4bit)                               | `no concerns detected`          | 3.12s   | 135 tok/s           | 0.34            | 19      | 409        | 97      | 18       | none                                                                                                                                 |
-| [`mlx-community/Qwen3-VL-8B-Instruct-4bit`](#model-mlx-community-qwen3-vl-8b-instruct-4bit)                                         | `no concerns detected`          | 1.81s   | 106 tok/s           | 0.23            | 6.8     | 409        | 60      | 10       | none                                                                                                                                 |
-| [`mlx-community/Qwen3.5-35B-A3B-4bit`](#model-mlx-community-qwen35-35b-a3b-4bit)                                                    | `no concerns detected`          | 8.90s   | 129 tok/s           | 0.35            | 21      | 419        | 768     | 18       | none                                                                                                                                 |
-| [`mlx-community/Qwen3.6-35B-A3B-4bit`](#model-mlx-community-qwen36-35b-a3b-4bit)                                                    | `no concerns detected`          | 9.97s   | 130 tok/s           | 0.35            | 21      | 419        | 909     | 17       | none                                                                                                                                 |
-| [`mlx-community/Qwen3.8-27B-nvfp4`](#model-mlx-community-qwen38-27b-nvfp4)                                                          | `no concerns detected`          | 22.51s  | 32.6 tok/s          | 0.76            | 17      | 461        | 640     | 14       | none                                                                                                                                 |
-| [`mlx-community/SmolVLM2-2.2B-Instruct-mlx`](#model-mlx-community-smolvlm2-22b-instruct-mlx)                                        | `no concerns detected`          | 1.76s   | 125 tok/s           | 0.67            | 5.6     | 1,204      | 31      | 4        | none                                                                                                                                 |
-| [`nativ-community/Mage-VL-OptiQ-4bit`](#model-nativ-community-mage-vl-optiq-4bit)                                                   | `no concerns detected`          | 1.66s   | 153 tok/s           | 0.15            | 5.3     | 420        | 88      | 10       | none                                                                                                                                 |
-| [`nativ-community/Mistral-Small-3.2-24B-Instruct-2506-4bit`](#model-nativ-community-mistral-small-32-24b-instruct-2506-4bit)        | `no concerns detected`          | 5.00s   | 36.5 tok/s          | 0.81            | 16      | 538        | 87      | 19       | none                                                                                                                                 |
-| [`nativ-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-4bit`](#model-nativ-community-nemotron-3-nano-omni-30b-a3b-reasoning-4bit) | `no concerns detected`          | 8.19s   | 166 tok/s           | 0.57            | 21      | 421        | 879     | 18       | none                                                                                                                                 |
-| [`nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4`](#model-nvidia-nvidia-nemotron-35-super-vl-120b-a12b-nvfp4)                  | `no concerns detected`          | 57.73s  | 31.0 tok/s          | 16.58           | 81      | 420        | 797     | 15       | none                                                                                                                                 |
-| [`sahilchachra/LensVLM-9B-MXFP4`](#model-sahilchachra-lensvlm-9b-mxfp4)                                                             | `no concerns detected`          | 3.59s   | 103 tok/s           | 0.27            | 6.7     | 419        | 198     | 11       | none                                                                                                                                 |
-| [`TechnoBaptist/Ternary-Bonsai-2-27B-mlx-2bit`](#model-technobaptist-ternary-bonsai-2-27b-mlx-2bit)                                 | `no concerns detected`          | 15.97s  | 42.7 tok/s          | 2.48            | 11      | 461        | 517     | 14       | none                                                                                                                                 |
-| [`mlx-community/diffusiongemma-26B-A4B-it-mxfp8`](#model-mlx-community-diffusiongemma-26b-a4b-it-mxfp8)                             | `concerns detected`             | 6.20s   | 47.9 tok/s          | 2.77            | 28      | 386        | 70      | 15       | duplicate keywords                                                                                                                   |
-| [`mlx-community/gemma-4-26b-a4b-it-4bit`](#model-mlx-community-gemma-4-26b-a4b-it-4bit)                                             | `concerns detected`             | 3.50s   | 126 tok/s           | 0.34            | 16      | 390        | 77      | 17       | duplicate keywords                                                                                                                   |
-| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                                                          | `major concerns: answer format` | 1.45s   | 398 tok/s           | 0.57            | 1.8     | 120        | 32      | -        | labelled fields not detected                                                                                                         |
-| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                                                      | `major concerns: generation`    | 3.82s   | 380 tok/s           | 0.47            | 2.3     | 3,438      | 1,000   | 144      | repeated text; cut off at token limit; duplicate keywords                                                                            |
-| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)                                             | `major concerns: answer format` | 2.41s   | insufficient sample | 1.20            | 7.0     | 3,512      | 14      | -        | control tokens visible; labelled fields not detected                                                                                 |
-| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit)                                     | `major concerns: generation`    | 44.14s  | 25.0 tok/s          | 1.19            | 25      | 545        | 1,000   | 42       | repeated text; control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible; duplicate keywords |
-| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                                                        | `major concerns: answer format` | 1.09s   | 400 tok/s           | 0.23            | 1.3     | 116        | 97      | -        | labelled fields not detected                                                                                                         |
-| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                                                         | `major concerns: answer format` | 29.74s  | 37.0 tok/s          | 0.44            | 22      | 318        | 1,000   | -        | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible                                    |
+| Model                                                                                                                               | Mechanical checks               | Total s | Gen TPS             | Prefill/first s | Peak GB | Prompt tok | Gen tok | Keywords              | Hint text     | Observations                                                                                      |
+|-------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|---------|---------------------|-----------------|---------|------------|---------|-----------------------|---------------|---------------------------------------------------------------------------------------------------|
+| [`ibm-granite/granite-vision-4.1-4b`](#model-ibm-granite-granite-vision-41-4b)                                                      | `no concerns detected`          | 5.46s   | 64.4 tok/s          | 1.39            | 9.8     | 1,528      | 90      | 15 (3 new / 12 hint)  | 45%           | none                                                                                              |
+| [`LiquidAI/LFM2.5-VL-450M-MLX-bf16`](#model-liquidai-lfm25-vl-450m-mlx-bf16)                                                        | `no concerns detected`          | 2.29s   | 516 tok/s           | 0.77            | 1.7     | 2,636      | 91      | 14 (4 new / 10 hint)  | 23%           | none                                                                                              |
+| [`mlx-community/AREX-2-4bit`](#model-mlx-community-arex-2-4bit)                                                                     | `no concerns detected`          | 72.13s  | 29.5 tok/s          | 45.35           | 21      | 16,704     | 694     | 18 (4 new / 14 hint)  | 22%           | none                                                                                              |
+| [`mlx-community/aya-vision-8b-4bit`](#model-mlx-community-aya-vision-8b-4bit)                                                       | `no concerns detected`          | 5.35s   | 100.0 tok/s         | 1.71            | 6.5     | 2,439      | 126     | 17 (3 new / 14 hint)  | 50%           | none                                                                                              |
+| [`mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit`](#model-mlx-community-ernie-45-vl-28b-a3b-thinking-4bit)                        | `no concerns detected`          | 8.36s   | 136 tok/s           | 1.62            | 19      | 1,618      | 573     | 21 (8 new / 13 hint)  | 62%           | none                                                                                              |
+| [`mlx-community/gemma-4-12B-it-4bit`](#model-mlx-community-gemma-4-12b-it-4bit)                                                     | `no concerns detected`          | 5.41s   | 62.2 tok/s          | 1.01            | 7.8     | 605        | 116     | 20 (0 new / 20 hint)  | 50%           | none                                                                                              |
+| [`mlx-community/gemma-4-26b-a4b-it-4bit`](#model-mlx-community-gemma-4-26b-a4b-it-4bit)                                             | `no concerns detected`          | 4.92s   | 124 tok/s           | 0.97            | 16      | 605        | 97      | 16 (3 new / 13 hint)  | 42%           | none                                                                                              |
+| [`mlx-community/gemma-4-e4b-it-4bit`](#model-mlx-community-gemma-4-e4b-it-4bit)                                                     | `no concerns detected`          | 3.84s   | 122 tok/s           | 0.77            | 5.9     | 601        | 85      | 16 (4 new / 12 hint)  | 48%           | none                                                                                              |
+| [`mlx-community/GLM-4.6V-Flash-4bit`](#model-mlx-community-glm-46v-flash-4bit)                                                      | `no concerns detected`          | 15.40s  | 74.2 tok/s          | 6.50            | 8.8     | 6,339      | 521     | 9 (0 new / 9 hint)    | 38%           | none                                                                                              |
+| [`mlx-community/InternVL3-14B-4bit`](#model-mlx-community-internvl3-14b-4bit)                                                       | `no concerns detected`          | 6.71s   | 56.5 tok/s          | 2.68            | 10      | 2,630      | 111     | 20 (0 new / 20 hint)  | 58%           | none                                                                                              |
+| [`mlx-community/LFM2.5-VL-3B-OptiQ-4bit`](#model-mlx-community-lfm25-vl-3b-optiq-4bit)                                              | `no concerns detected`          | 3.47s   | 213 tok/s           | 1.31            | 3.9     | 2,628      | 117     | 20 (1 new / 19 hint)  | 68%           | none                                                                                              |
+| [`mlx-community/MiniCPM-V-4.7-35B-A3B-4bit`](#model-mlx-community-minicpm-v-47-35b-a3b-4bit)                                        | `no concerns detected`          | 15.37s  | 86.8 tok/s          | 1.29            | 25      | 941        | 917     | 16 (5 new / 11 hint)  | 36%           | none                                                                                              |
+| [`mlx-community/Ministral-3-14B-Instruct-2512-mxfp4`](#model-mlx-community-ministral-3-14b-instruct-2512-mxfp4)                     | `no concerns detected`          | 6.01s   | 67.0 tok/s          | 2.20            | 12      | 2,593      | 114     | 16 (8 new / 8 hint)   | 30%           | none                                                                                              |
+| [`mlx-community/Ministral-3-3B-Instruct-2512-4bit`](#model-mlx-community-ministral-3-3b-instruct-2512-4bit)                         | `no concerns detected`          | 3.45s   | 194 tok/s           | 1.28            | 6.4     | 2,592      | 119     | 13 (12 new / 1 hint)  | 32%           | none                                                                                              |
+| [`mlx-community/Mistral-Small-4-119B-2603-4bit`](#model-mlx-community-mistral-small-4-119b-2603-4bit)                               | `no concerns detected`          | 17.75s  | 80.1 tok/s          | 6.41            | 71      | 2,072      | 106     | 18 (7 new / 11 hint)  | 59%           | none                                                                                              |
+| [`mlx-community/Molmo2-8B-4bit`](#model-mlx-community-molmo2-8b-4bit)                                                               | `no concerns detected`          | 5.65s   | 71.5 tok/s          | 1.63            | 8.1     | 1,529      | 155     | 26 (6 new / 20 hint)  | 56%           | none                                                                                              |
+| [`mlx-community/North-Micro-Vision-Instruct-4bit`](#model-mlx-community-north-micro-vision-instruct-4bit)                           | `no concerns detected`          | 5.53s   | 214 tok/s           | 2.79            | 3.8     | 4,065      | 163     | 20 (0 new / 20 hint)  | 29%           | none                                                                                              |
+| [`mlx-community/Qwen3-Omni-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-omni-30b-a3b-instruct-4bit)                           | `no concerns detected`          | 26.01s  | 74.4 tok/s          | 20.90           | 26      | 12,844     | 119     | 19 (3 new / 16 hint)  | 28%           | none                                                                                              |
+| [`mlx-community/Qwen3-VL-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-vl-30b-a3b-instruct-4bit)                               | `no concerns detected`          | 38.13s  | 92.8 tok/s          | 33.62           | 23      | 16,648     | 134     | 20 (0 new / 20 hint)  | 22%           | none                                                                                              |
+| [`mlx-community/Qwen3-VL-8B-Instruct-4bit`](#model-mlx-community-qwen3-vl-8b-instruct-4bit)                                         | `no concerns detected`          | 37.15s  | 70.4 tok/s          | 33.48           | 11      | 16,648     | 108     | 16 (1 new / 15 hint)  | 12%           | none                                                                                              |
+| [`mlx-community/Qwen3.5-35B-A3B-4bit`](#model-mlx-community-qwen35-35b-a3b-4bit)                                                    | `no concerns detected`          | 46.63s  | 116 tok/s           | 34.86           | 25      | 16,662     | 938     | 18 (8 new / 10 hint)  | 30%           | none                                                                                              |
+| [`mlx-community/Qwen3.8-27B-nvfp4`](#model-mlx-community-qwen38-27b-nvfp4)                                                          | `no concerns detected`          | 90.59s  | 27.9 tok/s          | 53.04           | 21      | 16,704     | 958     | 17 (2 new / 15 hint)  | 14%           | none                                                                                              |
+| [`nativ-community/Mage-VL-OptiQ-4bit`](#model-nativ-community-mage-vl-optiq-4bit)                                                   | `no concerns detected`          | 4.65s   | 132 tok/s           | 2.10            | 5.4     | 4,157      | 120     | 20 (0 new / 20 hint)  | 75%           | none                                                                                              |
+| [`nativ-community/Mistral-Small-3.2-24B-Instruct-2506-4bit`](#model-nativ-community-mistral-small-32-24b-instruct-2506-4bit)        | `no concerns detected`          | 6.62s   | 35.8 tok/s          | 1.58            | 18      | 1,123      | 94      | 19 (3 new / 16 hint)  | 71%           | none                                                                                              |
+| [`nativ-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-4bit`](#model-nativ-community-nemotron-3-nano-omni-30b-a3b-reasoning-4bit) | `no concerns detected`          | 11.85s  | 163 tok/s           | 3.40            | 23      | 3,651      | 890     | 18 (2 new / 16 hint)  | 55%           | none                                                                                              |
+| [`nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4`](#model-nvidia-nvidia-nemotron-35-super-vl-120b-a12b-nvfp4)                  | `no concerns detected`          | 74.52s  | 30.5 tok/s          | 25.79           | 87      | 3,650      | 919     | 15 (7 new / 8 hint)   | 69%           | none                                                                                              |
+| [`TechnoBaptist/Ternary-Bonsai-2-27B-mlx-2bit`](#model-technobaptist-ternary-bonsai-2-27b-mlx-2bit)                                 | `no concerns detected`          | 82.81s  | 35.0 tok/s          | 58.34           | 17      | 16,704     | 774     | 17 (6 new / 11 hint)  | 26%           | none                                                                                              |
+| [`mlx-community/diffusiongemma-26B-A4B-it-mxfp8`](#model-mlx-community-diffusiongemma-26b-a4b-it-mxfp8)                             | `concerns detected`             | 7.12s   | 58.1 tok/s          | 3.09            | 28      | 601        | 83      | 14 (3 new / 11 hint)  | 84%           | duplicate keywords; prompt hint repeated                                                          |
+| [`mlx-community/granite-4.0-3b-vision-4bit`](#model-mlx-community-granite-40-3b-vision-4bit)                                        | `concerns detected`             | 3.19s   | 185 tok/s           | 1.17            | 4.8     | 1,528      | 82      | 10 (2 new / 8 hint)   | 100%          | prompt hint repeated                                                                              |
+| [`mlx-community/MiniCPM-V-4.7-1B-4bit`](#model-mlx-community-minicpm-v-47-1b-4bit)                                                  | `concerns detected`             | 5.96s   | 319 tok/s           | 1.21            | 3.6     | 941        | 913     | 18 (0 new / 18 hint)  | 82%           | prompt hint repeated                                                                              |
+| [`mlx-community/Phi-3.5-vision-instruct-bf16`](#model-mlx-community-phi-35-vision-instruct-bf16)                                    | `concerns detected`             | 4.51s   | 56.7 tok/s          | 0.95            | 9.3     | 1,142      | 114     | 18 (2 new / 16 hint)  | 31%           | duplicate keywords                                                                                |
+| [`mlx-community/Qwen3.6-35B-A3B-4bit`](#model-mlx-community-qwen36-35b-a3b-4bit)                                                    | `concerns detected`             | 46.53s  | 111 tok/s           | 34.45           | 25      | 16,662     | 930     | 18 (8 new / 10 hint)  | 23%           | duplicate keywords                                                                                |
+| [`sahilchachra/LensVLM-9B-MXFP4`](#model-sahilchachra-lensvlm-9b-mxfp4)                                                             | `concerns detected`             | 6.34s   | 101 tok/s           | 1.47            | 7.4     | 1,850      | 236     | 20 (0 new / 20 hint)  | 100%          | prompt hint repeated                                                                              |
+| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                                                          | `major concerns: answer format` | 3.58s   | 381 tok/s           | 1.37            | 2.1     | 339        | 95      | -                     | 36% of answer | labelled fields not detected                                                                      |
+| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                                                      | `major concerns: generation`    | 2.86s   | 427 tok/s           | 0.92            | 2.2     | 2,633      | 250     | 40 (24 new / 16 hint) | 14%           | repeated text; stopped early: repeating; duplicate keywords                                       |
+| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)                                             | `major concerns: answer format` | 3.49s   | 103 tok/s           | 1.56            | 6.8     | 2,711      | 19      | -                     | 0% of answer  | control tokens visible; labelled fields not detected                                              |
+| [`mlx-community/MiniCPM-o-4_5-4bit`](#model-mlx-community-minicpm-o-45-4bit)                                                        | `major concerns: generation`    | 12.54s  | 99.7 tok/s          | 0.72            | 7.0     | 392        | 1,000   | 28 (13 new / 15 hint) | 22%           | cut off at token limit; incomplete thinking block                                                 |
+| [`mlx-community/MolmoPoint-8B-4bit`](#model-mlx-community-molmopoint-8b-4bit)                                                       | `major concerns: answer format` | 8.40s   | 30.0 tok/s          | 3.18            | 13      | 3,131      | 87      | -                     | 15% of answer | labelled fields not detected                                                                      |
+| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit)                                     | `major concerns: answer format` | 52.32s  | 24.7 tok/s          | 8.31            | 25      | 4,433      | 1,000   | 1 (1 new / 0 hint)    | -             | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible |
+| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                                                        | `major concerns: answer format` | 1.95s   | insufficient sample | 0.69            | 1.8     | 335        | 8       | -                     | -             | labelled fields not detected                                                                      |
+| [`mlx-community/SmolVLM2-2.2B-Instruct-mlx`](#model-mlx-community-smolvlm2-22b-instruct-mlx)                                        | `major concerns: generation`    | 4.61s   | 117 tok/s           | 1.21            | 5.6     | 1,433      | 200     | 69 (57 new / 12 hint) | 0%            | repeated text; stopped early: repeating; duplicate keywords                                       |
+| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                                                         | `major concerns: answer format` | 118.82s | 31.8 tok/s          | 83.33           | 35      | 35,605     | 1,000   | -                     | 5% of answer  | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible |
 <!-- markdownlint-enable MD034 MD037 MD049 -->
 
 ## Resource Highlights
 
-Quickest completion without detected concerns (end-to-end, including model load): `LiquidAI/LFM2.5-VL-450M-MLX-bf16` at 0.64s
+Quickest completion without detected concerns (end-to-end, including model load): `LiquidAI/LFM2.5-VL-450M-MLX-bf16` at 2.29s
 
-Lowest peak memory among completions without detected concerns: `LiquidAI/LFM2.5-VL-450M-MLX-bf16` at 1.3 GB
+Lowest peak memory among completions without detected concerns: `LiquidAI/LFM2.5-VL-450M-MLX-bf16` at 1.7 GB
 
 Decode tok/s stays per model in the chooser and is not averaged across models: tokenizers, image-token expansion and reasoning lengths differ too much for a cross-model mean to guide a choice.
 
@@ -85,14 +85,17 @@ Decode tok/s stays per model in the chooser and is not averaged across models: t
 
 <!-- markdownlint-disable MD034 MD037 MD049 -->
 
-| Model                                                                                           | Mechanical checks               | Observations                                                                                                                         |
-|-------------------------------------------------------------------------------------------------|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                      | `major concerns: answer format` | labelled fields not detected                                                                                                         |
-| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                  | `major concerns: generation`    | repeated text; cut off at token limit; duplicate keywords                                                                            |
-| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)         | `major concerns: answer format` | control tokens visible; labelled fields not detected                                                                                 |
-| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit) | `major concerns: generation`    | repeated text; control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible; duplicate keywords |
-| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                    | `major concerns: answer format` | labelled fields not detected                                                                                                         |
-| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                     | `major concerns: answer format` | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible                                    |
+| Model                                                                                           | Mechanical checks               | Observations                                                                                      |
+|-------------------------------------------------------------------------------------------------|---------------------------------|---------------------------------------------------------------------------------------------------|
+| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                      | `major concerns: answer format` | labelled fields not detected                                                                      |
+| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                  | `major concerns: generation`    | repeated text; stopped early: repeating; duplicate keywords                                       |
+| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)         | `major concerns: answer format` | control tokens visible; labelled fields not detected                                              |
+| [`mlx-community/MiniCPM-o-4_5-4bit`](#model-mlx-community-minicpm-o-45-4bit)                    | `major concerns: generation`    | cut off at token limit; incomplete thinking block                                                 |
+| [`mlx-community/MolmoPoint-8B-4bit`](#model-mlx-community-molmopoint-8b-4bit)                   | `major concerns: answer format` | labelled fields not detected                                                                      |
+| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit) | `major concerns: answer format` | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible |
+| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                    | `major concerns: answer format` | labelled fields not detected                                                                      |
+| [`mlx-community/SmolVLM2-2.2B-Instruct-mlx`](#model-mlx-community-smolvlm2-22b-instruct-mlx)    | `major concerns: generation`    | repeated text; stopped early: repeating; duplicate keywords                                       |
+| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                     | `major concerns: answer format` | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible |
 <!-- markdownlint-enable MD034 MD037 MD049 -->
 
 ## Output at a Glance
@@ -101,57 +104,57 @@ A compact preview of each model's final answer (or failure evidence for crashes)
 
 <!-- markdownlint-disable MD034 MD037 MD049 -->
 
-| Model                                                                                                                               | Mechanical checks      | Output preview                                                                                                                                                                                                                                                                                                                                                                            |
-|-------------------------------------------------------------------------------------------------------------------------------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [`ibm-granite/granite-vision-4.1-4b`](#model-ibm-granite-granite-vision-41-4b)                                                      | `no concerns detected` | Title: "Cats at Rest on a Pink Sofa" \| Description: Two cats are sleeping on a pink sofa, with remote controls nearby. \| Keywords (10): cats, sleeping, pink sofa, remote controls, domestic, comfort, tranquility, home, leisure, relaxation.                                                                                                                                          |
-| [`LiquidAI/LFM2.5-VL-450M-MLX-bf16`](#model-liquidai-lfm25-vl-450m-mlx-bf16)                                                        | `no concerns detected` | Title: Cats on a Pink Couch \| Description: Two tabby cats are lying on a bright pink couch, appearing relaxed and comfortable. \| Keywords (6): cats, pink couch, relaxation, tabby, comfortable, cozy                                                                                                                                                                                   |
-| [`mlx-community/AREX-2-4bit`](#model-mlx-community-arex-2-4bit)                                                                     | `no concerns detected` | Title: Two Tabby Cats Resting on Pink Fabric \| Description: Two tabby cats lie stretched out on a bright pink fabric surface, with a darker maroon backdrop behind t... \| Keywords (15): tabby cat, sleeping, pink fabric, sofa, remote control, striped coat, resting, indoor, cushion, magenta, ...[1,840 characters of reasoning omitted; complete output in the evidence block]     |
-| [`mlx-community/aya-vision-8b-4bit`](#model-mlx-community-aya-vision-8b-4bit)                                                       | `no concerns detected` | Title: Two Cats Relaxing Together \| Description: Two tabby cats are curled up and sleeping side by side on a pink blanket, with a remote control placed nearby on the sofa. The sce... \| Keywords (10): cats, sleeping, pink blanket, sofa, remote control, tabby, relaxed, home, indoor, comfortable                                                                                   |
-| [`mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit`](#model-mlx-community-ernie-45-vl-28b-a3b-thinking-4bit)                        | `no concerns detected` | Title: Two cats sleeping on a red sofa. \| Description: Two cats, one light-colored and one dark, are sleeping on a red sofa indoors. The scene is lit softly, with one c... \| Keywords (12): cats, two cats, sleeping, on a sofa, red sofa, indoor, pet, feline, light cat, dark cat, white paws, ...[1,537 characters of reasoning omitted; complete output in the evidence block]     |
-| [`mlx-community/gemma-4-12B-it-4bit`](#model-mlx-community-gemma-4-12b-it-4bit)                                                     | `no concerns detected` | Title: Two Tabby Cats on a Pink Sofa \| Description: Two striped tabby cats lie on a pink sofa, with one resting its head on a remote control. The cats are positioned i... \| Keywords (17): cats, tabby, pets, sofa, remote control, sleeping, lounging, feline, furniture, grey, brown, stripes, ...                                                                                   |
-| [`mlx-community/gemma-4-e4b-it-4bit`](#model-mlx-community-gemma-4-e4b-it-4bit)                                                     | `no concerns detected` | Title: Two cats rest upon a pink surface \| Description: Two cats lie on a bright pink surface. One cat on the left displays horizontal banding, while the cat on... \| Keywords (14): cats, two, pink, surface, reclining, stripes, feline, animal, indoors, domestic, tortoiseshell, tabby, nap, ...                                                                                    |
-| [`mlx-community/GLM-4.6V-Flash-4bit`](#model-mlx-community-glm-46v-flash-4bit)                                                      | `no concerns detected` | Title: Two Tabby Cats on Pink Couch with Remotes \| Description: Two tabby cats lie on a pink couch, with remote controls nearby. One cat rests with eyes closed, the... \| Keywords (11): tabby cats, pink couch, remote controls, lying down, resting, striped fur, domestic cat, couch, remotes, ...[1,741 characters of reasoning omitted; complete output in the evidence block]     |
-| [`mlx-community/granite-4.0-3b-vision-4bit`](#model-mlx-community-granite-40-3b-vision-4bit)                                        | `no concerns detected` | Title: "Feline Serenity on a Vibrant Red Sofa" \| Description: Two striped cats lounging on a red sofa, one with a remote control nearby, under soft lighting. \| Keywords (10): cats, striped, red sofa, remote control, lounging, soft lighting, comfort, domestic, tranquility, ...                                                                                                    |
-| [`mlx-community/InternVL3-14B-4bit`](#model-mlx-community-internvl3-14b-4bit)                                                       | `no concerns detected` | Title: Cats Sleeping on Sofa with Remote Controls \| Description: Two cats are sleeping on a pink sofa, each with a remote control nearby. The lighting is soft,... \| Keywords (17): cats, sleeping, sofa, pink, remote controls, striped, relaxed, home, domestic, pets, cozy, resting, comfort, ...                                                                                    |
-| [`mlx-community/LFM2.5-VL-3B-OptiQ-4bit`](#model-mlx-community-lfm25-vl-3b-optiq-4bit)                                              | `no concerns detected` | Title: Two cats sleeping on a pink couch. \| Description: Two tabby cats are lying on a pink couch, one with a remote nearby. The scene is well-lit, highlighting the cats' fur pat... \| Keywords (10): cats, pink couch, tabby, sleeping, remotes, fur patterns, well-lit, cozy, domestic, relaxation                                                                                   |
-| [`mlx-community/MiniCPM-o-4_5-4bit`](#model-mlx-community-minicpm-o-45-4bit)                                                        | `no concerns detected` | Title: Two tabby cats resting on pink fabric with remote controls \| Description: Two tabby cats lie relaxed on a pink surface, accompanied by two remote controls... \| Keywords (16): cats, tabby, pink, couch, remotes, resting, indoor, fur, striped, relaxed, fabric, lounging, animals, pets, ...[1,251 characters of reasoning omitted; complete output in the evidence block]     |
-| [`mlx-community/MiniCPM-V-4.7-1B-4bit`](#model-mlx-community-minicpm-v-47-1b-4bit)                                                  | `no concerns detected` | Title: Two Tabby Cats Rest on Pink Couch \| Description: Two tabby cats lie relaxed on a pink fabric couch, one with a remote and green ear tag, both in a calm... \| Keywords (16): tabby, pink, couch, remote, resting, cat, relief, stripes, green, ear, tag, relaxation, indoor, fabric, lying, ...[1,101 characters of reasoning omitted; complete output in the evidence block]     |
-| [`mlx-community/MiniCPM-V-4.7-35B-A3B-4bit`](#model-mlx-community-minicpm-v-47-35b-a3b-4bit)                                        | `no concerns detected` | Title: Two Tabby Cats Resting on Pink Sofa \| Description: Two tabby cats with striped fur are lying on a pink sofa cushion, each near a white remote control.... \| Keywords (16): tabby cats, pink sofa, remote controls, resting, sleeping, striped fur, domestic cats, furniture, indoor, pet, ...[1,625 characters of reasoning omitted; complete output in the evidence block]      |
-| [`mlx-community/Ministral-3-14B-Instruct-2512-mxfp4`](#model-mlx-community-ministral-3-14b-instruct-2512-mxfp4)                     | `no concerns detected` | Title: Two Cats Relaxing on Pink Cushioned Surface \| Description: Two cats lie stretched out on a pink cushioned surface, positioned near remote controls. The... \| Keywords (10): cats, pink cushioned surface, remote controls, relaxed posture, indoor setting, natural lighting, striped fur, ...                                                                                   |
-| [`mlx-community/Ministral-3-3B-Instruct-2512-4bit`](#model-mlx-community-ministral-3-3b-instruct-2512-4bit)                         | `no concerns detected` | Title: Two Kitten Friends on a Pink Couch \| Description: Two striped kittens lie relaxed on a bright pink cushion, each with a remote control beside them. The lar... \| Keywords (13): kitten, domestic-cat, pink-cushion, remote-control, indoor-setting, stretching, curled, striped-fur, cozy, ...                                                                                   |
-| [`mlx-community/Mistral-Small-4-119B-2603-4bit`](#model-mlx-community-mistral-small-4-119b-2603-4bit)                               | `no concerns detected` | Title: Two cats resting on a pink sofa \| Description: Two cats are lying on a pink sofa with a remote control nearby. Soft lighting highlights their relaxed p... \| Keywords (17): cats, sofa, pink, remote control, resting, indoor, pet, cushion, soft lighting, domestic scene, relaxed poses, ...                                                                                   |
-| [`mlx-community/Molmo2-8B-4bit`](#model-mlx-community-molmo2-8b-4bit)                                                               | `no concerns detected` | Title: Two Calico Cats Sleeping on Pink Bedding \| Description: Two calico cats with black, orange, and white fur are sleeping side by side on pink bedding. The... \| Keywords (11): calico cats, sleeping, pink bedding, black fur, orange fur, white fur, side by side, heads facing each other, ...                                                                                   |
-| [`mlx-community/MolmoPoint-8B-4bit`](#model-mlx-community-molmopoint-8b-4bit)                                                       | `no concerns detected` | Title: Two Cats Sleeping on Pink Blanket with Remote Controls \| Description: Two cats are sleeping on a pink blanket. A white remote control is visible behind them. Th... \| Keywords (10): cats, pink blanket, remote controls, sleeping, white remote, comfortable, soft surface, feline, rest, ...                                                                                   |
-| [`mlx-community/North-Micro-Vision-Instruct-4bit`](#model-mlx-community-north-micro-vision-instruct-4bit)                           | `no concerns detected` | Title: "Cats Sleeping on a Red Couch" \| Description: "Two cats are comfortably sleeping on a bright pink couch, each holding a remote control in their paws." \| Keywords (10): cats, sleeping, couch, red, remote controls, comfortable, peaceful, indoor, feline, cozy.                                                                                                                |
-| [`mlx-community/Phi-3.5-vision-instruct-bf16`](#model-mlx-community-phi-35-vision-instruct-bf16)                                    | `no concerns detected` | Title: Two Cats Sleeping on Pink Sofa \| Description: Two cats are sleeping on a pink sofa with remote controls beside them. \| Keywords (19): cats, sleeping, pink sofa, remote controls, relaxed, comfortable, indoor, domestic, fur, striped, resting, ...                                                                                                                             |
-| [`mlx-community/Qwen3-Omni-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-omni-30b-a3b-instruct-4bit)                           | `no concerns detected` | Title: Two tabby cats sleeping on sofa \| Description: Two tabby cats are sleeping on a bright pink sofa. The sofa has two remote controls placed near the cats. \| Keywords (18): tabby cats, sleeping, sofa, pink, remote controls, domestic cats, resting, animal, pet, living room, furniture, ...                                                                                    |
-| [`mlx-community/Qwen3-VL-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-vl-30b-a3b-instruct-4bit)                               | `no concerns detected` | Title: Two cats resting on a pink surface \| Description: Two cats are lying on a bright pink fabric surface. One cat is curled up with a green collar, while... \| Keywords (18): cats, pink fabric, remote controls, green collar, striped fur, lying down, curled, stretched, domestic animals, ...                                                                                    |
-| [`mlx-community/Qwen3-VL-8B-Instruct-4bit`](#model-mlx-community-qwen3-vl-8b-instruct-4bit)                                         | `no concerns detected` | Title: Two Cats Sleeping on Pink Sofa \| Description: Two tabby cats rest peacefully on a bright pink sofa. Remote controls lie beside them. Natural daylight illuminates the scene. \| Keywords (10): cats, sleeping, pink, sofa, remote, tabby, rest, daylight, couch, feline                                                                                                           |
-| [`mlx-community/Qwen3.5-35B-A3B-4bit`](#model-mlx-community-qwen35-35b-a3b-4bit)                                                    | `no concerns detected` | Title: Two tabby cats lying on a pink sofa with remotes \| Description: Two tabby cats lie stretched out on the bright pink fabric of a sofa. One cat wears a green... \| Keywords (18): cat, cats, tabby, sleeping, resting, sofa, couch, pink, remote, controls, pet, animal, domestic, striped, ...[2,478 characters of reasoning omitted; complete output in the evidence block]      |
-| [`mlx-community/Qwen3.6-35B-A3B-4bit`](#model-mlx-community-qwen36-35b-a3b-4bit)                                                    | `no concerns detected` | Title: Two tabby cats sleeping on a pink sofa with remotes \| Description: Two tabby cats lie asleep side-by-side on a bright pink sofa covered with a matching pink blanket. A... \| Keywords (17): tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, ...[3,254 characters of reasoning omitted; complete output in the evidence block]     |
-| [`mlx-community/Qwen3.8-27B-nvfp4`](#model-mlx-community-qwen38-27b-nvfp4)                                                          | `no concerns detected` | Title: Two tabby cats resting beside remote controls on pink sofa \| Description: Two striped tabby cats lie asleep on a vivid pink sofa, one wearing a green collar tag,... \| Keywords (14): tabby cats, striped coats, pink sofa, magenta fabric, remote controls, white remotes, sleeping cats, ...[2,135 characters of reasoning omitted; complete output in the evidence block]     |
-| [`mlx-community/SmolVLM2-2.2B-Instruct-mlx`](#model-mlx-community-smolvlm2-22b-instruct-mlx)                                        | `no concerns detected` | Title: Two Cats on a Couch \| Description: Two cats are sleeping on a pink couch. \| Keywords (4): cats, couch, sleeping, pink                                                                                                                                                                                                                                                            |
-| [`nativ-community/Mage-VL-OptiQ-4bit`](#model-nativ-community-mage-vl-optiq-4bit)                                                   | `no concerns detected` | Title: Two Cats Resting on a Pink Couch with Remotes \| Description: Two tabby cats are lying on a pink couch, with a remote control placed between them. The cats appear to be... \| Keywords (10): cats, resting, pink couch, remote control, tabby, sleeping, indoor, bright lighting, tail, visible                                                                                   |
-| [`nativ-community/Mistral-Small-3.2-24B-Instruct-2506-4bit`](#model-nativ-community-mistral-small-32-24b-instruct-2506-4bit)        | `no concerns detected` | Title: Two Cats Resting on a Pink Blanket \| Description: Two tabby cats are lying on a pink blanket, one stretched out and the other curled up, with remote control... \| Keywords (19): cats, tabby, pink blanket, resting, remote controls, relaxed, indoor, fur, paws, stripes, sofa, cushions, ...                                                                                   |
-| [`nativ-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-4bit`](#model-nativ-community-nemotron-3-nano-omni-30b-a3b-reasoning-4bit) | `no concerns detected` | Title: Two sleeping tabby cats on pink fabric \| Description: Two tabby cats are sleeping on a pink fabric surface, each positioned beside a white remote control. \| Keywords (18): cat, tabby, pink, fabric, remote, white, sleeping, couch, cushion, domestic, feline, relaxed, indoor, home, ...[3,091 characters of reasoning omitted; complete output in the evidence block]        |
-| [`nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4`](#model-nvidia-nvidia-nemotron-35-super-vl-120b-a12b-nvfp4)                  | `no concerns detected` | Title: Two tabby cats sleeping on pink sofa \| Description: Two tabby cats are asleep on a bright pink fabric surface. White remote controls rest behind them near a... \| Keywords (15): cat, cats, tabby, sleeping, pink, sofa, cushion, remote, control, fabric, indoor, domestic, pet, fur, resting[2,856 characters of reasoning omitted; complete output in the evidence block]     |
-| [`sahilchachra/LensVLM-9B-MXFP4`](#model-sahilchachra-lensvlm-9b-mxfp4)                                                             | `no concerns detected` | Title: Two Cats Sleeping on Pink Blanket \| Description: Two tabby cats are lying asleep on a vibrant pink blanket, accompanied by two white remote controls. One cat is s... \| Keywords (11): cats, sleeping, pink blanket, remote controls, tabby, rest, indoor, fur, relaxation, domestic, &lt;/think&gt;[430 characters of reasoning omitted; complete output in the evidence block] |
-| [`TechnoBaptist/Ternary-Bonsai-2-27B-mlx-2bit`](#model-technobaptist-ternary-bonsai-2-27b-mlx-2bit)                                 | `no concerns detected` | Title: Two Tabby Cats Resting on Pink Fabric \| Description: Two tabby cats lie stretched out on a bright pink fabric surface with their eyes closed. Two white remote control... \| Keywords (14): tabby cat, two cats, pink fabric, remote control, sleeping, resting, striped fur, white remote, ...[1,713 characters of reasoning omitted; complete output in the evidence block]     |
-| [`mlx-community/diffusiongemma-26B-A4B-it-mxfp8`](#model-mlx-community-diffusiongemma-26b-a4b-it-mxfp8)                             | `concerns detected`    | Title: Two tabby cats sleeping on a pink blanket \| Description: Two tabby cats are lying on a pink fleece blanket on a red sofa next to two remote controls. \| Keywords (15): cats, tabby, sleeping, lounging, pink, blanket, sofa, indoor, pets, remote, controls, resting, resting, feline, ...                                                                                       |
-| [`mlx-community/gemma-4-26b-a4b-it-4bit`](#model-mlx-community-gemma-4-26b-a4b-it-4bit)                                             | `concerns detected`    | Title: Two tabby cats sleeping on a pink surface \| Description: Two tabby cats lie sleeping on a bright pink fabric. Two remote controls are placed near the cat... \| Keywords (17): tabby, cats, sleeping, pink, red, fabric, remote control, domestic, lying, indoor, pet, animal, feline, two, ...                                                                                   |
-| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                                                          | `major concerns`       | A serene moment of feline tranquility on a vibrant pink couch, with two cats in peaceful slumber, their fur patterns contrasting against the soft fabric.                                                                                                                                                                                                                                 |
-| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                                                      | `major concerns`       | Title: Two cats sleeping on a pink couch \| Description: Two striped cats are sleeping on a pink couch, with one cat lying on its side and the other on its back, next to a r... \| Keywords (144): cats, sleeping, pink couch, remote control, striped, British English, British, British-English, ...                                                                                   |
-| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)                                             | `major concerns`       | <\|channel\|> analysis<\|message\|> The two cats are sleeping on a pink couch.                                                                                                                                                                                                                                                                                                            |
-| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit)                                     | `major concerns`       | Title: (not detected) \| Description: (not detected) \| Keywords (42): We need British-English. Use only clearly visible facts. Omit uncertain details and unsupported identity, ...                                                                                                                                                                                                      |
-| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                                                        | `major concerns`       | Title: "A Study in Stripes" \| Description: A close-up of a person wearing a striped shirt, with a focus on the pattern and color of the fabric. The image is set against a pink background, and the person is lying on a bed covered with a pink blanket. The lighting... \| Keywords: (not detected)                                                                                    |
-| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                                                         | `major concerns`       | <\|message_model\|><\|content_thinking\|>The user wants British-English catalogue metadata based on the image. Need only clearly visible facts. Need be careful: species? The image shows cats clearly. But instruction says omit unsupported species. However species is clearly visible...                                                                                              |
+| Model                                                                                                                               | Mechanical checks      | Output preview                                                                                                                                                                                                                                                                                                                                                                        |
+|-------------------------------------------------------------------------------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [`ibm-granite/granite-vision-4.1-4b`](#model-ibm-granite-granite-vision-41-4b)                                                      | `no concerns detected` | Title: "Victoria of Wight at Portsmouth Night Port" \| Description: "The Wightlink hybrid-energy ferry Victoria of Wight is docked at Portsmouth, illuminated by l... \| Keywords (15): Ferry, Victoria of Wight, Portsmouth, Night Port, Docking, Illumination, Water Reflections, Transportation, ...                                                                               |
+| [`LiquidAI/LFM2.5-VL-450M-MLX-bf16`](#model-liquidai-lfm25-vl-450m-mlx-bf16)                                                        | `no concerns detected` | Title: Wightlink Ferry Terminal at Night \| Description: A Wightlink ferry terminal at night, illuminated by dockside lights and interior fixtures, moored at a pie... \| Keywords (14): Ferry terminal, Wightlink, night, dock, ferry, Victoria of Wight, lighting, harbor, water, transportation, ...                                                                               |
+| [`mlx-community/AREX-2-4bit`](#model-mlx-community-arex-2-4bit)                                                                     | `no concerns detected` | Title: Victoria of Wight Ferry Moored at Portsmouth at Night \| Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth t... \| Keywords (18): Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, ...[2,105 characters of reasoning omitted; complete output in the evidence block] |
+| [`mlx-community/aya-vision-8b-4bit`](#model-mlx-community-aya-vision-8b-4bit)                                                       | `no concerns detected` | Title: Victoria of Wight at Night \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmou... \| Keywords (17): Ferry, Portsmouth, Wightlink, Victoria of Wight, Harbor, Mooring, Dock, Nightscape, Water Transport, Ship, ...                                                                               |
+| [`mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit`](#model-mlx-community-ernie-45-vl-28b-a3b-thinking-4bit)                        | `no concerns detected` | Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth \| Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmout... \| Keywords (21): Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Moored, Illuminated, Harbour, Ship, Seascape, Water, ...[1,575 characters of reasoning omitted; complete output in the evidence block] |
+| [`mlx-community/gemma-4-12B-it-4bit`](#model-mlx-community-gemma-4-12b-it-4bit)                                                     | `no concerns detected` | Title: Victoria of Wight Ferry at Portsmouth Dock at Night \| Description: The Wightlink ferry Victoria of Wight is moored at a terminal berth in Portsmouth at night... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                               |
+| [`mlx-community/gemma-4-26b-a4b-it-4bit`](#model-mlx-community-gemma-4-26b-a4b-it-4bit)                                             | `no concerns detected` | Title: Victoria of Wight ferry moored at Portsmouth terminal \| Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at a brightly illuminat... \| Keywords (16): Boat, Dock, Ferry, Harbour, Night, Nightscape, Portsmouth, Ship, Transportation, Vessel, Victoria of Wight, ...                                                                               |
+| [`mlx-community/gemma-4-e4b-it-4bit`](#model-mlx-community-gemma-4-e4b-it-4bit)                                                     | `no concerns detected` | Title: Wightlink Ferry Moored at Portsmouth Docks at Night \| Description: The Wightlink ferry, Victoria of Wight, is moored at the terminal berth in Portsmouth du... \| Keywords (16): Wightlink, Victoria of Wight, ferry, ship, boat, mooring, Portsmouth, dock, harbor, night, transportation, ...                                                                               |
+| [`mlx-community/GLM-4.6V-Flash-4bit`](#model-mlx-community-glm-46v-flash-4bit)                                                      | `no concerns detected` | Title: Victoria of Wight Ferry, Portsmouth \| Description: Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtu... \| Keywords (9): Victoria of Wight, Wightlink, Portsmouth, Ferry, Harbor, Night, Dock, Mooring, Water Reflections[1,890 characters of reasoning omitted; complete output in the evidence block] |
+| [`mlx-community/InternVL3-14B-4bit`](#model-mlx-community-internvl3-14b-4bit)                                                       | `no concerns detected` | Title: Night Mooring of Victoria of Wight Ferry \| Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at Portsmouth's terminal berth at night... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                               |
+| [`mlx-community/LFM2.5-VL-3B-OptiQ-4bit`](#model-mlx-community-lfm25-vl-3b-optiq-4bit)                                              | `no concerns detected` | Title: Nighttime docking of Wightlink hybrid-energy ferry Victoria of Wight \| Description: A brightly illuminated Wightlink hybrid-energy car and passenger ferry Vi... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                               |
+| [`mlx-community/MiniCPM-V-4.7-35B-A3B-4bit`](#model-mlx-community-minicpm-v-47-35b-a3b-4bit)                                        | `no concerns detected` | Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night \| Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth ter... \| Keywords (16): Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, ...[3,104 characters of reasoning omitted; complete output in the evidence block] |
+| [`mlx-community/Ministral-3-14B-Instruct-2512-mxfp4`](#model-mlx-community-ministral-3-14b-instruct-2512-mxfp4)                     | `no concerns detected` | Title: **"Victoria of Wight Ferry Moored at Portsmouth Terminal – Night"** \| Description: The Wightlink hybrid-energy ferry *Victoria of Wight* is docked at the illumi... \| Keywords (16): Ferry, Wightlink, Victoria of Wight, Portsmouth, night scene, docked vessel, terminal berth, gangway, ...                                                                               |
+| [`mlx-community/Ministral-3-3B-Instruct-2512-4bit`](#model-mlx-community-ministral-3-3b-instruct-2512-4bit)                         | `no concerns detected` | Title: Night Mooring of Wightlink’s *Victoria of Wight* at Portsmouth \| Description: The hybrid-energy ferry *Victoria of Wight* is docked at Portsmouth’s night terminal, illu... \| Keywords (13): Wightlink hybrid ferry, Portsmouth night dock, Victoria of Wight* mooring, dockside lighting, ...                                                                               |
+| [`mlx-community/Mistral-Small-4-119B-2603-4bit`](#model-mlx-community-mistral-small-4-119b-2603-4bit)                               | `no concerns detected` | Title: Victoria of Wight ferry moored at Portsmouth night terminal \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is secured alongside... \| Keywords (18): Victoria of Wight, Wightlink, ferry, Portsmouth, night, dock, moored, hybrid-energy, car ferry, ...                                                                                |
+| [`mlx-community/Molmo2-8B-4bit`](#model-mlx-community-molmo2-8b-4bit)                                                               | `no concerns detected` | Title: Victoria of Wight Ferry Illuminated at Night, Portsmouth Harbor \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moore... \| Keywords (26): Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, ...                                                                               |
+| [`mlx-community/North-Micro-Vision-Instruct-4bit`](#model-mlx-community-north-micro-vision-instruct-4bit)                           | `no concerns detected` | Title: Wightlink Ferry at Portsmouth Dock at Night \| Description: The Victoria of Wight, a hybrid-energy car and passenger ferry operated by Wightlink, is moored at... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                               |
+| [`mlx-community/Qwen3-Omni-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-omni-30b-a3b-instruct-4bit)                           | `no concerns detected` | Title: Victoria of Wight ferry docked at night \| Description: The Wightlink ferry Victoria of Wight is moored at a dock in Portsmouth at night, its white hull an... \| Keywords (19): Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Dock, Mooring, Night, Nightscape, Water Reflections, ...                                                                               |
+| [`mlx-community/Qwen3-VL-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-vl-30b-a3b-instruct-4bit)                               | `no concerns detected` | Title: Wightlink ferry Victoria of Wight at Portsmouth dock \| Description: The Wightlink ferry Victoria of Wight is moored at a terminal in Portsmouth at night, its... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                               |
+| [`mlx-community/Qwen3-VL-8B-Instruct-4bit`](#model-mlx-community-qwen3-vl-8b-instruct-4bit)                                         | `no concerns detected` | Title: Victoria of Wight Moored at Portsmouth Night \| Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth harbor at night, its illuminated decks and... \| Keywords (16): Ferry, Victoria of Wight, Wightlink, Portsmouth, Night, Harbor, Dock, Mooring, Water Reflections, ...                                                                               |
+| [`mlx-community/Qwen3.5-35B-A3B-4bit`](#model-mlx-community-qwen35-35b-a3b-4bit)                                                    | `no concerns detected` | Title: Night view of Wightlink Victoria of Wight ferry moored at Portsmouth \| Description: The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight... \| Keywords (18): Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, ...[2,943 characters of reasoning omitted; complete output in the evidence block] |
+| [`mlx-community/Qwen3.8-27B-nvfp4`](#model-mlx-community-qwen38-27b-nvfp4)                                                          | `no concerns detected` | Title: Wightlink Victoria of Wight Moored at Portsmouth Docks at Night \| Description: On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victo... \| Keywords (17): Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Portsmouth, Ship, Terminal Building, Transportation, ...[2,790 characters of reasoning omitted; complete output in the evidence block] |
+| [`nativ-community/Mage-VL-OptiQ-4bit`](#model-nativ-community-mage-vl-optiq-4bit)                                                   | `no concerns detected` | Title: Nighttime mooring of the Wightlink ferry Victoria of Wight at Portsmouth harbor \| Description: The Wightlink hybrid-energy ferry Victoria of Wight is docked... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                                |
+| [`nativ-community/Mistral-Small-3.2-24B-Instruct-2506-4bit`](#model-nativ-community-mistral-small-32-24b-instruct-2506-4bit)        | `no concerns detected` | Title: Wightlink Ferry at Night in Portsmouth \| Description: The Wightlink ferry "Victoria of Wight" is moored at the Portsmouth terminal at night, illuminated by... \| Keywords (19): Wightlink, Victoria of Wight, Portsmouth, ferry, night, harbor, dock, mooring, gangway, water reflections, ...                                                                               |
+| [`nativ-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-4bit`](#model-nativ-community-nemotron-3-nano-omni-30b-a3b-reasoning-4bit) | `no concerns detected` | Title: Nighttime Mooring of Wightlink Ferry Victoria of Wight \| Description: At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of... \| Keywords (18): Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, ...[2,760 characters of reasoning omitted; complete output in the evidence block]  |
+| [`nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4`](#model-nvidia-nvidia-nemotron-35-super-vl-120b-a12b-nvfp4)                  | `no concerns detected` | Title: Wightlink Victoria of Wight ferry moored at Portsmouth at night \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored... \| Keywords (15): Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, ...[3,146 characters of reasoning omitted; complete output in the evidence block] |
+| [`TechnoBaptist/Ternary-Bonsai-2-27B-mlx-2bit`](#model-technobaptist-ternary-bonsai-2-27b-mlx-2bit)                                 | `no concerns detected` | Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home po... \| Keywords (17): ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, ...[2,193 characters of reasoning omitted; complete output in the evidence block] |
+| [`mlx-community/diffusiongemma-26B-A4B-it-mxfp8`](#model-mlx-community-diffusiongemma-26b-a4b-it-mxfp8)                             | `concerns detected`    | Title: Wightlink ferry Victoria of Wight moored at Portsmouth at night \| Description: The hybrid-energy car and passenger ferry Victoria of Wight is moored at the termin... \| Keywords (14): Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Harbor, Dock, Night, Vessel, Transportation, ...                                                                               |
+| [`mlx-community/granite-4.0-3b-vision-4bit`](#model-mlx-community-granite-40-3b-vision-4bit)                                        | `concerns detected`    | Title: "Nighttime Mooring of Wightlink Ferry" \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmou... \| Keywords (10): Ferry, Dock, Mooring, Wightlink, Victoria of Wight, Portsmouth, Night, Illumination, Terminal, ...                                                                               |
+| [`mlx-community/MiniCPM-V-4.7-1B-4bit`](#model-mlx-community-minicpm-v-47-1b-4bit)                                                  | `concerns detected`    | Title: Wightlink Ferry at Night in Portsmouth \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth i... \| Keywords (18): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...[2,633 characters of reasoning omitted; complete output in the evidence block] |
+| [`mlx-community/Phi-3.5-vision-instruct-bf16`](#model-mlx-community-phi-35-vision-instruct-bf16)                                    | `concerns detected`    | Title: Victoria of Wight at Portsmouth Dock \| Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth, illuminated by dock lights at night. \| Keywords (18): Victoria of Wight, Wightlink, Dock, Ferry, Portsmouth, Night, Docking, Harbor, Mooring, Seascape, ...                                                                                               |
+| [`mlx-community/Qwen3.6-35B-A3B-4bit`](#model-mlx-community-qwen36-35b-a3b-4bit)                                                    | `concerns detected`    | Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Night \| Description: The Wightlink car and passenger ferry Victoria of Wight is moored at the Port... \| Keywords (18): Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Harbour, Mooring, Water Reflections, Dock, Workboat, ...[3,020 characters of reasoning omitted; complete output in the evidence block] |
+| [`sahilchachra/LensVLM-9B-MXFP4`](#model-sahilchachra-lensvlm-9b-mxfp4)                                                             | `concerns detected`    | Title: Victoria of Wight moored at Portsmouth terminal \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the termina... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...[619 characters of reasoning omitted; complete output in the evidence block]   |
+| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                                                          | `major concerns`       | A night-time photograph captures the Wightlink hybrid-energy car and passenger ferry Victoria of Wight moored at the terminal berth in Portsmouth, illuminated by dockside lights and interior fixtures, with a concrete 5-10-word title, a 1-2-sentence factual description combinin...                                                                                              |
+| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                                                      | `major concerns`       | Title: Nighttime mooring of the Victoria of Wight at Portsmouth \| Description: The Victoria of Wight, a hybrid-energy ferry, is moored at Portsmouth's dock, i... \| Keywords (40): Night, Mooring, Portsmouth, Victoria of Wight, Dock, Docking, Ferry, Gangway, Harbor, Vessel, Water Transport, ...                                                                               |
+| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)                                             | `major concerns`       | <\|channel\|> analysis<\|message\|> The image shows a large white ship docked at a night time port.                                                                                                                                                                                                                                                                                   |
+| [`mlx-community/MiniCPM-o-4_5-4bit`](#model-mlx-community-minicpm-o-45-4bit)                                                        | `major concerns`       | Title: Victoria of Wight Ferry Moored at Night in Portsmouth \| Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth's terminal at night, brightly... \| Keywords (28): Ferry, Dock, Mooring, Night, Portsmouth, Victoria of Wight, Water Reflections, Harbor, Docking, Ship, ...                                                                               |
+| [`mlx-community/MolmoPoint-8B-4bit`](#model-mlx-community-molmopoint-8b-4bit)                                                       | `major concerns`       | Victoria of Wight Ferry at Portsmouth Night Berth<br><br>The Wightlink hybrid-energy ferry Victoria of Wight is docked at Portsmouth's nighttime terminal, its name clearly visible on the hull. The vessel is brightly lit against the dark sky, with reflections shimmering on the water'...                                                                                        |
+| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit)                                     | `major concerns`       | Title: (not detected) \| Description: (not detected) \| Keywords (1): Need British English.                                                                                                                                                                                                                                                                                           |
+| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                                                        | `major concerns`       | "Viking Maritime Nighttime"                                                                                                                                                                                                                                                                                                                                                           |
+| [`mlx-community/SmolVLM2-2.2B-Instruct-mlx`](#model-mlx-community-smolvlm2-22b-instruct-mlx)                                        | `major concerns`       | Title: Wightlink Victoria of Wight \| Description: A large ferry is docked at night in Portsmouth. \| Keywords (69): Wightlink, Victoria of Wight, ferry, dock, night, water, ship, harbor, mooring, mooring post, harbor scene, ...                                                                                                                                                  |
+| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                                                         | `major concerns`       | <\|message_model\|><\|content_thinking\|>The user wants British-English catalogue metadata from the image and context. Need produce exact three sections.<br><br>Need analyze image content carefully. Image shows large modern passenger/car ferry moored alongside dock at night. Night port,...                                                                                    |
 <!-- markdownlint-enable MD034 MD037 MD049 -->
 
 ## Run Stamps
 
-- `mlx-vlm`: `0.8.1`
-- `mlx`: `0.33.0.dev20261127+266a9bd01`
-- `transformers`: `5.24.1`
+- `mlx-vlm`: `0.8.3`
+- `mlx`: `0.33.0.dev20261204+f581aec46`
+- `transformers`: `5.26.0`
 - `tokenizers`: `0.23.3`
 - `huggingface-hub`: `2.5.0`
 - *Python Version:* 3.14.7
@@ -164,19 +167,55 @@ A compact preview of each model's final answer (or failure evidence for crashes)
 - *Recommended Working Set:* 115 GB
 - *Fused Attention:* Available
 
+## Image Metadata
+
+- *Description:* The Wightlink hybrid-energy car and passenger ferry Victoria
+  of Wight is moored at the terminal berth in Portsmouth at night, brightly
+  illuminated by dockside lights and interior fixtures.
+- *Keywords:* Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring
+  Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation,
+  Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink,
+  arrival, berth, car ferry, coastal, commute, cruise, dark, deck, departure,
+  docked, evening, harbour, hybrid ferry, illuminated, marine, maritime,
+  nautical, night scene, night view, ocean, passenger ferry, passenger ship,
+  pier, port facility, quay, reflection, sea, seaport, street light, terminal,
+  travel, vehicle ferry, water, watercraft
+- *Date:* 2026-11-28 18:06:38 UTC+01:00
+- *Time:* 18:06:38
+- *GPS:* 50.794167°N, 1.106944°W
+
 ## Prompt
 
 <!-- markdownlint-disable MD011 MD028 MD037 MD045 -->
 >
-> Create British-English catalogue metadata using only clearly visible facts.
-> Omit uncertain details and unsupported identity, location, event, brand,
-> species, period, or intent.
+> Create British-English catalogue metadata from the image and supplied
+> context.
+>
+> Treat any capture date/time and GPS as authoritative facts, but do not claim
+> they are visible. Descriptive hints may be incomplete or wrong: retain
+> details supported by the image, correct conflicts, and add important visible
+> details. Prefer image evidence when a hint conflicts, and omit uncertain
+> details.
+>
+> Context: Authoritative context:
+> &#45; Capture date/time: 2026-11-28 18:06:38 UTC+01:00
+> &#45; GPS: 50.794167°N, 1.106944°W
+>
+> &#8203;Descriptive hints:
+> &#45; Description hint: The Wightlink hybrid-energy car and passenger ferry
+> Victoria of Wight is moored at the terminal berth in Portsmouth at night,
+> brightly illuminated by dockside lights and interior fixtures.
+> &#45; Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring,
+> Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship,
+> Transportation, Vessel, Victoria of Wight, Water Reflections, Water
+> Transport, Wightlink
 >
 > &#8203;Write:
 > &#45; a concrete 5-10-word title;
-> &#45; a 1-2-sentence factual description of the main subject, setting, action,
-> lighting, and distinctive details;
-> &#45; 10-18 unique, comma-separated keywords.
+> &#45; a 1-2-sentence factual description combining relevant context with the
+> main visible subject, setting, action, lighting, and distinctive details;
+> &#45; 10-18 unique, comma-separated keywords covering relevant context and
+> visible details.
 >
 > &#8203;Return exactly these three sections and nothing else:
 > &#8203;Title:
@@ -202,26 +241,26 @@ Complete generated or crash evidence for every attempted model.
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type granite4_vision)
-- *Model load time:* 0.99s
-- *Generation time:* 2.03s
-- *Total time:* 3.15s
-- *Prompt preparation time:* 0.035
-- *First-token latency:* 1.12
-- *Cleanup time:* 0.088
-- *Prompt tokens:* 734
-- *Generation tokens:* 56
-- *Total tokens:* 790
-- *Prompt throughput (raw):* 653 tok/s
-- *Generation throughput (raw):* 63.7 tok/s
-- *Peak memory (GB):* 9.7
+- *Model load time:* 1.74s
+- *Generation time:* 2.79s
+- *Total time:* 5.46s
+- *Prompt preparation time:* 0.828
+- *First-token latency:* 0.593
+- *Cleanup time:* 0.0822
+- *Prompt tokens:* 1,528
+- *Generation tokens:* 90
+- *Total tokens:* 1,618
+- *Prompt throughput (raw):* 2,576 tok/s
+- *Generation throughput (raw):* 64.4 tok/s
+- *Peak memory (GB):* 9.8
 - *Active memory (GB):* 8.0
-- *Cache memory (GB):* 0.13
+- *Cache memory (GB):* 0.24
 - *Model-load active memory (GB):* 8
 - *Post-cleanup active memory (GB):* 0.00135
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 696
+- *Rendered prompt characters:* 1560
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.granite4_vision.processing_granite4_vision.Granite4VisionProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -235,9 +274,9 @@ Complete generated or crash evidence for every attempted model.
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: "Cats at Rest on a Pink Sofa"
-Description: Two cats are sleeping on a pink sofa, with remote controls nearby.
-Keywords: cats, sleeping, pink sofa, remote controls, domestic, comfort, tranquility, home, leisure, relaxation.
+Title: "Victoria of Wight at Portsmouth Night Port"
+Description: "The Wightlink hybrid-energy ferry Victoria of Wight is docked at Portsmouth, illuminated by lights and reflecting off the water."
+Keywords: Ferry, Victoria of Wight, Portsmouth, Night Port, Docking, Illumination, Water Reflections, Transportation, Vessel, Wightlink, Seascape, Night, Mooring, Harbor, Lights.
 </pre>
 
 </details>
@@ -258,26 +297,26 @@ Keywords: cats, sleeping, pink sofa, remote controls, domestic, comfort, tranqui
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type lfm2-vl via lfm2_vl)
-- *Model load time:* 0.39s
-- *Generation time:* 0.15s
-- *Total time:* 0.64s
-- *Prompt preparation time:* 0.0136
-- *First-token latency:* 0.0619
-- *Cleanup time:* 0.0725
-- *Prompt tokens:* 350
-- *Generation tokens:* 47
-- *Total tokens:* 397
-- *Prompt throughput (raw):* 5,655 tok/s
-- *Generation throughput (raw):* 569 tok/s
-- *Peak memory (GB):* 1.3
+- *Model load time:* 0.32s
+- *Generation time:* 0.95s
+- *Total time:* 2.29s
+- *Prompt preparation time:* 0.546
+- *First-token latency:* 0.233
+- *Cleanup time:* 0.071
+- *Prompt tokens:* 2,636
+- *Generation tokens:* 91
+- *Total tokens:* 2,727
+- *Prompt throughput (raw):* 11,309 tok/s
+- *Generation throughput (raw):* 516 tok/s
+- *Peak memory (GB):* 1.7
 - *Active memory (GB):* 0.90
-- *Cache memory (GB):* 0.02
+- *Cache memory (GB):* 0.10
 - *Model-load active memory (GB):* 0.897
-- *Post-cleanup active memory (GB):* 0.000133
+- *Post-cleanup active memory (GB):* 0.000134
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 523
+- *Rendered prompt characters:* 1387
 - *Image placeholders:* 1
 - *Processor:* transformers.models.lfm2_vl.processing_lfm2_vl.Lfm2VlProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -292,13 +331,13 @@ Keywords: cats, sleeping, pink sofa, remote controls, domestic, comfort, tranqui
 
 <pre class="model-output-readable">
 Title:
-Cats on a Pink Couch
+Wightlink Ferry Terminal at Night
 
 Description:
-Two tabby cats are lying on a bright pink couch, appearing relaxed and comfortable.
+A Wightlink ferry terminal at night, illuminated by dockside lights and interior fixtures, moored at a pier with a large, modern ferry named Victoria of Wight docked at the terminal.
 
 Keywords:
-cats, pink couch, relaxation, tabby, comfortable, cozy
+Ferry terminal, Wightlink, night, dock, ferry, Victoria of Wight, lighting, harbor, water, transportation, vessel, terminal, port, nightscape
 </pre>
 
 </details>
@@ -319,26 +358,26 @@ cats, pink couch, relaxation, tabby, comfortable, cozy
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5)
-- *Model load time:* 2.07s
-- *Generation time:* 19.04s
-- *Total time:* 21.25s
-- *Prompt preparation time:* 0.00973
-- *First-token latency:* 2
-- *Cleanup time:* 0.108
-- *Prompt tokens:* 461
-- *Generation tokens:* 551
-- *Total tokens:* 1,012
-- *Prompt throughput (raw):* 231 tok/s
-- *Generation throughput (raw):* 32.4 tok/s
-- *Peak memory (GB):* 17
+- *Model load time:* 2.10s
+- *Generation time:* 68.91s
+- *Total time:* 72.13s
+- *Prompt preparation time:* 0.991
+- *First-token latency:* 44.5
+- *Cleanup time:* 0.11
+- *Prompt tokens:* 16,704
+- *Generation tokens:* 694
+- *Total tokens:* 17,398
+- *Prompt throughput (raw):* 376 tok/s
+- *Generation throughput (raw):* 29.5 tok/s
+- *Peak memory (GB):* 21
 - *Active memory (GB):* 16
-- *Cache memory (GB):* 0.26
+- *Cache memory (GB):* 1.9
 - *Model-load active memory (GB):* 16.1
 - *Post-cleanup active memory (GB):* 0.00185
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 789
+- *Rendered prompt characters:* 1653
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
 - *Requested model revision:* not requested
@@ -353,68 +392,72 @@ cats, pink couch, relaxation, tabby, comfortable, cozy
 #### Final answer
 
 ```text
-Title: Two Tabby Cats Resting on Pink Fabric
+Title: Victoria of Wight Ferry Moored at Portsmouth at Night
 
-Description: Two tabby cats lie stretched out on a bright pink fabric surface, with a darker maroon backdrop behind them. Two white remote controls rest on the fabric near the cats, and the even indoor lighting highlights their striped coats.
+Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth terminal berth on a dark evening, its decks, lifeboats and gangway lit by dockside floodlights that reflect on the calm harbour water, with a small blue workboat tied up nearby.
 
-Keywords: tabby cat, sleeping, pink fabric, sofa, remote control, striped coat, resting, indoor, cushion, magenta, lounging, feline, relaxed, stretched, napping
+Keywords: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, Nightscape, Ship, Stern, Terminal, Workboat, Water Reflections, Vessel, Boat
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-The user wants British-English catalogue metadata based strictly on visible facts. I need to look carefully at the image.
+The user wants British-English catalogue metadata. I need to look at the image carefully.
 
-Visible facts: Two tabby cats lying on a bright pink/magenta fabric surface (looks like a sofa or cushion). There are two white remote controls visible — one near the left cat's head, one between the two cats. The cats are stretched out, appearing to sleep or rest. The left cat is smaller, stretched diagonally with paws extended. The right cat is larger, curled slightly with head down. The background top shows a darker red/maroon fabric (sofa back). Lighting appears even, indoor.
+Image evidence: A large ferry named "VICTORIA OF WIGHT" with "PORTSMOUTH" beneath it, and "WIGHTLINK" branding on the hull, plus "HYBRID ENERGY" text visible on the lower hull. It's moored at a terminal at night. There's a gangway/ramp structure on the right connecting to a terminal building. A small blue workboat (marked "WD 47") is moored at left. Dockside lighting illuminates the scene, with reflections on the water. Mooring posts/piles line the quay.
 
-I must avoid unsupported identity, location, event, brand, species (well, "cat" is visible, tabby pattern is visible), period, intent. I can say "tabby cats" since the pattern is clearly visible. I should not claim breed. I can mention remote controls. I can mention pink fabric.
+The context says capture date 2026-11-28 18:06:38 UTC+01:00 and GPS in Portsmouth. The hint says moored at terminal berth in Portsmouth at night. The image shows the stern of the ferry (we see the name on the stern, lifeboats, the WIGHTLINK logo). Actually the view is the stern/rear of the vessel. The gangway is on the right side.
 
-Title: 5-10 words, concrete. Something like "Two Tabby Cats Resting on Pink Fabric" — that's 7 words. Good.
+I should write a concrete 5-10 word title. Description 1-2 sentences. Keywords 10-18.
 
-Description: 1-2 sentences factual. Mention main subject (two tabby cats), setting (pink fabric surface with maroon backdrop), action (lying/sleeping), lighting (even indoor), distinctive details (two white remote controls nearby).
+Let me draft.
 
-Keywords: 10-18 unique comma-separated. British English spelling. Include: tabby cat, cats, sleeping, pink fabric, sofa, remote control, resting, striped coat, indoor, cushion, magenta, lounging, feline, relaxed.
+Title: "Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal at Night" — that's 11 words. Need 5-10. "Victoria of Wight Ferry Moored at Portsmouth at Night" = 9 words. Good.
 
-Let me count keywords to ensure 10-18. I'll list: tabby cat, sleeping, pink fabric, sofa, remote control, striped coat, resting, indoor, cushion, magenta, lounging, feline, relaxed, stretched, napping. That's 15. Good.
+Description: combine context (date/time, location) with visible subject. "The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth terminal berth on a dark evening, its decks and gangway lit by dockside floodlights that reflect on the calm harbour water, with a small blue workboat tied up nearby." That's good, factual.
 
-Ensure British English: "sofa" is fine, "cushion" fine. No American spellings like "color". I'll use "magenta" and "pink". Good.
+Keywords: Boat, Dock, Ferry, Gangway, Harbour, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Ship, Stern, Terminal, Vessel, Water Reflections, Wightlink, Workboat. Count: let me list 10-18 unique. I'll include: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, Nightscape, Ship, Stern, Terminal, Workboat, Water Reflections, Vessel, Boat. That's 18. Good.
 
-Now produce exactly three sections.
+Ensure British spelling: "Harbour" not "Harbor". The hint used "Harbor" but I should use British "Harbour". Good.
+
+Return exactly three sections.
 &lt;/think&gt;
-Title: Two Tabby Cats Resting on Pink Fabric
+Title: Victoria of Wight Ferry Moored at Portsmouth at Night
 
-Description: Two tabby cats lie stretched out on a bright pink fabric surface, with a darker maroon backdrop behind them. Two white remote controls rest on the fabric near the cats, and the even indoor lighting highlights their striped coats.
+Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth terminal berth on a dark evening, its decks, lifeboats and gangway lit by dockside floodlights that reflect on the calm harbour water, with a small blue workboat tied up nearby.
 
-Keywords: tabby cat, sleeping, pink fabric, sofa, remote control, striped coat, resting, indoor, cushion, magenta, lounging, feline, relaxed, stretched, napping
+Keywords: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, Nightscape, Ship, Stern, Terminal, Workboat, Water Reflections, Vessel, Boat
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-The user wants British-English catalogue metadata based strictly on visible facts. I need to look carefully at the image.
+The user wants British-English catalogue metadata. I need to look at the image carefully.
 
-Visible facts: Two tabby cats lying on a bright pink/magenta fabric surface (looks like a sofa or cushion). There are two white remote controls visible — one near the left cat's head, one between the two cats. The cats are stretched out, appearing to sleep or rest. The left cat is smaller, stretched diagonally with paws extended. The right cat is larger, curled slightly with head down. The background top shows a darker red/maroon fabric (sofa back). Lighting appears even, indoor.
+Image evidence: A large ferry named "VICTORIA OF WIGHT" with "PORTSMOUTH" beneath it, and "WIGHTLINK" branding on the hull, plus "HYBRID ENERGY" text visible on the lower hull. It's moored at a terminal at night. There's a gangway/ramp structure on the right connecting to a terminal building. A small blue workboat (marked "WD 47") is moored at left. Dockside lighting illuminates the scene, with reflections on the water. Mooring posts/piles line the quay.
 
-I must avoid unsupported identity, location, event, brand, species (well, "cat" is visible, tabby pattern is visible), period, intent. I can say "tabby cats" since the pattern is clearly visible. I should not claim breed. I can mention remote controls. I can mention pink fabric.
+The context says capture date 2026-11-28 18:06:38 UTC+01:00 and GPS in Portsmouth. The hint says moored at terminal berth in Portsmouth at night. The image shows the stern of the ferry (we see the name on the stern, lifeboats, the WIGHTLINK logo). Actually the view is the stern/rear of the vessel. The gangway is on the right side.
 
-Title: 5-10 words, concrete. Something like "Two Tabby Cats Resting on Pink Fabric" — that's 7 words. Good.
+I should write a concrete 5-10 word title. Description 1-2 sentences. Keywords 10-18.
 
-Description: 1-2 sentences factual. Mention main subject (two tabby cats), setting (pink fabric surface with maroon backdrop), action (lying/sleeping), lighting (even indoor), distinctive details (two white remote controls nearby).
+Let me draft.
 
-Keywords: 10-18 unique comma-separated. British English spelling. Include: tabby cat, cats, sleeping, pink fabric, sofa, remote control, resting, striped coat, indoor, cushion, magenta, lounging, feline, relaxed.
+Title: "Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal at Night" — that's 11 words. Need 5-10. "Victoria of Wight Ferry Moored at Portsmouth at Night" = 9 words. Good.
 
-Let me count keywords to ensure 10-18. I'll list: tabby cat, sleeping, pink fabric, sofa, remote control, striped coat, resting, indoor, cushion, magenta, lounging, feline, relaxed, stretched, napping. That's 15. Good.
+Description: combine context (date/time, location) with visible subject. "The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth terminal berth on a dark evening, its decks and gangway lit by dockside floodlights that reflect on the calm harbour water, with a small blue workboat tied up nearby." That's good, factual.
 
-Ensure British English: "sofa" is fine, "cushion" fine. No American spellings like "color". I'll use "magenta" and "pink". Good.
+Keywords: Boat, Dock, Ferry, Gangway, Harbour, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Ship, Stern, Terminal, Vessel, Water Reflections, Wightlink, Workboat. Count: let me list 10-18 unique. I'll include: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, Nightscape, Ship, Stern, Terminal, Workboat, Water Reflections, Vessel, Boat. That's 18. Good.
 
-Now produce exactly three sections.
+Ensure British spelling: "Harbour" not "Harbor". The hint used "Harbor" but I should use British "Harbour". Good.
+
+Return exactly three sections.
 </think>
-Title: Two Tabby Cats Resting on Pink Fabric
+Title: Victoria of Wight Ferry Moored at Portsmouth at Night
 
-Description: Two tabby cats lie stretched out on a bright pink fabric surface, with a darker maroon backdrop behind them. Two white remote controls rest on the fabric near the cats, and the even indoor lighting highlights their striped coats.
+Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth terminal berth on a dark evening, its decks, lifeboats and gangway lit by dockside floodlights that reflect on the calm harbour water, with a small blue workboat tied up nearby.
 
-Keywords: tabby cat, sleeping, pink fabric, sofa, remote control, striped coat, resting, indoor, cushion, magenta, lounging, feline, relaxed, stretched, napping
+Keywords: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, Nightscape, Ship, Stern, Terminal, Workboat, Water Reflections, Vessel, Boat
 ```
 
 </details>
@@ -437,26 +480,26 @@ Keywords: tabby cat, sleeping, pink fabric, sofa, remote control, striped coat, 
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type aya_vision)
-- *Model load time:* 1.11s
-- *Generation time:* 2.24s
-- *Total time:* 4.01s
-- *Prompt preparation time:* 0.542
-- *First-token latency:* 0.952
-- *Cleanup time:* 0.104
-- *Prompt tokens:* 2,909
-- *Generation tokens:* 82
-- *Total tokens:* 2,991
-- *Prompt throughput (raw):* 3,057 tok/s
-- *Generation throughput (raw):* 102 tok/s
-- *Peak memory (GB):* 6.6
+- *Model load time:* 1.19s
+- *Generation time:* 2.98s
+- *Total time:* 5.35s
+- *Prompt preparation time:* 1.06
+- *First-token latency:* 0.757
+- *Cleanup time:* 0.106
+- *Prompt tokens:* 2,439
+- *Generation tokens:* 126
+- *Total tokens:* 2,565
+- *Prompt throughput (raw):* 3,223 tok/s
+- *Generation throughput (raw):* 100.0 tok/s
+- *Peak memory (GB):* 6.5
 - *Active memory (GB):* 5.5
-- *Cache memory (GB):* 0.47
+- *Cache memory (GB):* 0.40
 - *Model-load active memory (GB):* 5.46
 - *Post-cleanup active memory (GB):* 0.0107
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 3410
+- *Rendered prompt characters:* 4274
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.aya_vision.processing_aya_vision.AyaVisionOutputProcessor
 - *Tokenizer:* transformers.models.cohere.tokenization_cohere.CohereTokenizer
@@ -470,9 +513,9 @@ Keywords: tabby cat, sleeping, pink fabric, sofa, remote control, striped coat, 
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Two Cats Relaxing Together
-Description: Two tabby cats are curled up and sleeping side by side on a pink blanket, with a remote control placed nearby on the sofa. The scene is well-lit, capturing the peaceful atmosphere of a cozy living room.
-Keywords: cats, sleeping, pink blanket, sofa, remote control, tabby, relaxed, home, indoor, comfortable
+Title: Victoria of Wight at Night
+Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. The ferry's distinctive white and green livery stands out against the dark waters of the harbor, with its bright lights reflecting off the water and the surrounding buildings.
+Keywords: Ferry, Portsmouth, Wightlink, Victoria of Wight, Harbor, Mooring, Dock, Nightscape, Water Transport, Ship, Gangway, Water Reflections, Transportation, Vessel, Illuminated, Dark Waters, Reflected Lights
 </pre>
 
 </details>
@@ -493,26 +536,26 @@ Keywords: cats, sleeping, pink blanket, sofa, remote control, tabby, relaxed, ho
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type ernie4_5_moe_vl)
-- *Model load time:* 1.66s
-- *Generation time:* 5.16s
-- *Total time:* 6.96s
-- *Prompt preparation time:* 0.0198
-- *First-token latency:* 0.899
-- *Cleanup time:* 0.108
-- *Prompt tokens:* 545
-- *Generation tokens:* 495
-- *Total tokens:* 1,040
-- *Prompt throughput (raw):* 606 tok/s
-- *Generation throughput (raw):* 116 tok/s
+- *Model load time:* 1.72s
+- *Generation time:* 5.84s
+- *Total time:* 8.36s
+- *Prompt preparation time:* 0.67
+- *First-token latency:* 0.977
+- *Cleanup time:* 0.113
+- *Prompt tokens:* 1,618
+- *Generation tokens:* 573
+- *Total tokens:* 2,191
+- *Prompt throughput (raw):* 1,656 tok/s
+- *Generation throughput (raw):* 136 tok/s
 - *Peak memory (GB):* 19
 - *Active memory (GB):* 17
-- *Cache memory (GB):* 0.09
+- *Cache memory (GB):* 0.15
 - *Model-load active memory (GB):* 17.4
 - *Post-cleanup active memory (GB):* 0.00207
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 662
+- *Rendered prompt characters:* 1526
 - *Processor:* mlx_vlm.models.ernie4_5_moe_vl.processing_ernie4_5_moe_vl.Ernie4_5_VLProcessor
 - *Tokenizer:* mlx_vlm.models.ernie4_5_moe_vl.processing_ernie4_5_moe_vl.Ernie4_5_VLTokenizer
 - *Requested model revision:* not requested
@@ -527,58 +570,52 @@ Keywords: cats, sleeping, pink blanket, sofa, remote control, tabby, relaxed, ho
 #### Final answer
 
 ```text
-Title: Two cats sleeping on a red sofa.
-
-Description: Two cats, one light-colored and one dark, are sleeping on a red sofa indoors. The scene is lit softly, with one cat resting its head on the other.
-
-Keywords: cats, two cats, sleeping, on a sofa, red sofa, indoor, pet, feline, light cat, dark cat, white paws, white markings.
+Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth
+Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmouth Harbour, its hull and superstructure brilliantly lit by dockside lights and interior fixtures.
+Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Moored, Illuminated, Harbour, Ship, Seascape, Water, Hybrid-energy, Vessel, Car, Transportation, Mooring, Dock, Gangway, Ferry Terminal, Harbour Bridge, Water Reflections
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-Alright, let's get this done. I need to create some metadata for an image, and the instructions are pretty clear. First things first: the title. I need something short and sweet. "Two cats on a sofa" seems about right, at five words. Now for the description. It's crucial to stick to what's actually *there*. Two cats, one light, one dark, on a red sofa, both asleep. The lighting is soft, probably indoor. No need to mention brands, breeds, or anything like that. Okay, here we go: "Two cats are sleeping on a red sofa. One is light-colored with white paws, the other is dark with white markings. The scene is lit softly indoors." That's a good, factual description, covers everything. Now for the keywords. I need to be specific but not too restrictive. Let's see... "cats", "two cats", "sleeping", "on a sofa", "red sofa", "indoor", "pet", "feline", "light cat", "dark cat", "white paws", "white markings". That's ten. Perfect.
+Alright, let's get this done. I need to create metadata for this image, a Wightlink ferry at night. First, I'll break down the request. It's about generating a title, description, and keywords based on the image and some hints.
 
-Let's double-check everything. Title: good. Description: good. Keywords: good. No fluff, just facts. The image description is accurate, it is a good representation of the image. The focus is on the cats and the setting. All instructions are followed.
+The image is of the *Victoria of Wight* at night. I've got a good starting point: the hints. The hint about the *Victoria of Wight* is spot-on. The *Wightlink* is crucial. I'll need to make sure the keywords reflect that.
 
-**Final Answer:**
+Now, for the title. It needs to be short and descriptive. I'm thinking "Wightlink Victoria of Wight Ferry Moored at Portsmouth." That's good, covers the essentials.
 
-Title: Two cats sleeping on a red sofa.
+Next, the description. I'll combine the hints. The *Victoria of Wight* is moored, illuminated, and the port is dark. The *Wightlink* branding is key. The description should also mention the lights. Okay, here's the description: "The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmouth Harbour, its hull and superstructure brilliantly lit by dockside lights and interior fixtures."
 
-Description: Two cats, one light and one dark, are sleeping on a red sofa indoors. The scene is lit softly, with one cat resting with its head on the other.
+Finally, keywords. I need to be thorough. I'll include the ship's name, operator, port, type, lighting, and some broader terms. I'll aim for a mix of specific details and general terms. "Wightlink," "Victoria of Wight," "Portsmouth," "Ferry," "Hybrid-energy," "Night," "Illuminated," "Harbour," "Moored," "Dock," "Ship," "Seascape," "Water," "Transportation," "Vessel," "Car," "Passenger," "Gangway," "Harbour Bridge," "Ferry Terminal," "Water Reflections."
 
-Keywords: cats, two cats, sleeping, on a sofa, red sofa, indoor, pet, feline, light cat, dark cat, white paws, white markings.
+Okay, all the elements are in place. I'll format it correctly and send it off.
 &lt;/think&gt;
 
-Title: Two cats sleeping on a red sofa.
-
-Description: Two cats, one light-colored and one dark, are sleeping on a red sofa indoors. The scene is lit softly, with one cat resting its head on the other.
-
-Keywords: cats, two cats, sleeping, on a sofa, red sofa, indoor, pet, feline, light cat, dark cat, white paws, white markings.
+Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth
+Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmouth Harbour, its hull and superstructure brilliantly lit by dockside lights and interior fixtures.
+Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Moored, Illuminated, Harbour, Ship, Seascape, Water, Hybrid-energy, Vessel, Car, Transportation, Mooring, Dock, Gangway, Ferry Terminal, Harbour Bridge, Water Reflections
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-Alright, let's get this done. I need to create some metadata for an image, and the instructions are pretty clear. First things first: the title. I need something short and sweet. "Two cats on a sofa" seems about right, at five words. Now for the description. It's crucial to stick to what's actually *there*. Two cats, one light, one dark, on a red sofa, both asleep. The lighting is soft, probably indoor. No need to mention brands, breeds, or anything like that. Okay, here we go: "Two cats are sleeping on a red sofa. One is light-colored with white paws, the other is dark with white markings. The scene is lit softly indoors." That's a good, factual description, covers everything. Now for the keywords. I need to be specific but not too restrictive. Let's see... "cats", "two cats", "sleeping", "on a sofa", "red sofa", "indoor", "pet", "feline", "light cat", "dark cat", "white paws", "white markings". That's ten. Perfect.
+Alright, let's get this done. I need to create metadata for this image, a Wightlink ferry at night. First, I'll break down the request. It's about generating a title, description, and keywords based on the image and some hints.
 
-Let's double-check everything. Title: good. Description: good. Keywords: good. No fluff, just facts. The image description is accurate, it is a good representation of the image. The focus is on the cats and the setting. All instructions are followed.
+The image is of the *Victoria of Wight* at night. I've got a good starting point: the hints. The hint about the *Victoria of Wight* is spot-on. The *Wightlink* is crucial. I'll need to make sure the keywords reflect that.
 
-**Final Answer:**
+Now, for the title. It needs to be short and descriptive. I'm thinking "Wightlink Victoria of Wight Ferry Moored at Portsmouth." That's good, covers the essentials.
 
-Title: Two cats sleeping on a red sofa.
+Next, the description. I'll combine the hints. The *Victoria of Wight* is moored, illuminated, and the port is dark. The *Wightlink* branding is key. The description should also mention the lights. Okay, here's the description: "The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmouth Harbour, its hull and superstructure brilliantly lit by dockside lights and interior fixtures."
 
-Description: Two cats, one light and one dark, are sleeping on a red sofa indoors. The scene is lit softly, with one cat resting with its head on the other.
+Finally, keywords. I need to be thorough. I'll include the ship's name, operator, port, type, lighting, and some broader terms. I'll aim for a mix of specific details and general terms. "Wightlink," "Victoria of Wight," "Portsmouth," "Ferry," "Hybrid-energy," "Night," "Illuminated," "Harbour," "Moored," "Dock," "Ship," "Seascape," "Water," "Transportation," "Vessel," "Car," "Passenger," "Gangway," "Harbour Bridge," "Ferry Terminal," "Water Reflections."
 
-Keywords: cats, two cats, sleeping, on a sofa, red sofa, indoor, pet, feline, light cat, dark cat, white paws, white markings.
+Okay, all the elements are in place. I'll format it correctly and send it off.
 </think>
 
-Title: Two cats sleeping on a red sofa.
-
-Description: Two cats, one light-colored and one dark, are sleeping on a red sofa indoors. The scene is lit softly, with one cat resting its head on the other.
-
-Keywords: cats, two cats, sleeping, on a sofa, red sofa, indoor, pet, feline, light cat, dark cat, white paws, white markings.
+Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth
+Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmouth Harbour, its hull and superstructure brilliantly lit by dockside lights and interior fixtures.
+Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Moored, Illuminated, Harbour, Ship, Seascape, Water, Hybrid-energy, Vessel, Car, Transportation, Mooring, Dock, Gangway, Ferry Terminal, Harbour Bridge, Water Reflections
 ```
 
 </details>
@@ -601,26 +638,26 @@ Keywords: cats, two cats, sleeping, on a sofa, red sofa, indoor, pet, feline, li
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type gemma4_unified)
-- *Model load time:* 1.70s
-- *Generation time:* 1.89s
-- *Total time:* 3.77s
-- *Prompt preparation time:* 0.0296
-- *First-token latency:* 0.552
-- *Cleanup time:* 0.115
-- *Prompt tokens:* 390
-- *Generation tokens:* 84
-- *Total tokens:* 474
-- *Prompt throughput (raw):* 707 tok/s
-- *Generation throughput (raw):* 63.3 tok/s
-- *Peak memory (GB):* 7.5
+- *Model load time:* 1.75s
+- *Generation time:* 2.88s
+- *Total time:* 5.41s
+- *Prompt preparation time:* 0.643
+- *First-token latency:* 0.407
+- *Cleanup time:* 0.109
+- *Prompt tokens:* 605
+- *Generation tokens:* 116
+- *Total tokens:* 721
+- *Prompt throughput (raw):* 1,487 tok/s
+- *Generation throughput (raw):* 62.2 tok/s
+- *Peak memory (GB):* 7.8
 - *Active memory (GB):* 6.8
-- *Cache memory (GB):* 0.25
+- *Cache memory (GB):* 0.33
 - *Model-load active memory (GB):* 6.75
 - *Post-cleanup active memory (GB):* 0.0112
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 526
+- *Rendered prompt characters:* 1390
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.gemma4_unified.processing_gemma4_unified.Gemma4UnifiedProcessor
 - *Tokenizer:* transformers.models.gemma.tokenization_gemma.GemmaTokenizer
@@ -634,11 +671,67 @@ Keywords: cats, two cats, sleeping, on a sofa, red sofa, indoor, pet, feline, li
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Two Tabby Cats on a Pink Sofa
+Title: Victoria of Wight Ferry at Portsmouth Dock at Night
 
-Description: Two striped tabby cats lie on a pink sofa, with one resting its head on a remote control. The cats are positioned in a relaxed pose on the fabric.
+Description: The Wightlink ferry Victoria of Wight is moored at a terminal berth in Portsmouth at night, illuminated by dockside lights and interior fixtures. The ship's hull displays its name and branding as it sits in the water beside a pier.
 
-Keywords: cats, tabby, pets, sofa, remote control, sleeping, lounging, feline, furniture, grey, brown, stripes, domestic animals, pink, bedding, paws, fur
+Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+</pre>
+
+</details>
+
+---
+
+<a id="model-mlx-community-gemma-4-26b-a4b-it-4bit"></a>
+
+### mlx-community/gemma-4-26b-a4b-it-4bit
+
+<details>
+<summary>Complete evidence: mlx-community/gemma-4-26b-a4b-it-4bit</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* no concerns detected
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* none
+- *Observations:* none
+- *Arch supported by installed mlx-vlm:* yes (model_type gemma4)
+- *Model load time:* 2.39s
+- *Generation time:* 1.75s
+- *Total time:* 4.92s
+- *Prompt preparation time:* 0.618
+- *First-token latency:* 0.366
+- *Cleanup time:* 0.125
+- *Prompt tokens:* 605
+- *Generation tokens:* 97
+- *Total tokens:* 702
+- *Prompt throughput (raw):* 1,654 tok/s
+- *Generation throughput (raw):* 124 tok/s
+- *Peak memory (GB):* 16
+- *Active memory (GB):* 15
+- *Cache memory (GB):* 0.22
+- *Model-load active memory (GB):* 15.4
+- *Post-cleanup active memory (GB):* 0.0118
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* completed
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1390
+- *Image placeholders:* 1
+- *Processor:* mlx_vlm.models.gemma4.processing_gemma4.Gemma4Processor
+- *Tokenizer:* transformers.models.gemma.tokenization_gemma.GemmaTokenizer
+- *Requested model revision:* not requested
+- *Resolved model revision:* 0d77464eeb233a2da68ebf9d7dc4edaac7db956d
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--gemma-4-26b-a4b-it-4bit/snapshots/0d77464eeb233a2da68ebf9d7dc4edaac7db956d
+- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
+  "seed": 0, "temperature": 1.0, "top_k": 64, "top_p": 0.95}
+- *EOS token:* &lt;eos&gt;
+
+*Readable output:*
+
+<pre class="model-output-readable">
+Title: Victoria of Wight ferry moored at Portsmouth terminal
+Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at a brightly illuminated dockside terminal in Portsmouth at night. The vessel's interior lights and dockside lamps create vibrant reflections on the dark water surface.
+Keywords: Boat, Dock, Ferry, Harbour, Night, Nightscape, Portsmouth, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Wightlink, Maritime, Seascape, Pier
 </pre>
 
 </details>
@@ -660,25 +753,25 @@ Keywords: cats, tabby, pets, sofa, remote control, sleeping, lounging, feline, f
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type gemma4)
 - *Model load time:* 1.62s
-- *Generation time:* 0.97s
-- *Total time:* 2.74s
-- *Prompt preparation time:* 0.00929
-- *First-token latency:* 0.375
-- *Cleanup time:* 0.104
-- *Prompt tokens:* 386
-- *Generation tokens:* 72
-- *Total tokens:* 458
-- *Prompt throughput (raw):* 1,031 tok/s
-- *Generation throughput (raw):* 124 tok/s
-- *Peak memory (GB):* 6.0
+- *Generation time:* 1.47s
+- *Total time:* 3.84s
+- *Prompt preparation time:* 0.617
+- *First-token latency:* 0.173
+- *Cleanup time:* 0.105
+- *Prompt tokens:* 601
+- *Generation tokens:* 85
+- *Total tokens:* 686
+- *Prompt throughput (raw):* 3,467 tok/s
+- *Generation throughput (raw):* 122 tok/s
+- *Peak memory (GB):* 5.9
 - *Active memory (GB):* 5.2
-- *Cache memory (GB):* 0.07
+- *Cache memory (GB):* 0.08
 - *Model-load active memory (GB):* 5.16
 - *Post-cleanup active memory (GB):* 0.0123
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 498
+- *Rendered prompt characters:* 1362
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.gemma4.processing_gemma4.Gemma4Processor
 - *Tokenizer:* transformers.models.gemma.tokenization_gemma.GemmaTokenizer
@@ -692,9 +785,9 @@ Keywords: cats, tabby, pets, sofa, remote control, sleeping, lounging, feline, f
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Two cats rest upon a pink surface
-Description: Two cats lie on a bright pink surface. One cat on the left displays horizontal banding, while the cat on the right has vertical stripes.
-Keywords: cats, two, pink, surface, reclining, stripes, feline, animal, indoors, domestic, tortoiseshell, tabby, nap, resting
+Title: Wightlink Ferry Moored at Portsmouth Docks at Night
+Description: The Wightlink ferry, Victoria of Wight, is moored at the terminal berth in Portsmouth during the evening, illuminated by dockside lighting against the dark water.
+Keywords: Wightlink, Victoria of Wight, ferry, ship, boat, mooring, Portsmouth, dock, harbor, night, transportation, vessel, water, sea, arrival, voyage
 </pre>
 
 </details>
@@ -715,26 +808,26 @@ Keywords: cats, two, pink, surface, reclining, stripes, feline, animal, indoors,
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type glm4v)
-- *Model load time:* 1.05s
-- *Generation time:* 6.92s
-- *Total time:* 8.12s
-- *Prompt preparation time:* 0.0243
-- *First-token latency:* 0.865
-- *Cleanup time:* 0.11
-- *Prompt tokens:* 495
-- *Generation tokens:* 499
-- *Total tokens:* 994
-- *Prompt throughput (raw):* 572 tok/s
-- *Generation throughput (raw):* 82.6 tok/s
-- *Peak memory (GB):* 8.0
+- *Model load time:* 1.17s
+- *Generation time:* 13.53s
+- *Total time:* 15.40s
+- *Prompt preparation time:* 0.593
+- *First-token latency:* 5.97
+- *Cleanup time:* 0.0921
+- *Prompt tokens:* 6,339
+- *Generation tokens:* 521
+- *Total tokens:* 6,860
+- *Prompt throughput (raw):* 1,062 tok/s
+- *Generation throughput (raw):* 74.2 tok/s
+- *Peak memory (GB):* 8.8
 - *Active memory (GB):* 7.1
-- *Cache memory (GB):* 0.07
+- *Cache memory (GB):* 0.48
 - *Model-load active memory (GB):* 7.08
 - *Post-cleanup active memory (GB):* 0.00269
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 529
+- *Rendered prompt characters:* 1393
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.glm4v.processing.Glm46VProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -748,139 +841,105 @@ Keywords: cats, two, pink, surface, reclining, stripes, feline, animal, indoors,
 #### Final answer
 
 ```text
-Title: Two Tabby Cats on Pink Couch with Remotes
-Description: Two tabby cats lie on a pink couch, with remote controls nearby. One cat rests with eyes closed, the other lies with head down.
-Keywords: tabby cats, pink couch, remote controls, lying down, resting, striped fur, domestic cat, couch, remotes, eyes closed, head down
+Title: Victoria of Wight Ferry, Portsmouth
+Description: Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtures.
+Keywords: Victoria of Wight, Wightlink, Portsmouth, Ferry, Harbor, Night, Dock, Mooring, Water Reflections
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-&lt;think&gt;Got it, let's tackle this. First, the title needs to be 5-10 words, concrete. Looking at the image: two tabby cats on a pink couch with remote controls. So title could be "Two Tabby Cats on Pink Couch with Remotes".
+&lt;think&gt;Got it, let's tackle this. First, the title needs to be 5-10 words. Looking at the image, the main subject is the Victoria of Wight ferry. So a title like "Victoria of Wight Ferry at Portsmouth" could work, but need to keep it concise. Maybe "Victoria of Wight Ferry, Portsmouth" — that's 6 words, good.
 
-Next, the description: 1-2 sentences, factual. Need to include main subject (two tabby cats), setting (pink couch), action (lying down, resting), distinctive details (remote controls, cat colors, positions). Let's draft: "Two tabby cats lie on a pink couch, with remote controls nearby. One cat rests with eyes closed, the other lies with head down."
+Next, the description. Need to combine context (capture date/time, location) with main visible subject, setting, action, lighting, distinctive details. Let's see: The Victoria of Wight ferry is moored at Portsmouth terminal at night, illuminated by dockside lights and interior fixtures. Wait, but need to include the capture date/time? The context says "authoritative context" with capture date/time and GPS. So the description should mention the location (Portsmouth) and the time (night), and the main subject (Victoria of Wight ferry) and its state (moored at terminal berth). Also, lighting: dockside lights, interior fixtures. Let's craft that:
 
-Then keywords: unique, comma-separated. Need to pick from visible facts: tabby cats, pink couch, remote controls, lying down, resting, eyes closed, head down, striped fur, domestic cat (but wait, the instruction says omit species if uncertain? No, the instruction says "omit uncertain details and unsupported identity, location, event, brand, species, period, or intent." So species is allowed if clearly visible? The cats are clearly tabby, domestic cats. So keywords could include: tabby cats, pink couch, remote controls, lying down, resting, striped fur, domestic cat, couch, remotes, eyes closed, head down.
+"Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtures."
 
-Need to pick 10-18 unique ones. Let's list possible:
+That's two sentences? Wait, no, it's one sentence. The user said "1-2-sentence factual description". So that's okay.
 
-- tabby cats
-- pink couch
-- remote controls
-- lying down
-- resting
-- striped fur
-- domestic cat
-- couch
-- remotes
-- eyes closed
-- head down
+Now keywords. Need 10-18 unique, comma-separated keywords. Let's list from the hints and image:
 
-Now, need to ensure they are unique and clearly visible. Let's pick a good set. For example:
+- Boat
+- Dock
+- Ferry
+- Harbor
+- Mooring
+- Night
+- Portsmouth
+- Ship
+- Victoria of Wight
+- Wightlink
+- Water Reflections
+- Water Transport
 
-tabby cats, pink couch, remote controls, lying down, resting, striped fur, domestic cat, couch, remotes, eyes closed, head down
+Let's pick the most relevant ones. The main subject is Victoria of Wight, which is a Wightlink ferry. Location is Portsmouth, harbor, dock, mooring. Time is night, illuminated. So keywords should include:
 
-That's 14 keywords, which is within 10-18. Now, check if all are unique and clearly visible. Yes.
+- Victoria of Wight
+- Wightlink
+- Portsmouth
+- Ferry
+- Harbor
+- Night
+- Dock
+- Mooring
+- Water Reflections
 
-Now, compile the sections.&lt;/think&gt;
-Title: Two Tabby Cats on Pink Couch with Remotes
-Description: Two tabby cats lie on a pink couch, with remote controls nearby. One cat rests with eyes closed, the other lies with head down.
-Keywords: tabby cats, pink couch, remote controls, lying down, resting, striped fur, domestic cat, couch, remotes, eyes closed, head down
+That's 11 keywords, which is within 10-18. Let's check if all are unique and relevant. Yes.
+
+Now, putting it all together.&lt;/think&gt;
+Title: Victoria of Wight Ferry, Portsmouth
+Description: Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtures.
+Keywords: Victoria of Wight, Wightlink, Portsmouth, Ferry, Harbor, Night, Dock, Mooring, Water Reflections
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-<think>Got it, let's tackle this. First, the title needs to be 5-10 words, concrete. Looking at the image: two tabby cats on a pink couch with remote controls. So title could be "Two Tabby Cats on Pink Couch with Remotes".
+<think>Got it, let's tackle this. First, the title needs to be 5-10 words. Looking at the image, the main subject is the Victoria of Wight ferry. So a title like "Victoria of Wight Ferry at Portsmouth" could work, but need to keep it concise. Maybe "Victoria of Wight Ferry, Portsmouth" — that's 6 words, good.
 
-Next, the description: 1-2 sentences, factual. Need to include main subject (two tabby cats), setting (pink couch), action (lying down, resting), distinctive details (remote controls, cat colors, positions). Let's draft: "Two tabby cats lie on a pink couch, with remote controls nearby. One cat rests with eyes closed, the other lies with head down."
+Next, the description. Need to combine context (capture date/time, location) with main visible subject, setting, action, lighting, distinctive details. Let's see: The Victoria of Wight ferry is moored at Portsmouth terminal at night, illuminated by dockside lights and interior fixtures. Wait, but need to include the capture date/time? The context says "authoritative context" with capture date/time and GPS. So the description should mention the location (Portsmouth) and the time (night), and the main subject (Victoria of Wight ferry) and its state (moored at terminal berth). Also, lighting: dockside lights, interior fixtures. Let's craft that:
 
-Then keywords: unique, comma-separated. Need to pick from visible facts: tabby cats, pink couch, remote controls, lying down, resting, eyes closed, head down, striped fur, domestic cat (but wait, the instruction says omit species if uncertain? No, the instruction says "omit uncertain details and unsupported identity, location, event, brand, species, period, or intent." So species is allowed if clearly visible? The cats are clearly tabby, domestic cats. So keywords could include: tabby cats, pink couch, remote controls, lying down, resting, striped fur, domestic cat, couch, remotes, eyes closed, head down.
+"Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtures."
 
-Need to pick 10-18 unique ones. Let's list possible:
+That's two sentences? Wait, no, it's one sentence. The user said "1-2-sentence factual description". So that's okay.
 
-- tabby cats
-- pink couch
-- remote controls
-- lying down
-- resting
-- striped fur
-- domestic cat
-- couch
-- remotes
-- eyes closed
-- head down
+Now keywords. Need 10-18 unique, comma-separated keywords. Let's list from the hints and image:
 
-Now, need to ensure they are unique and clearly visible. Let's pick a good set. For example:
+- Boat
+- Dock
+- Ferry
+- Harbor
+- Mooring
+- Night
+- Portsmouth
+- Ship
+- Victoria of Wight
+- Wightlink
+- Water Reflections
+- Water Transport
 
-tabby cats, pink couch, remote controls, lying down, resting, striped fur, domestic cat, couch, remotes, eyes closed, head down
+Let's pick the most relevant ones. The main subject is Victoria of Wight, which is a Wightlink ferry. Location is Portsmouth, harbor, dock, mooring. Time is night, illuminated. So keywords should include:
 
-That's 14 keywords, which is within 10-18. Now, check if all are unique and clearly visible. Yes.
+- Victoria of Wight
+- Wightlink
+- Portsmouth
+- Ferry
+- Harbor
+- Night
+- Dock
+- Mooring
+- Water Reflections
 
-Now, compile the sections.</think>
-Title: Two Tabby Cats on Pink Couch with Remotes
-Description: Two tabby cats lie on a pink couch, with remote controls nearby. One cat rests with eyes closed, the other lies with head down.
-Keywords: tabby cats, pink couch, remote controls, lying down, resting, striped fur, domestic cat, couch, remotes, eyes closed, head down
+That's 11 keywords, which is within 10-18. Let's check if all are unique and relevant. Yes.
+
+Now, putting it all together.</think>
+Title: Victoria of Wight Ferry, Portsmouth
+Description: Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtures.
+Keywords: Victoria of Wight, Wightlink, Portsmouth, Ferry, Harbor, Night, Dock, Mooring, Water Reflections
 ```
 
 </details>
-
-</details>
-
----
-
-<a id="model-mlx-community-granite-40-3b-vision-4bit"></a>
-
-### mlx-community/granite-4.0-3b-vision-4bit
-
-<details>
-<summary>Complete evidence: mlx-community/granite-4.0-3b-vision-4bit</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* no concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type granite4_vision)
-- *Model load time:* 0.71s
-- *Generation time:* 0.64s
-- *Total time:* 1.48s
-- *Prompt preparation time:* 0.0305
-- *First-token latency:* 0.246
-- *Cleanup time:* 0.0953
-- *Prompt tokens:* 734
-- *Generation tokens:* 68
-- *Total tokens:* 802
-- *Prompt throughput (raw):* 2,985 tok/s
-- *Generation throughput (raw):* 186 tok/s
-- *Peak memory (GB):* 4.7
-- *Active memory (GB):* 3.0
-- *Cache memory (GB):* 0.13
-- *Model-load active memory (GB):* 3.03
-- *Post-cleanup active memory (GB):* 0.0125
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 696
-- *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.granite4_vision.processing_granite4_vision.Granite4VisionProcessor
-- *Tokenizer:* transformers.models.gpt2.tokenization_gpt2.GPT2Tokenizer
-- *Requested model revision:* not requested
-- *Resolved model revision:* 70fe1d89f42c71b5635cd945ed304bed438fa1e3
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--granite-4.0-3b-vision-4bit/snapshots/70fe1d89f42c71b5635cd945ed304bed438fa1e3
-- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
-- *EOS token:* <\|end_of_text\|>
-
-*Readable output:*
-
-<pre class="model-output-readable">
-Title: "Feline Serenity on a Vibrant Red Sofa"
-Description: Two striped cats lounging on a red sofa, one with a remote control nearby, under soft lighting.
-Keywords: cats, striped, red sofa, remote control, lounging, soft lighting, comfort, domestic, tranquility, striped pattern.
-</pre>
 
 </details>
 
@@ -900,26 +959,26 @@ Keywords: cats, striped, red sofa, remote control, lounging, soft lighting, comf
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type internvl_chat)
-- *Model load time:* 1.21s
-- *Generation time:* 4.02s
-- *Total time:* 5.38s
-- *Prompt preparation time:* 0.029
-- *First-token latency:* 2.36
-- *Cleanup time:* 0.112
-- *Prompt tokens:* 3,435
-- *Generation tokens:* 87
-- *Total tokens:* 3,522
-- *Prompt throughput (raw):* 1,456 tok/s
-- *Generation throughput (raw):* 55.4 tok/s
+- *Model load time:* 1.26s
+- *Generation time:* 4.65s
+- *Total time:* 6.71s
+- *Prompt preparation time:* 0.68
+- *First-token latency:* 2.03
+- *Cleanup time:* 0.104
+- *Prompt tokens:* 2,630
+- *Generation tokens:* 111
+- *Total tokens:* 2,741
+- *Prompt throughput (raw):* 1,298 tok/s
+- *Generation throughput (raw):* 56.5 tok/s
 - *Peak memory (GB):* 10
 - *Active memory (GB):* 8.9
-- *Cache memory (GB):* 0.79
+- *Cache memory (GB):* 0.62
 - *Model-load active memory (GB):* 8.94
 - *Post-cleanup active memory (GB):* 0.003
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 477
+- *Rendered prompt characters:* 1341
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.internvl_chat.processor.InternVLChatProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
@@ -933,13 +992,13 @@ Keywords: cats, striped, red sofa, remote control, lounging, soft lighting, comf
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Cats Sleeping on Sofa with Remote Controls
+Title: Night Mooring of Victoria of Wight Ferry
 
 Description:
-Two cats are sleeping on a pink sofa, each with a remote control nearby. The lighting is soft, highlighting the relaxed posture of the cats and the vibrant pink fabric of the sofa.
+The Wightlink hybrid-energy ferry Victoria of Wight is moored at Portsmouth's terminal berth at night, illuminated by dockside lights and interior lighting, with reflections visible on the water.
 
 Keywords:
-cats, sleeping, sofa, pink, remote controls, striped, relaxed, home, domestic, pets, cozy, resting, comfort, indoor, feline, nap, household
+Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
 </pre>
 
 </details>
@@ -961,25 +1020,25 @@ cats, sleeping, sofa, pink, remote controls, striped, relaxed, home, domestic, p
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type lfm2_vl)
 - *Model load time:* 0.78s
-- *Generation time:* 0.99s
-- *Total time:* 1.89s
-- *Prompt preparation time:* 0.0163
-- *First-token latency:* 0.631
-- *Cleanup time:* 0.0865
-- *Prompt tokens:* 344
-- *Generation tokens:* 77
-- *Total tokens:* 421
-- *Prompt throughput (raw):* 545 tok/s
-- *Generation throughput (raw):* 220 tok/s
-- *Peak memory (GB):* 3.6
+- *Generation time:* 1.86s
+- *Total time:* 3.47s
+- *Prompt preparation time:* 0.732
+- *First-token latency:* 0.605
+- *Cleanup time:* 0.0837
+- *Prompt tokens:* 2,628
+- *Generation tokens:* 117
+- *Total tokens:* 2,745
+- *Prompt throughput (raw):* 4,347 tok/s
+- *Generation throughput (raw):* 213 tok/s
+- *Peak memory (GB):* 3.9
 - *Active memory (GB):* 2.8
-- *Cache memory (GB):* 0.02
+- *Cache memory (GB):* 0.10
 - *Model-load active memory (GB):* 2.82
 - *Post-cleanup active memory (GB):* 0.00357
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 523
+- *Rendered prompt characters:* 1387
 - *Image placeholders:* 1
 - *Processor:* transformers.models.lfm2_vl.processing_lfm2_vl.Lfm2VlProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -993,237 +1052,10 @@ cats, sleeping, sofa, pink, remote controls, striped, relaxed, home, domestic, p
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Two cats sleeping on a pink couch.
-Description: Two tabby cats are lying on a pink couch, one with a remote nearby. The scene is well-lit, highlighting the cats' fur patterns and the vibrant couch color.
-Keywords: cats, pink couch, tabby, sleeping, remotes, fur patterns, well-lit, cozy, domestic, relaxation
+Title: Nighttime docking of Wightlink hybrid-energy ferry Victoria of Wight
+Description: A brightly illuminated Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, dockside lights reflecting on the water.
+Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Wightlink, Hybrid Energy
 </pre>
-
-</details>
-
----
-
-<a id="model-mlx-community-minicpm-o-45-4bit"></a>
-
-### mlx-community/MiniCPM-o-4_5-4bit
-
-<details>
-<summary>Complete evidence: mlx-community/MiniCPM-o-4_5-4bit</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* no concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type minicpmo)
-- *Model load time:* 1.10s
-- *Generation time:* 3.83s
-- *Total time:* 5.09s
-- *Prompt preparation time:* 0.0128
-- *First-token latency:* 0.282
-- *Cleanup time:* 0.12
-- *Prompt tokens:* 173
-- *Generation tokens:* 368
-- *Total tokens:* 541
-- *Prompt throughput (raw):* 614 tok/s
-- *Generation throughput (raw):* 105 tok/s
-- *Peak memory (GB):* 7.0
-- *Active memory (GB):* 6.1
-- *Cache memory (GB):* 0.13
-- *Model-load active memory (GB):* 6.15
-- *Post-cleanup active memory (GB):* 0.0049
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 508
-- *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.minicpmo.processing_minicpmo.MiniCPMOProcessor
-- *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
-- *Requested model revision:* not requested
-- *Resolved model revision:* 592c09d85e7bffbc8f8e45a417aa8e9a96119814
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--MiniCPM-o-4_5-4bit/snapshots/592c09d85e7bffbc8f8e45a417aa8e9a96119814
-- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.6, "top_k": 20, "top_p": 0.95}
-- *EOS token:* <\|im_end\|>
-
-#### Final answer
-
-```text
-Title:
-Two tabby cats resting on pink fabric with remote controls
-
-Description:
-Two tabby cats lie relaxed on a pink surface, accompanied by two remote controls. Soft indoor lighting illuminates the scene, highlighting the striped fur patterns and casual arrangement.
-
-Keywords: cats, tabby, pink, couch, remotes, resting, indoor, fur, striped, relaxed, fabric, lounging, animals, pets, home, accessories
-```
-
-*Readable output:*
-
-<pre class="model-output-readable">
-&lt;think&gt;
-User wants me to create British-English catalogue metadata based on the provided image. I need to extract concrete, visible facts without adding uncertain details.
-
-First, I'll analyze the image:
-
-- There are two tabby cats lying on a pink surface, likely a couch or blanket.
-- Both cats are relaxed, one is lying down, the other slightly arched.
-- There are two remote controls visible between the cats.
-- The setting is indoors, with soft lighting, possibly natural or ambient.
-- The cats have striped fur patterns, typical of tabby cats.
-- No visible brand, location, or event details.
-
-Now, structure the response as per the instructions.
-
-Title: Should be 5-10 words. "Two tabby cats resting on pink fabric with remotes."
-
-Description: Must be 1-2 sentences. The main subjects are two tabby cats lying on a pink surface, with remote controls nearby. The lighting is even, suggesting indoor ambient light. Distinctive details include the pink fabric, the tabby patterns, and the remotes.
-
-Keywords: Need 10-18 unique, comma-separated. Consider: cats, tabby, pink, couch, remotes, resting, indoor, fur, striped, relaxed, fabric, lounging, animals, pets, home, accessories.
-
-Check for uniqueness and relevance to visible facts only.
-&lt;/think&gt;
-
-Title:
-Two tabby cats resting on pink fabric with remote controls
-
-Description:
-Two tabby cats lie relaxed on a pink surface, accompanied by two remote controls. Soft indoor lighting illuminates the scene, highlighting the striped fur patterns and casual arrangement.
-
-Keywords: cats, tabby, pink, couch, remotes, resting, indoor, fur, striped, relaxed, fabric, lounging, animals, pets, home, accessories
-</pre>
-
-<details>
-<summary>Exact raw output</summary>
-
-```text
-<think>
-User wants me to create British-English catalogue metadata based on the provided image. I need to extract concrete, visible facts without adding uncertain details.
-
-First, I'll analyze the image:
-
-- There are two tabby cats lying on a pink surface, likely a couch or blanket.
-- Both cats are relaxed, one is lying down, the other slightly arched.
-- There are two remote controls visible between the cats.
-- The setting is indoors, with soft lighting, possibly natural or ambient.
-- The cats have striped fur patterns, typical of tabby cats.
-- No visible brand, location, or event details.
-
-Now, structure the response as per the instructions.
-
-Title: Should be 5-10 words. "Two tabby cats resting on pink fabric with remotes."
-
-Description: Must be 1-2 sentences. The main subjects are two tabby cats lying on a pink surface, with remote controls nearby. The lighting is even, suggesting indoor ambient light. Distinctive details include the pink fabric, the tabby patterns, and the remotes.
-
-Keywords: Need 10-18 unique, comma-separated. Consider: cats, tabby, pink, couch, remotes, resting, indoor, fur, striped, relaxed, fabric, lounging, animals, pets, home, accessories.
-
-Check for uniqueness and relevance to visible facts only.
-</think>
-
-Title:
-Two tabby cats resting on pink fabric with remote controls
-
-Description:
-Two tabby cats lie relaxed on a pink surface, accompanied by two remote controls. Soft indoor lighting illuminates the scene, highlighting the striped fur patterns and casual arrangement.
-
-Keywords: cats, tabby, pink, couch, remotes, resting, indoor, fur, striped, relaxed, fabric, lounging, animals, pets, home, accessories
-```
-
-</details>
-
-</details>
-
----
-
-<a id="model-mlx-community-minicpm-v-47-1b-4bit"></a>
-
-### mlx-community/MiniCPM-V-4.7-1B-4bit
-
-<details>
-<summary>Complete evidence: mlx-community/MiniCPM-V-4.7-1B-4bit</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* no concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type minicpmv4_7)
-- *Model load time:* 0.94s
-- *Generation time:* 2.00s
-- *Total time:* 3.08s
-- *Prompt preparation time:* 0.0279
-- *First-token latency:* 0.834
-- *Cleanup time:* 0.0965
-- *Prompt tokens:* 330
-- *Generation tokens:* 368
-- *Total tokens:* 698
-- *Prompt throughput (raw):* 396 tok/s
-- *Generation throughput (raw):* 325 tok/s
-- *Peak memory (GB):* 3.5
-- *Active memory (GB):* 2.7
-- *Cache memory (GB):* 0.05
-- *Model-load active memory (GB):* 2.67
-- *Post-cleanup active memory (GB):* 0.00408
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 523
-- *Processor:* mlx_vlm.models.minicpmv4_7.processing_minicpmv4_7.MiniCPMV4_7Processor
-- *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
-- *Requested model revision:* not requested
-- *Resolved model revision:* 13caa569f70e4b68b0ad7dd9574f15a241b34a7d
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--MiniCPM-V-4.7-1B-4bit/snapshots/13caa569f70e4b68b0ad7dd9574f15a241b34a7d
-- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
-  "prefill_step_size": 2048, "seed": 0, "temperature": 0.0, "thinking_budget":
-  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
-  "&lt;think&gt;", "top_k": 0, "top_p": 1.0}
-- *EOS token:* <\|im_end\|>
-
-#### Final answer
-
-```text
-Title: Two Tabby Cats Rest on Pink Couch  
-Description: Two tabby cats lie relaxed on a pink fabric couch, one with a remote and green ear tag, both in a calm indoor setting.  
-Keywords: tabby, pink, couch, remote, resting, cat, relief, stripes, green, ear, tag, relaxation, indoor, fabric, lying, comfort
-```
-
-*Readable output:*
-
-<pre class="model-output-readable">
-Okay, so I need to create a British-English catalogue metadata based on the image. First, the title should be concise. Let me think: the image shows two cats on a pink couch. The title needs to be 5-10 words. Maybe "Two Cats Rest on Pink Couch." That’s 8 words, so it fits.
-
-Next, the description. The main subjects are two tabby cats. One is on the left with a remote, the other on the right with a remote. They’re lying on a pink fabric, relaxed, lighting is indoor. Distinctive details: striped fur, green ear tag on left cat.
-
-Now, the keywords. Need 10-18 unique words. Let’s list: tabby, pink, couch, remote, resting, cat, relief, stripes, green, ear, tag, relaxation, indoor, fabric, lying, comfort. Wait, count them. Let’s make sure each is unique.
-
-Tabby, pink, couch, remote, resting, cat, relief, stripes, green, ear, tag, relaxation, indoor, fabric, lying, comfort. That’s 15 keywords. Let’s check if they’re all visible. The left cat has a remote, right cat has a remote. The setting is a pink couch. The cats are resting. The details are stripes, green ear. Yep, that’s covered.
-&lt;/think&gt;
-
-Title: Two Tabby Cats Rest on Pink Couch
-Description: Two tabby cats lie relaxed on a pink fabric couch, one with a remote and green ear tag, both in a calm indoor setting.
-Keywords: tabby, pink, couch, remote, resting, cat, relief, stripes, green, ear, tag, relaxation, indoor, fabric, lying, comfort
-</pre>
-
-<details>
-<summary>Exact raw output</summary>
-
-```text
-Okay, so I need to create a British-English catalogue metadata based on the image. First, the title should be concise. Let me think: the image shows two cats on a pink couch. The title needs to be 5-10 words. Maybe "Two Cats Rest on Pink Couch." That’s 8 words, so it fits.
-
-Next, the description. The main subjects are two tabby cats. One is on the left with a remote, the other on the right with a remote. They’re lying on a pink fabric, relaxed, lighting is indoor. Distinctive details: striped fur, green ear tag on left cat.
-
-Now, the keywords. Need 10-18 unique words. Let’s list: tabby, pink, couch, remote, resting, cat, relief, stripes, green, ear, tag, relaxation, indoor, fabric, lying, comfort. Wait, count them. Let’s make sure each is unique.
-
-Tabby, pink, couch, remote, resting, cat, relief, stripes, green, ear, tag, relaxation, indoor, fabric, lying, comfort. That’s 15 keywords. Let’s check if they’re all visible. The left cat has a remote, right cat has a remote. The setting is a pink couch. The cats are resting. The details are stripes, green ear. Yep, that’s covered.
-</think>
-
-Title: Two Tabby Cats Rest on Pink Couch  
-Description: Two tabby cats lie relaxed on a pink fabric couch, one with a remote and green ear tag, both in a calm indoor setting.  
-Keywords: tabby, pink, couch, remote, resting, cat, relief, stripes, green, ear, tag, relaxation, indoor, fabric, lying, comfort
-```
-
-</details>
 
 </details>
 
@@ -1243,26 +1075,26 @@ Keywords: tabby, pink, couch, remote, resting, cat, relief, stripes, green, ear,
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type minicpmv4_7)
-- *Model load time:* 2.75s
-- *Generation time:* 5.85s
-- *Total time:* 8.77s
-- *Prompt preparation time:* 0.0158
-- *First-token latency:* 0.392
-- *Cleanup time:* 0.135
-- *Prompt tokens:* 330
-- *Generation tokens:* 477
-- *Total tokens:* 807
-- *Prompt throughput (raw):* 841 tok/s
-- *Generation throughput (raw):* 87.7 tok/s
-- *Peak memory (GB):* 24
+- *Model load time:* 2.67s
+- *Generation time:* 11.85s
+- *Total time:* 15.37s
+- *Prompt preparation time:* 0.695
+- *First-token latency:* 0.606
+- *Cleanup time:* 0.126
+- *Prompt tokens:* 941
+- *Generation tokens:* 917
+- *Total tokens:* 1,858
+- *Prompt throughput (raw):* 1,553 tok/s
+- *Generation throughput (raw):* 86.8 tok/s
+- *Peak memory (GB):* 25
 - *Active memory (GB):* 24
-- *Cache memory (GB):* 0.11
+- *Cache memory (GB):* 0.14
 - *Model-load active memory (GB):* 23.5
 - *Post-cleanup active memory (GB):* 0.00459
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 523
+- *Rendered prompt characters:* 1387
 - *Processor:* mlx_vlm.models.minicpmv4_7.processing_minicpmv4_7.MiniCPMV4_7Processor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -1277,66 +1109,148 @@ Keywords: tabby, pink, couch, remote, resting, cat, relief, stripes, green, ear,
 #### Final answer
 
 ```text
-Title: Two Tabby Cats Resting on Pink Sofa
+Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night
 
-Description: Two tabby cats with striped fur are lying on a pink sofa cushion, each near a white remote control. The cats appear to be resting or sleeping in an indoor setting with even lighting.
+Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights. The large white vessel reflects onto the dark water alongside the modern port infrastructure.
 
-Keywords: tabby cats, pink sofa, remote controls, resting, sleeping, striped fur, domestic cats, furniture, indoor, pet, animal, cushion, relaxation, cohabit, feline, lounging
+Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-I need to create British-English catalogue metadata based on the image. Let me start by analyzing the image carefully.
+I need to create British-English catalogue metadata based on the image and the provided context.
 
-First, the main subjects are two tabby cats. They are lying on a pink surface, which looks like a sofa or cushion. There are two remote controls visible near the cats. The cats are resting or sleeping. The lighting seems to be natural or indoor, but I should focus on clearly visible facts.
+First, I'll analyze the image:
+- It's a night scene.
+- A large ferry is docked at a pier.
+- The ferry has "WIGHTLINK" written on the side.
+- The name of the ferry is "VICTORIA OF WIGHT".
+- The text "PORTSOUTH" is visible near the name (likely Portsmouth).
+- There's a smaller blue boat in the bottom left corner.
+- The water reflects the lights.
+- There's a modern building/terminal on the right.
+- The ferry is illuminated by dockside lights and interior lights.
+- The context says it's a hybrid-energy ferry.
 
-For the title, I need a concrete 5-10-word title. Something like "Two Tabby Cats Resting on Pink Sofa" would work.
+Next, I'll look at the context:
+- Capture date/time: 2026-11-28 18:06:38 UTC+01:00
+- GPS: 50.794167°N, 1.106944°W (This is Portsmouth)
+- Description hint: Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night.
 
-Now the description: I need to describe the main subject, setting, action, lighting, and distinctive details. The main subjects are two tabby cats. The setting is a pink sofa or cushion. The action is that they are lying down, possibly sleeping. The lighting is even, likely indoor. Distinctive details include the two remote controls nearby.
+Now, I need to construct the metadata:
 
-Keywords: I need 10-18 unique, comma-separated keywords. Let's list them: tabby cats, pink sofa, remote controls, resting, sleeping, striped fur, domestic cats, furniture, indoor, pet, animal, cushion, relaxation, cohabit.
+Title: Needs to be 5-10 words.
+- "Wightlink Ferry Victoria of Wight Moored at Portsmouth Night" (9 words)
+- "Victoria of Wight Ferry Docked at Portsmouth Terminal at Night" (9 words)
+- "Wightlink Victoria of Wight Ferry Illuminated at Portsmouth Dock" (8 words)
 
-Wait, I need to make sure the keywords are unique and relevant. Let me check the image again. The cats are tabby, the surface is pink, there are remotes, they are resting. So keywords could be: tabby cats, pink sofa, remote controls, resting, sleeping, striped fur, domestic cats, furniture, indoor, pet, animal, cushion, relaxation, cohabit, feline, lounging.
+Let's go with: "Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night"
 
-Let me count the keywords. That's 16 keywords, which is within the 10-18 range.
+Description: 1-2 sentences. Combine context with visible subject, setting, action, lighting, distinctive details.
+- The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights.
+- The large white vessel reflects onto the dark water alongside the modern port infrastructure.
 
-Now, structure the output exactly as specified: Title, Description, Keywords.
+Keywords: 10-18 unique, comma-separated.
+- Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Moored, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid, Lights, Seascape.
+
+Let's refine the keywords to ensure they are unique and relevant.
+- Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights.
+
+Check constraints:
+- British-English spelling (Harbour, Mooring, etc. - though 'Harbor' is also used in UK sometimes, 'Harbour' is more traditional British).
+- No claim of GPS/Date being visible.
+- Treat date/GPS as facts.
+
+Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night
+Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights. The large white vessel reflects onto the dark water alongside the modern port infrastructure.
+Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights
+
+Wait, I need to check the word count for the title.
+"Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night" -&gt; 9 words. Good.
+
+Description looks good.
+
+Keywords: 16 keywords. Good.
+
+Let's double check the image details.
+
 &lt;/think&gt;
 
-Title: Two Tabby Cats Resting on Pink Sofa
+Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night
 
-Description: Two tabby cats with striped fur are lying on a pink sofa cushion, each near a white remote control. The cats appear to be resting or sleeping in an indoor setting with even lighting.
+Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights. The large white vessel reflects onto the dark water alongside the modern port infrastructure.
 
-Keywords: tabby cats, pink sofa, remote controls, resting, sleeping, striped fur, domestic cats, furniture, indoor, pet, animal, cushion, relaxation, cohabit, feline, lounging
+Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-I need to create British-English catalogue metadata based on the image. Let me start by analyzing the image carefully.
+I need to create British-English catalogue metadata based on the image and the provided context.
 
-First, the main subjects are two tabby cats. They are lying on a pink surface, which looks like a sofa or cushion. There are two remote controls visible near the cats. The cats are resting or sleeping. The lighting seems to be natural or indoor, but I should focus on clearly visible facts.
+First, I'll analyze the image:
+- It's a night scene.
+- A large ferry is docked at a pier.
+- The ferry has "WIGHTLINK" written on the side.
+- The name of the ferry is "VICTORIA OF WIGHT".
+- The text "PORTSOUTH" is visible near the name (likely Portsmouth).
+- There's a smaller blue boat in the bottom left corner.
+- The water reflects the lights.
+- There's a modern building/terminal on the right.
+- The ferry is illuminated by dockside lights and interior lights.
+- The context says it's a hybrid-energy ferry.
 
-For the title, I need a concrete 5-10-word title. Something like "Two Tabby Cats Resting on Pink Sofa" would work.
+Next, I'll look at the context:
+- Capture date/time: 2026-11-28 18:06:38 UTC+01:00
+- GPS: 50.794167°N, 1.106944°W (This is Portsmouth)
+- Description hint: Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night.
 
-Now the description: I need to describe the main subject, setting, action, lighting, and distinctive details. The main subjects are two tabby cats. The setting is a pink sofa or cushion. The action is that they are lying down, possibly sleeping. The lighting is even, likely indoor. Distinctive details include the two remote controls nearby.
+Now, I need to construct the metadata:
 
-Keywords: I need 10-18 unique, comma-separated keywords. Let's list them: tabby cats, pink sofa, remote controls, resting, sleeping, striped fur, domestic cats, furniture, indoor, pet, animal, cushion, relaxation, cohabit.
+Title: Needs to be 5-10 words.
+- "Wightlink Ferry Victoria of Wight Moored at Portsmouth Night" (9 words)
+- "Victoria of Wight Ferry Docked at Portsmouth Terminal at Night" (9 words)
+- "Wightlink Victoria of Wight Ferry Illuminated at Portsmouth Dock" (8 words)
 
-Wait, I need to make sure the keywords are unique and relevant. Let me check the image again. The cats are tabby, the surface is pink, there are remotes, they are resting. So keywords could be: tabby cats, pink sofa, remote controls, resting, sleeping, striped fur, domestic cats, furniture, indoor, pet, animal, cushion, relaxation, cohabit, feline, lounging.
+Let's go with: "Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night"
 
-Let me count the keywords. That's 16 keywords, which is within the 10-18 range.
+Description: 1-2 sentences. Combine context with visible subject, setting, action, lighting, distinctive details.
+- The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights.
+- The large white vessel reflects onto the dark water alongside the modern port infrastructure.
 
-Now, structure the output exactly as specified: Title, Description, Keywords.
+Keywords: 10-18 unique, comma-separated.
+- Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Moored, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid, Lights, Seascape.
+
+Let's refine the keywords to ensure they are unique and relevant.
+- Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights.
+
+Check constraints:
+- British-English spelling (Harbour, Mooring, etc. - though 'Harbor' is also used in UK sometimes, 'Harbour' is more traditional British).
+- No claim of GPS/Date being visible.
+- Treat date/GPS as facts.
+
+Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night
+Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights. The large white vessel reflects onto the dark water alongside the modern port infrastructure.
+Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights
+
+Wait, I need to check the word count for the title.
+"Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night" -> 9 words. Good.
+
+Description looks good.
+
+Keywords: 16 keywords. Good.
+
+Let's double check the image details.
+
 </think>
 
-Title: Two Tabby Cats Resting on Pink Sofa
+Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night
 
-Description: Two tabby cats with striped fur are lying on a pink sofa cushion, each near a white remote control. The cats appear to be resting or sleeping in an indoor setting with even lighting.
+Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights. The large white vessel reflects onto the dark water alongside the modern port infrastructure.
 
-Keywords: tabby cats, pink sofa, remote controls, resting, sleeping, striped fur, domestic cats, furniture, indoor, pet, animal, cushion, relaxation, cohabit, feline, lounging
+Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights
 ```
 
 </details>
@@ -1359,26 +1273,26 @@ Keywords: tabby cats, pink sofa, remote controls, resting, sleeping, striped fur
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type mistral3)
-- *Model load time:* 1.27s
-- *Generation time:* 1.91s
-- *Total time:* 3.30s
-- *Prompt preparation time:* 0.0163
-- *First-token latency:* 0.693
-- *Cleanup time:* 0.0939
-- *Prompt tokens:* 1,070
-- *Generation tokens:* 81
-- *Total tokens:* 1,151
-- *Prompt throughput (raw):* 1,544 tok/s
-- *Generation throughput (raw):* 69.9 tok/s
-- *Peak memory (GB):* 8.9
+- *Model load time:* 1.41s
+- *Generation time:* 3.91s
+- *Total time:* 6.01s
+- *Prompt preparation time:* 0.584
+- *First-token latency:* 1.64
+- *Cleanup time:* 0.092
+- *Prompt tokens:* 2,593
+- *Generation tokens:* 114
+- *Total tokens:* 2,707
+- *Prompt throughput (raw):* 1,576 tok/s
+- *Generation throughput (raw):* 67.0 tok/s
+- *Peak memory (GB):* 12
 - *Active memory (GB):* 8.0
-- *Cache memory (GB):* 0.23
+- *Cache memory (GB):* 0.51
 - *Model-load active memory (GB):* 8.01
 - *Post-cleanup active memory (GB):* 0.00516
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 2910
+- *Rendered prompt characters:* 3774
 - *Processor:* mlx_vlm.models.mistral3.processing_mistral3.Mistral3Processor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
@@ -1392,13 +1306,13 @@ Keywords: tabby cats, pink sofa, remote controls, resting, sleeping, striped fur
 
 <pre class="model-output-readable">
 Title:
-Two Cats Relaxing on Pink Cushioned Surface
+**"Victoria of Wight Ferry Moored at Portsmouth Terminal – Night"**
 
 Description:
-Two cats lie stretched out on a pink cushioned surface, positioned near remote controls. The lighting is natural, and the cats appear calm and at ease.
+The Wightlink hybrid-energy ferry *Victoria of Wight* is docked at the illuminated Portsmouth terminal at night, with its gangway extended and interior lights visible, reflecting on the calm water.
 
 Keywords:
-cats, pink cushioned surface, remote controls, relaxed posture, indoor setting, natural lighting, striped fur, resting, cushioned fabric, domestic scene
+Ferry, Wightlink, Victoria of Wight, Portsmouth, night scene, docked vessel, terminal berth, gangway, illuminated ship, water reflections, harbor lights, maritime transport, hybrid-energy ferry, mooring post, seascape, transportation infrastructure
 </pre>
 
 </details>
@@ -1419,26 +1333,26 @@ cats, pink cushioned surface, remote controls, relaxed posture, indoor setting, 
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type mistral3)
-- *Model load time:* 0.79s
-- *Generation time:* 0.71s
-- *Total time:* 1.61s
-- *Prompt preparation time:* 0.0161
-- *First-token latency:* 0.189
-- *Cleanup time:* 0.0851
-- *Prompt tokens:* 1,069
-- *Generation tokens:* 103
-- *Total tokens:* 1,172
-- *Prompt throughput (raw):* 5,646 tok/s
-- *Generation throughput (raw):* 212 tok/s
-- *Peak memory (GB):* 3.7
+- *Model load time:* 0.87s
+- *Generation time:* 1.90s
+- *Total time:* 3.45s
+- *Prompt preparation time:* 0.585
+- *First-token latency:* 0.719
+- *Cleanup time:* 0.0843
+- *Prompt tokens:* 2,592
+- *Generation tokens:* 119
+- *Total tokens:* 2,711
+- *Prompt throughput (raw):* 3,607 tok/s
+- *Generation throughput (raw):* 194 tok/s
+- *Peak memory (GB):* 6.4
 - *Active memory (GB):* 2.8
-- *Cache memory (GB):* 0.16
+- *Cache memory (GB):* 0.35
 - *Model-load active memory (GB):* 2.75
 - *Post-cleanup active memory (GB):* 0.00543
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 2909
+- *Rendered prompt characters:* 3773
 - *Processor:* mlx_vlm.models.mistral3.processing_mistral3.Mistral3Processor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
@@ -1452,13 +1366,13 @@ cats, pink cushioned surface, remote controls, relaxed posture, indoor setting, 
 
 <pre class="model-output-readable">
 Title:
-Two Kitten Friends on a Pink Couch
+Night Mooring of Wightlink’s *Victoria of Wight* at Portsmouth
 
 Description:
-Two striped kittens lie relaxed on a bright pink cushion, each with a remote control beside them. The larger kitten is curled, while the smaller one stretches out, bathed in soft indoor lighting.
+The hybrid-energy ferry *Victoria of Wight* is docked at Portsmouth’s night terminal, illuminated by dockside lights and internal lighting, reflecting on calm waters while a small tugboat waits nearby.
 
 Keywords:
-kitten, domestic-cat, pink-cushion, remote-control, indoor-setting, stretching, curled, striped-fur, cozy, domestic-interior, pet-photo, resting, companionable
+Wightlink hybrid ferry, Portsmouth night dock, *Victoria of Wight* mooring, dockside lighting, water reflections, hybrid energy vessel, night seascape, Wightlink terminal, hybrid propulsion, small tugboat, illuminated vessel, Portsmouth harbor, water transport scene
 </pre>
 
 </details>
@@ -1479,26 +1393,26 @@ kitten, domestic-cat, pink-cushion, remote-control, indoor-setting, stretching, 
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type mistral3)
-- *Model load time:* 8.42s
-- *Generation time:* 5.23s
-- *Total time:* 13.96s
-- *Prompt preparation time:* 0.0181
-- *First-token latency:* 3.01
-- *Cleanup time:* 0.279
-- *Prompt tokens:* 549
-- *Generation tokens:* 82
-- *Total tokens:* 631
-- *Prompt throughput (raw):* 182 tok/s
-- *Generation throughput (raw):* 93.1 tok/s
-- *Peak memory (GB):* 69
+- *Model load time:* 9.13s
+- *Generation time:* 7.74s
+- *Total time:* 17.75s
+- *Prompt preparation time:* 0.595
+- *First-token latency:* 4.63
+- *Cleanup time:* 0.269
+- *Prompt tokens:* 2,072
+- *Generation tokens:* 106
+- *Total tokens:* 2,178
+- *Prompt throughput (raw):* 447 tok/s
+- *Generation throughput (raw):* 80.1 tok/s
+- *Peak memory (GB):* 71
 - *Active memory (GB):* 68
-- *Cache memory (GB):* 0.46
+- *Cache memory (GB):* 1.4
 - *Model-load active memory (GB):* 67.8
 - *Post-cleanup active memory (GB):* 0.00569
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 533
+- *Rendered prompt characters:* 1397
 - *Processor:* mlx_vlm.models.mistral3.processing_mistral3.Mistral3Processor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
@@ -1512,13 +1426,13 @@ kitten, domestic-cat, pink-cushion, remote-control, indoor-setting, stretching, 
 
 <pre class="model-output-readable">
 Title:
-Two cats resting on a pink sofa
+Victoria of Wight ferry moored at Portsmouth night terminal
 
 Description:
-Two cats are lying on a pink sofa with a remote control nearby. Soft lighting highlights their relaxed poses and the sofa’s texture.
+The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is secured alongside the terminal berth in Portsmouth at night, illuminated by dockside and interior lights with reflections on calm water.
 
 Keywords:
-cats, sofa, pink, remote control, resting, indoor, pet, cushion, soft lighting, domestic scene, relaxed poses, living room, furniture, cozy, pet accessories, home decor, comfort
+Victoria of Wight, Wightlink, ferry, Portsmouth, night, dock, moored, hybrid-energy, car ferry, passenger ferry, terminal berth, dockside lights, interior lights, water reflections, port, ship, vessel, transportation
 </pre>
 
 </details>
@@ -1528,12 +1442,6 @@ cats, sofa, pink, remote control, resting, indoor, pet, cushion, soft lighting, 
 <a id="model-mlx-community-molmo2-8b-4bit"></a>
 
 ### mlx-community/Molmo2-8B-4bit
-
-#### Human accuracy note
-
-An earlier note by john (2026-10-25) no longer applies: the output changed.
-
-This output has not been reviewed.
 
 <details>
 <summary>Complete evidence: mlx-community/Molmo2-8B-4bit</summary>
@@ -1545,26 +1453,26 @@ This output has not been reviewed.
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type molmo2)
-- *Model load time:* 1.03s
-- *Generation time:* 3.24s
-- *Total time:* 4.39s
-- *Prompt preparation time:* 0.0183
-- *First-token latency:* 1.53
-- *Cleanup time:* 0.0904
-- *Prompt tokens:* 873
-- *Generation tokens:* 124
-- *Total tokens:* 997
-- *Prompt throughput (raw):* 570 tok/s
-- *Generation throughput (raw):* 73.6 tok/s
-- *Peak memory (GB):* 7.9
+- *Model load time:* 1.04s
+- *Generation time:* 3.81s
+- *Total time:* 5.65s
+- *Prompt preparation time:* 0.695
+- *First-token latency:* 0.98
+- *Cleanup time:* 0.0915
+- *Prompt tokens:* 1,529
+- *Generation tokens:* 155
+- *Total tokens:* 1,684
+- *Prompt throughput (raw):* 1,561 tok/s
+- *Generation throughput (raw):* 71.5 tok/s
+- *Peak memory (GB):* 8.1
 - *Active memory (GB):* 6.5
-- *Cache memory (GB):* 0.17
+- *Cache memory (GB):* 0.31
 - *Model-load active memory (GB):* 6.45
 - *Post-cleanup active memory (GB):* 0.006
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 510
+- *Rendered prompt characters:* 1374
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.molmo2.processing.Molmo2Processor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -1578,69 +1486,11 @@ This output has not been reviewed.
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Two Calico Cats Sleeping on Pink Bedding
+Title: Victoria of Wight Ferry Illuminated at Night, Portsmouth Harbor
 
-Description: Two calico cats with black, orange, and white fur are sleeping side by side on pink bedding. They are positioned with their heads facing each other and their tails touching. The cats are lying on their sides with their paws stretched out. The scene is well-lit, highlighting the cats' distinctive coat patterns and the soft texture of the bedding.
+Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. The vessel's name is clearly visible on its side, and the scene captures the vibrant nightscape of the harbor with water reflections.
 
-Keywords: calico cats, sleeping, pink bedding, black fur, orange fur, white fur, side by side, heads facing each other, tails touching, well-lit, soft bedding
-</pre>
-
-</details>
-
----
-
-<a id="model-mlx-community-molmopoint-8b-4bit"></a>
-
-### mlx-community/MolmoPoint-8B-4bit
-
-<details>
-<summary>Complete evidence: mlx-community/MolmoPoint-8B-4bit</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* no concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type molmo_point)
-- *Model load time:* 1.28s
-- *Generation time:* 3.77s
-- *Total time:* 5.19s
-- *Prompt preparation time:* 0.0211
-- *First-token latency:* 1.45
-- *Cleanup time:* 0.102
-- *Prompt tokens:* 860
-- *Generation tokens:* 70
-- *Total tokens:* 930
-- *Prompt throughput (raw):* 592 tok/s
-- *Generation throughput (raw):* 31.4 tok/s
-- *Peak memory (GB):* 12
-- *Active memory (GB):* 8.5
-- *Cache memory (GB):* 3.1
-- *Model-load active memory (GB):* 7.23
-- *Post-cleanup active memory (GB):* 0.00662
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 510
-- *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.molmo_point.processing_molmo_point.MolmoPointProcessor
-- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
-- *Requested model revision:* not requested
-- *Resolved model revision:* 9bab196f867ceedecdb1eab071395bfedcd62538
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--MolmoPoint-8B-4bit/snapshots/9bab196f867ceedecdb1eab071395bfedcd62538
-- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
-- *EOS token:* <\|im_end\|>
-
-*Readable output:*
-
-<pre class="model-output-readable">
-Title: Two Cats Sleeping on Pink Blanket with Remote Controls
-
-Description: Two cats are sleeping on a pink blanket. A white remote control is visible behind them. The cats are resting comfortably on the soft surface.
-
-Keywords: cats, pink blanket, remote controls, sleeping, white remote, comfortable, soft surface, feline, rest, relaxation
+Keywords: Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink, Docking, Gangway, Mooring Post, Illumination, Harbor Lights, Ferry Lights, Night Harbor, Maritime Scene, Coastal Transportation
 </pre>
 
 </details>
@@ -1661,26 +1511,26 @@ Keywords: cats, pink blanket, remote controls, sleeping, white remote, comfortab
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type cohere_compass)
-- *Model load time:* 1.07s
-- *Generation time:* 0.39s
-- *Total time:* 1.59s
-- *Prompt preparation time:* 0.0207
-- *First-token latency:* 0.148
-- *Cleanup time:* 0.0902
-- *Prompt tokens:* 418
-- *Generation tokens:* 57
-- *Total tokens:* 475
-- *Prompt throughput (raw):* 2,830 tok/s
-- *Generation throughput (raw):* 266 tok/s
-- *Peak memory (GB):* 3.3
+- *Model load time:* 1.09s
+- *Generation time:* 3.55s
+- *Total time:* 5.53s
+- *Prompt preparation time:* 0.784
+- *First-token latency:* 2.05
+- *Cleanup time:* 0.0916
+- *Prompt tokens:* 4,065
+- *Generation tokens:* 163
+- *Total tokens:* 4,228
+- *Prompt throughput (raw):* 1,986 tok/s
+- *Generation throughput (raw):* 214 tok/s
+- *Peak memory (GB):* 3.8
 - *Active memory (GB):* 2.2
-- *Cache memory (GB):* 0.10
+- *Cache memory (GB):* 0.65
 - *Model-load active memory (GB):* 2.18
 - *Post-cleanup active memory (GB):* 0.00756
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 603
+- *Rendered prompt characters:* 1467
 - *Processor:* mlx_vlm.models.cohere_compass.processing_cohere_compass.CohereCompassProcessor
 - *Tokenizer:* transformers.models.cohere.tokenization_cohere.CohereTokenizer
 - *Requested model revision:* not requested
@@ -1693,69 +1543,11 @@ Keywords: cats, pink blanket, remote controls, sleeping, white remote, comfortab
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: "Cats Sleeping on a Red Couch"
+Title: Wightlink Ferry at Portsmouth Dock at Night
 
-Description: "Two cats are comfortably sleeping on a bright pink couch, each holding a remote control in their paws."
+Description: The Victoria of Wight, a hybrid-energy car and passenger ferry operated by Wightlink, is moored at the terminal berth in Portsmouth at night. The scene is brightly illuminated by dockside lights and the ferry's interior fixtures, creating a vivid nightscape. The ferry's name and "WIGHTLINK" branding are prominently displayed, along with the distinctive gangway and mooring post visible in the image. The calm waters reflect the ferry's lights, enhancing the serene port atmosphere.
 
-Keywords: cats, sleeping, couch, red, remote controls, comfortable, peaceful, indoor, feline, cozy.
-</pre>
-
-</details>
-
----
-
-<a id="model-mlx-community-phi-35-vision-instruct-bf16"></a>
-
-### mlx-community/Phi-3.5-vision-instruct-bf16
-
-<details>
-<summary>Complete evidence: mlx-community/Phi-3.5-vision-instruct-bf16</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* no concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type phi3_v)
-- *Model load time:* 0.98s
-- *Generation time:* 2.04s
-- *Total time:* 3.13s
-- *Prompt preparation time:* 0.0173
-- *First-token latency:* 0.385
-- *Cleanup time:* 0.0916
-- *Prompt tokens:* 883
-- *Generation tokens:* 94
-- *Total tokens:* 977
-- *Prompt throughput (raw):* 2,295 tok/s
-- *Generation throughput (raw):* 59.0 tok/s
-- *Peak memory (GB):* 9.1
-- *Active memory (GB):* 8.3
-- *Cache memory (GB):* 0.42
-- *Model-load active memory (GB):* 8.3
-- *Post-cleanup active memory (GB):* 0.00762
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 493
-- *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.phi3_v.processing_phi3_v.Phi3VProcessor
-- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
-- *Requested model revision:* not requested
-- *Resolved model revision:* d8da684308c275a86659e2b36a9189b2f4aec8ea
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--Phi-3.5-vision-instruct-bf16/snapshots/d8da684308c275a86659e2b36a9189b2f4aec8ea
-- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
-- *EOS token:* <\|endoftext\|>
-
-*Readable output:*
-
-<pre class="model-output-readable">
-Title: Two Cats Sleeping on Pink Sofa
-
-Description: Two cats are sleeping on a pink sofa with remote controls beside them.
-
-Keywords: cats, sleeping, pink sofa, remote controls, relaxed, comfortable, indoor, domestic, fur, striped, resting, tranquil, domesticated, pet, animal, relaxation, cozy, home, companionship
+Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
 </pre>
 
 </details>
@@ -1776,26 +1568,26 @@ Keywords: cats, sleeping, pink sofa, remote controls, relaxed, comfortable, indo
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_omni_moe)
-- *Model load time:* 2.40s
-- *Generation time:* 1.29s
-- *Total time:* 3.87s
-- *Prompt preparation time:* 0.025
-- *First-token latency:* 0.361
-- *Cleanup time:* 0.141
-- *Prompt tokens:* 409
-- *Generation tokens:* 87
-- *Total tokens:* 496
-- *Prompt throughput (raw):* 1,133 tok/s
-- *Generation throughput (raw):* 95.3 tok/s
-- *Peak memory (GB):* 23
+- *Model load time:* 2.41s
+- *Generation time:* 22.50s
+- *Total time:* 26.01s
+- *Prompt preparation time:* 0.94
+- *First-token latency:* 20.1
+- *Cleanup time:* 0.138
+- *Prompt tokens:* 12,844
+- *Generation tokens:* 119
+- *Total tokens:* 12,963
+- *Prompt throughput (raw):* 640 tok/s
+- *Generation throughput (raw):* 74.4 tok/s
+- *Peak memory (GB):* 26
 - *Active memory (GB):* 22
-- *Cache memory (GB):* 0.07
+- *Cache memory (GB):* 1.8
 - *Model-load active memory (GB):* 21.8
 - *Post-cleanup active memory (GB):* 0.00793
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 544
+- *Rendered prompt characters:* 1408
 - *Processor:* mlx_vlm.models.qwen3_omni_moe.processing_qwen3_omni_moe.Qwen3OmniMoeProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -1809,13 +1601,13 @@ Keywords: cats, sleeping, pink sofa, remote controls, relaxed, comfortable, indo
 
 <pre class="model-output-readable">
 Title:
-Two tabby cats sleeping on sofa
+Victoria of Wight ferry docked at night
 
 Description:
-Two tabby cats are sleeping on a bright pink sofa. The sofa has two remote controls placed near the cats.
+The Wightlink ferry Victoria of Wight is moored at a dock in Portsmouth at night, its white hull and multiple decks brightly lit by both interior lights and a large overhead streetlamp, with the dark water reflecting the illumination.
 
 Keywords:
-tabby cats, sleeping, sofa, pink, remote controls, domestic cats, resting, animal, pet, living room, furniture, animal resting, animal sleep, animal comfort, animal relaxation, animal rest, animal cuddling, animal companionship
+Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Dock, Mooring, Night, Nightscape, Water Reflections, Harbor, Transportation, Vessel, Car Ferry, Passenger Ferry, Hybrid Energy, Mooring Post, Gangway, Water Transport
 </pre>
 
 </details>
@@ -1836,26 +1628,26 @@ tabby cats, sleeping, sofa, pink, remote controls, domestic cats, resting, anima
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_vl_moe)
-- *Model load time:* 1.89s
-- *Generation time:* 1.06s
-- *Total time:* 3.12s
-- *Prompt preparation time:* 0.0202
-- *First-token latency:* 0.332
-- *Cleanup time:* 0.13
-- *Prompt tokens:* 409
-- *Generation tokens:* 97
-- *Total tokens:* 506
-- *Prompt throughput (raw):* 1,231 tok/s
-- *Generation throughput (raw):* 135 tok/s
-- *Peak memory (GB):* 19
+- *Model load time:* 1.93s
+- *Generation time:* 35.06s
+- *Total time:* 38.13s
+- *Prompt preparation time:* 0.992
+- *First-token latency:* 32.7
+- *Cleanup time:* 0.131
+- *Prompt tokens:* 16,648
+- *Generation tokens:* 134
+- *Total tokens:* 16,782
+- *Prompt throughput (raw):* 509 tok/s
+- *Generation throughput (raw):* 92.8 tok/s
+- *Peak memory (GB):* 23
 - *Active memory (GB):* 18
-- *Cache memory (GB):* 0.07
+- *Cache memory (GB):* 2.4
 - *Model-load active memory (GB):* 18.3
 - *Post-cleanup active memory (GB):* 0.00824
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 544
+- *Rendered prompt characters:* 1408
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -1868,11 +1660,9 @@ tabby cats, sleeping, sofa, pink, remote controls, domestic cats, resting, anima
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Two cats resting on a pink surface
-
-Description: Two cats are lying on a bright pink fabric surface. One cat is curled up with a green collar, while the other lies stretched out; two remote controls are visible nearby.
-
-Keywords: cats, pink fabric, remote controls, green collar, striped fur, lying down, curled, stretched, domestic animals, soft surface, household items, resting, pets, animal companionship, domestic cats, feline, cozy, relaxed
+Title: Wightlink ferry Victoria of Wight at Portsmouth dock
+Description: The Wightlink ferry Victoria of Wight is moored at a terminal in Portsmouth at night, its white hull illuminated by bright dockside lights that reflect on the water. The large vessel, featuring a green and blue stripe and visible hybrid energy branding, is docked alongside a modern terminal building.
+Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
 </pre>
 
 </details>
@@ -1893,26 +1683,26 @@ Keywords: cats, pink fabric, remote controls, green collar, striped fur, lying d
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_vl)
-- *Model load time:* 0.89s
-- *Generation time:* 0.80s
-- *Total time:* 1.81s
-- *Prompt preparation time:* 0.00998
-- *First-token latency:* 0.179
-- *Cleanup time:* 0.102
-- *Prompt tokens:* 409
-- *Generation tokens:* 60
-- *Total tokens:* 469
-- *Prompt throughput (raw):* 2,280 tok/s
-- *Generation throughput (raw):* 106 tok/s
-- *Peak memory (GB):* 6.8
+- *Model load time:* 1.02s
+- *Generation time:* 35.02s
+- *Total time:* 37.15s
+- *Prompt preparation time:* 0.977
+- *First-token latency:* 32.6
+- *Cleanup time:* 0.118
+- *Prompt tokens:* 16,648
+- *Generation tokens:* 108
+- *Total tokens:* 16,756
+- *Prompt throughput (raw):* 511 tok/s
+- *Generation throughput (raw):* 70.4 tok/s
+- *Peak memory (GB):* 11
 - *Active memory (GB):* 5.8
-- *Cache memory (GB):* 0.11
+- *Cache memory (GB):* 3.4
 - *Model-load active memory (GB):* 5.77
-- *Post-cleanup active memory (GB):* 0.00855
+- *Post-cleanup active memory (GB):* 0.00856
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 544
+- *Rendered prompt characters:* 1408
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -1925,11 +1715,11 @@ Keywords: cats, pink fabric, remote controls, green collar, striped fur, lying d
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Two Cats Sleeping on Pink Sofa
+Title: Victoria of Wight Moored at Portsmouth Night
 
-Description: Two tabby cats rest peacefully on a bright pink sofa. Remote controls lie beside them. Natural daylight illuminates the scene.
+Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth harbor at night, its illuminated decks and hybrid-energy branding visible against the dark water reflecting dock lights. The vessel rests securely alongside concrete mooring posts under artificial lighting.
 
-Keywords: cats, sleeping, pink, sofa, remote, tabby, rest, daylight, couch, feline
+Keywords: Ferry, Victoria of Wight, Wightlink, Portsmouth, Night, Harbor, Dock, Mooring, Water Reflections, Hybrid Energy, Gangway, Docking, Port, Seascape, Vessel, Transportation
 </pre>
 
 </details>
@@ -1950,26 +1740,26 @@ Keywords: cats, sleeping, pink, sofa, remote, tabby, rest, daylight, couch, feli
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5_moe)
-- *Model load time:* 2.43s
-- *Generation time:* 6.30s
-- *Total time:* 8.90s
-- *Prompt preparation time:* 0.0239
-- *First-token latency:* 0.345
-- *Cleanup time:* 0.126
-- *Prompt tokens:* 419
-- *Generation tokens:* 768
-- *Total tokens:* 1,187
-- *Prompt throughput (raw):* 1,214 tok/s
-- *Generation throughput (raw):* 129 tok/s
-- *Peak memory (GB):* 21
+- *Model load time:* 2.50s
+- *Generation time:* 42.95s
+- *Total time:* 46.63s
+- *Prompt preparation time:* 1.04
+- *First-token latency:* 34
+- *Cleanup time:* 0.127
+- *Prompt tokens:* 16,662
+- *Generation tokens:* 938
+- *Total tokens:* 17,600
+- *Prompt throughput (raw):* 491 tok/s
+- *Generation throughput (raw):* 116 tok/s
+- *Peak memory (GB):* 25
 - *Active memory (GB):* 20
-- *Cache memory (GB):* 0.12
+- *Cache memory (GB):* 0.92
 - *Model-load active memory (GB):* 20.4
 - *Post-cleanup active memory (GB):* 0.00906
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 552
+- *Rendered prompt characters:* 1416
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
 - *Requested model revision:* not requested
@@ -1984,272 +1774,106 @@ Keywords: cats, sleeping, pink, sofa, remote, tabby, rest, daylight, couch, feli
 #### Final answer
 
 ```text
-Title: Two tabby cats lying on a pink sofa with remotes
-Description: Two tabby cats lie stretched out on the bright pink fabric of a sofa. One cat wears a green collar, and two remote controls are positioned near the resting animals.
-Keywords: cat, cats, tabby, sleeping, resting, sofa, couch, pink, remote, controls, pet, animal, domestic, striped, fabric, green, collar, lying
+Title: Night view of Wightlink Victoria of Wight ferry moored at Portsmouth
+
+Description: The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, illuminated by bright interior and dockside lights. The vessel's hull reflects strongly in the dark water, while a smaller blue boat is visible in the foreground to the left.
+
+Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, Vessel, Hybrid Energy, Lights, Dockside, Gangway, Boat, WD 47
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-The user wants catalogue metadata for the provided image.
+The user wants metadata for an image of a ferry.
 
 **1. Analyze the Image:**
-*   **Subjects:** Two tabby cats.
-    *   Cat 1 (Left): Lying on its back/side, stretched out. Looks like a young cat or kitten based on size, but it's hard to be certain. It has a green collar.
-    *   Cat 2 (Right): Lying on its side/stomach, facing the other cat but slightly angled away. Larger than the one on the left. Also tabby.
-*   **Setting:** A bright pink sofa or couch with fabric folds.
-*   **Objects:** Two remote controls. One is white/grey with blue buttons (left), one is white/grey with multi-colored buttons (center).
-*   **Lighting:** Looks like indoor lighting, fairly even.
-*   **Action:** Sleeping or resting.
+*   **Subject:** A large white and blue ferry named "VICTORIA OF WIGHT" with "WIGHTLINK" branding.
+*   **Location:** Moored at a dock. The text "PORTSMOUTH" is visible on the hull.
+*   **Time/Setting:** Nighttime. The sky is dark. The scene is lit by strong artificial lights (streetlamps, interior cabin lights, deck lights).
+*   **Details:**
+    *   The ferry is a "HYBRID ENERGY" vessel (text visible on the hull, though partially obscured by water stains/reflection).
+    *   There is a smaller blue boat ("WD 47") to the left foreground.
+    *   The water is dark but reflects the bright lights from the ferry and the dock.
+    *   There are wooden pilings/posts along the dock.
+    *   A modern building (customer building) is visible on the right.
+    *   The ship has multiple decks with illuminated windows.
+    *   There is a gangway connecting the ship to the dock.
 
-**2. Draft Title:**
-*   Needs to be concrete, 5-10 words.
-*   *Idea 1:* Two tabby cats sleeping on a pink sofa with remotes. (9 words) - Good.
-*   *Idea 2:* Tabby cats resting on a pink couch next to remotes. (10 words) - Good.
-*   *Selection:* Two tabby cats resting on a pink sofa with remotes.
+**2. Analyze the Context:**
+*   **Date/Time:** 2026-11-28 18:06:38 UTC+01:00 (Winter evening/night).
+*   **GPS:** 50.794167°N, 1.106944°W (This corresponds to Portsmouth Harbour).
+*   **Hints:** "Wightlink hybrid-energy car and passenger ferry", "moored at the terminal berth in Portsmouth", "night". These align perfectly with the visual evidence.
 
-**3. Draft Description:**
-*   Needs to be 1-2 sentences. Factual.
-*   Needs to cover: main subject, setting, action, lighting, distinctive details.
-*   *Draft:* Two tabby cats are lying on a bright pink fabric sofa surface. A white remote control rests near the smaller cat on the left, and another remote is positioned between the animals.
-*   *Refining:* Two tabby cats lie stretched out on the bright pink fabric of a sofa. One cat wears a green collar, and two remote controls are positioned near the resting animals.
+**3. Draft the Content:**
 
-**4. Draft Keywords:**
-*   Needs 10-18 unique, comma-separated keywords.
-*   *List:* cat, cats, tabby, sleeping, resting, sofa, couch, pink, remote, controls, pet, animal, domestic, striped, fabric, green, collar, lying.
+*   **Title:** Needs to be 5-10 words.
+    *   *Draft 1:* Wightlink Victoria of Wight ferry moored at night. (8 words) - Good.
+    *   *Draft 2:* Night view of Wightlink Victoria of Wight ferry in Portsmouth. (9 words) - Good.
+    *   *Draft 3:* Wightlink Hybrid Energy Victoria of Wight moored at Portsmouth dock. (9 words) - Good.
+    *   *Selection:* Night view of Wightlink Victoria of Wight ferry moored at Portsmouth. (9 words) - captures the main elements well. Or perhaps simpler: Wightlink Hybrid Energy Victoria of Wight moored at Portsmouth at night. (9 words). Let's go with a clear, descriptive one.
 
-**5. Final Review against constraints:**
-*   British English? Yes (sofa, catalogue, etc. - though the text is neutral).
-*   5-10 word title? "Two tabby cats lying on a pink sofa with remotes" (10 words).
-*   1-2 sentence description? Yes.
-*   10-18 keywords? Yes.
-*   No uncertain details? Yes.
+*   **Description:** Needs to be 1-2 sentences. Combine context (date/time/location implied by context, though not strictly visible as numbers) and visual facts.
+    *   *Draft 1:* The Wightlink hybrid-energy ferry Victoria of Wight is moored at the Portsmouth terminal at night. It is brightly lit from within and by dockside lights, reflecting off the water.
+    *   *Refining:* The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night. Strong artificial lighting illuminates the vessel's decks and hull, casting bright reflections on the water while a smaller blue boat sits nearby.
 
-**6. Final Output Generation:**
-Title: Two tabby cats lying on a pink sofa with remotes
-Description: Two tabby cats lie stretched out on the bright pink fabric of a sofa. One cat wears a green collar, and two remote controls are positioned near the resting animals.
-Keywords: cat, cats, tabby, sleeping, resting, sofa, couch, pink, remote, controls, pet, animal, domestic, striped, fabric, green, collar, lying
+*   **Keywords:** 10-18 unique, comma-separated.
+    *   *List:* Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, Vessel, Hybrid Energy, Lights, Dockside, Gangway, Boat, WD 47.
+    *   *Refining for quantity/quality:* Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Mo
 &lt;/think&gt;
 
-Title: Two tabby cats lying on a pink sofa with remotes
-Description: Two tabby cats lie stretched out on the bright pink fabric of a sofa. One cat wears a green collar, and two remote controls are positioned near the resting animals.
-Keywords: cat, cats, tabby, sleeping, resting, sofa, couch, pink, remote, controls, pet, animal, domestic, striped, fabric, green, collar, lying
+Title: Night view of Wightlink Victoria of Wight ferry moored at Portsmouth
+
+Description: The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, illuminated by bright interior and dockside lights. The vessel's hull reflects strongly in the dark water, while a smaller blue boat is visible in the foreground to the left.
+
+Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, Vessel, Hybrid Energy, Lights, Dockside, Gangway, Boat, WD 47
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-The user wants catalogue metadata for the provided image.
+The user wants metadata for an image of a ferry.
 
 **1. Analyze the Image:**
-*   **Subjects:** Two tabby cats.
-    *   Cat 1 (Left): Lying on its back/side, stretched out. Looks like a young cat or kitten based on size, but it's hard to be certain. It has a green collar.
-    *   Cat 2 (Right): Lying on its side/stomach, facing the other cat but slightly angled away. Larger than the one on the left. Also tabby.
-*   **Setting:** A bright pink sofa or couch with fabric folds.
-*   **Objects:** Two remote controls. One is white/grey with blue buttons (left), one is white/grey with multi-colored buttons (center).
-*   **Lighting:** Looks like indoor lighting, fairly even.
-*   **Action:** Sleeping or resting.
+*   **Subject:** A large white and blue ferry named "VICTORIA OF WIGHT" with "WIGHTLINK" branding.
+*   **Location:** Moored at a dock. The text "PORTSMOUTH" is visible on the hull.
+*   **Time/Setting:** Nighttime. The sky is dark. The scene is lit by strong artificial lights (streetlamps, interior cabin lights, deck lights).
+*   **Details:**
+    *   The ferry is a "HYBRID ENERGY" vessel (text visible on the hull, though partially obscured by water stains/reflection).
+    *   There is a smaller blue boat ("WD 47") to the left foreground.
+    *   The water is dark but reflects the bright lights from the ferry and the dock.
+    *   There are wooden pilings/posts along the dock.
+    *   A modern building (customer building) is visible on the right.
+    *   The ship has multiple decks with illuminated windows.
+    *   There is a gangway connecting the ship to the dock.
 
-**2. Draft Title:**
-*   Needs to be concrete, 5-10 words.
-*   *Idea 1:* Two tabby cats sleeping on a pink sofa with remotes. (9 words) - Good.
-*   *Idea 2:* Tabby cats resting on a pink couch next to remotes. (10 words) - Good.
-*   *Selection:* Two tabby cats resting on a pink sofa with remotes.
+**2. Analyze the Context:**
+*   **Date/Time:** 2026-11-28 18:06:38 UTC+01:00 (Winter evening/night).
+*   **GPS:** 50.794167°N, 1.106944°W (This corresponds to Portsmouth Harbour).
+*   **Hints:** "Wightlink hybrid-energy car and passenger ferry", "moored at the terminal berth in Portsmouth", "night". These align perfectly with the visual evidence.
 
-**3. Draft Description:**
-*   Needs to be 1-2 sentences. Factual.
-*   Needs to cover: main subject, setting, action, lighting, distinctive details.
-*   *Draft:* Two tabby cats are lying on a bright pink fabric sofa surface. A white remote control rests near the smaller cat on the left, and another remote is positioned between the animals.
-*   *Refining:* Two tabby cats lie stretched out on the bright pink fabric of a sofa. One cat wears a green collar, and two remote controls are positioned near the resting animals.
+**3. Draft the Content:**
 
-**4. Draft Keywords:**
-*   Needs 10-18 unique, comma-separated keywords.
-*   *List:* cat, cats, tabby, sleeping, resting, sofa, couch, pink, remote, controls, pet, animal, domestic, striped, fabric, green, collar, lying.
+*   **Title:** Needs to be 5-10 words.
+    *   *Draft 1:* Wightlink Victoria of Wight ferry moored at night. (8 words) - Good.
+    *   *Draft 2:* Night view of Wightlink Victoria of Wight ferry in Portsmouth. (9 words) - Good.
+    *   *Draft 3:* Wightlink Hybrid Energy Victoria of Wight moored at Portsmouth dock. (9 words) - Good.
+    *   *Selection:* Night view of Wightlink Victoria of Wight ferry moored at Portsmouth. (9 words) - captures the main elements well. Or perhaps simpler: Wightlink Hybrid Energy Victoria of Wight moored at Portsmouth at night. (9 words). Let's go with a clear, descriptive one.
 
-**5. Final Review against constraints:**
-*   British English? Yes (sofa, catalogue, etc. - though the text is neutral).
-*   5-10 word title? "Two tabby cats lying on a pink sofa with remotes" (10 words).
-*   1-2 sentence description? Yes.
-*   10-18 keywords? Yes.
-*   No uncertain details? Yes.
+*   **Description:** Needs to be 1-2 sentences. Combine context (date/time/location implied by context, though not strictly visible as numbers) and visual facts.
+    *   *Draft 1:* The Wightlink hybrid-energy ferry Victoria of Wight is moored at the Portsmouth terminal at night. It is brightly lit from within and by dockside lights, reflecting off the water.
+    *   *Refining:* The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night. Strong artificial lighting illuminates the vessel's decks and hull, casting bright reflections on the water while a smaller blue boat sits nearby.
 
-**6. Final Output Generation:**
-Title: Two tabby cats lying on a pink sofa with remotes
-Description: Two tabby cats lie stretched out on the bright pink fabric of a sofa. One cat wears a green collar, and two remote controls are positioned near the resting animals.
-Keywords: cat, cats, tabby, sleeping, resting, sofa, couch, pink, remote, controls, pet, animal, domestic, striped, fabric, green, collar, lying
+*   **Keywords:** 10-18 unique, comma-separated.
+    *   *List:* Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, Vessel, Hybrid Energy, Lights, Dockside, Gangway, Boat, WD 47.
+    *   *Refining for quantity/quality:* Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Mo
 </think>
 
-Title: Two tabby cats lying on a pink sofa with remotes
-Description: Two tabby cats lie stretched out on the bright pink fabric of a sofa. One cat wears a green collar, and two remote controls are positioned near the resting animals.
-Keywords: cat, cats, tabby, sleeping, resting, sofa, couch, pink, remote, controls, pet, animal, domestic, striped, fabric, green, collar, lying
-```
+Title: Night view of Wightlink Victoria of Wight ferry moored at Portsmouth
 
-</details>
+Description: The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, illuminated by bright interior and dockside lights. The vessel's hull reflects strongly in the dark water, while a smaller blue boat is visible in the foreground to the left.
 
-</details>
-
----
-
-<a id="model-mlx-community-qwen36-35b-a3b-4bit"></a>
-
-### mlx-community/Qwen3.6-35B-A3B-4bit
-
-<details>
-<summary>Complete evidence: mlx-community/Qwen3.6-35B-A3B-4bit</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* no concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5_moe)
-- *Model load time:* 2.47s
-- *Generation time:* 7.33s
-- *Total time:* 9.97s
-- *Prompt preparation time:* 0.0241
-- *First-token latency:* 0.336
-- *Cleanup time:* 0.125
-- *Prompt tokens:* 419
-- *Generation tokens:* 909
-- *Total tokens:* 1,328
-- *Prompt throughput (raw):* 1,247 tok/s
-- *Generation throughput (raw):* 130 tok/s
-- *Peak memory (GB):* 21
-- *Active memory (GB):* 20
-- *Cache memory (GB):* 0.13
-- *Model-load active memory (GB):* 20.4
-- *Post-cleanup active memory (GB):* 0.00957
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 552
-- *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
-- *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
-- *Requested model revision:* not requested
-- *Resolved model revision:* 38740b847e4cb78f352aba30aa41c76e08e6eb46
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--Qwen3.6-35B-A3B-4bit/snapshots/38740b847e4cb78f352aba30aa41c76e08e6eb46
-- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
-  "prefill_step_size": 2048, "seed": 0, "temperature": 1.0, "thinking_budget":
-  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
-  "&lt;think&gt;", "top_k": 20, "top_p": 0.95}
-- *EOS token:* <\|im_end\|>
-
-#### Final answer
-
-```text
-Title: Two tabby cats sleeping on a pink sofa with remotes
-Description: Two tabby cats lie asleep side-by-side on a bright pink sofa covered with a matching pink blanket. A white remote control rests near the head of the cat on the left, while another remote lies between the pair.
-Keywords: tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, domestic animals, paws, tail, couch, sofa, throw, cushions, fabric
-```
-
-*Readable output:*
-
-<pre class="model-output-readable">
-The user wants metadata for an image of two cats on a sofa.
-I need to extract specific details:
-- **Subject:** Two tabby cats. One looks slightly smaller/younger (kitten) but is hard to be certain, so I'll stick to "two tabby cats".
-- **Setting:** A bright pink sofa or couch with a pink blanket/throw.
-- **Action:** Sleeping or resting.
-- **Details:** There are two remote controls visible. One near the left cat's head, one between the cats.
-- **Lighting:** Looks like natural, somewhat bright daylight, casting soft shadows.
-- **Visuals:** Striped fur patterns, black paws, pink background.
-
-Drafting the Title:
-- Two tabby cats sleeping on a pink sofa with remotes. (10 words) - Good.
-
-Drafting the Description:
-- Two tabby cats are asleep on a bright pink sofa covered with a matching pink throw blanket. A white remote control rests near each cat's head, positioned between them and near the left paw.
-
-Refining Description for constraints (British English, factual):
-- Two tabby cats lie asleep side-by-side on a bright pink sofa covered with a matching pink blanket. A white remote control rests near the head of the smaller cat on the left, while another remote lies between the pair.
-
-Drafting Keywords:
-- tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, domestic animals, paws, tail, couch, soft furnishings, wireless remote.
-
-Let's count keywords: 15. That fits the 10-18 range.
-
-Final Polish:
-Title: Two tabby cats sleeping on a pink sofa with remotes
-Description: Two tabby cats lie asleep side-by-side on a bright pink sofa covered with a matching pink blanket. A white remote control rests near the head of the cat on the left, while another remote lies between the pair.
-Keywords: tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, domestic animals, paws, tail, couch, soft furnishings, wireless remote
-
-Wait, check the "unique" constraint.
-tabby, cats, sleeping, pink, sofa, remote, control, blanket, stripes, feline, resting, furniture, domestic, animals, paws, tail, couch, soft, furnishings, wireless, remote (duplicate word "remote").
-Let's make them more distinct phrases or just single words if needed, but the prompt asks for "unique, comma-separated keywords". Usually, this means distinct terms.
-Let's try: tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, domestic, paws, tail, couch, sofa, throw, cushions, pattern, fabric.
-
-Let's re-evaluate the "unique" constraint. It usually means don't repeat the same word.
-List: tabby, cats, sleeping, pink, sofa, remote, control, blanket, stripes, feline, resting, furniture, domestic, animals, paws, tail, couch, soft, furnishings, wireless, remote (duplicate).
-Let's remove "remote" from the end.
-List: tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, domestic animals, paws, tail, couch, sofa, throw, cushions, pattern, fabric.
-
-Let's stick to single words or short phrases that are distinct.
-tabby, cats, sleeping, pink, sofa, remote, control, blanket, stripes, feline, resting, furniture, domestic, animals, paws, tail, couch, throw, cushions. (17 words).
-
-Let's look at the image again.
--
-&lt;/think&gt;
-
-Title: Two tabby cats sleeping on a pink sofa with remotes
-Description: Two tabby cats lie asleep side-by-side on a bright pink sofa covered with a matching pink blanket. A white remote control rests near the head of the cat on the left, while another remote lies between the pair.
-Keywords: tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, domestic animals, paws, tail, couch, sofa, throw, cushions, fabric
-</pre>
-
-<details>
-<summary>Exact raw output</summary>
-
-```text
-The user wants metadata for an image of two cats on a sofa.
-I need to extract specific details:
-- **Subject:** Two tabby cats. One looks slightly smaller/younger (kitten) but is hard to be certain, so I'll stick to "two tabby cats".
-- **Setting:** A bright pink sofa or couch with a pink blanket/throw.
-- **Action:** Sleeping or resting.
-- **Details:** There are two remote controls visible. One near the left cat's head, one between the cats.
-- **Lighting:** Looks like natural, somewhat bright daylight, casting soft shadows.
-- **Visuals:** Striped fur patterns, black paws, pink background.
-
-Drafting the Title:
-- Two tabby cats sleeping on a pink sofa with remotes. (10 words) - Good.
-
-Drafting the Description:
-- Two tabby cats are asleep on a bright pink sofa covered with a matching pink throw blanket. A white remote control rests near each cat's head, positioned between them and near the left paw.
-
-Refining Description for constraints (British English, factual):
-- Two tabby cats lie asleep side-by-side on a bright pink sofa covered with a matching pink blanket. A white remote control rests near the head of the smaller cat on the left, while another remote lies between the pair.
-
-Drafting Keywords:
-- tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, domestic animals, paws, tail, couch, soft furnishings, wireless remote.
-
-Let's count keywords: 15. That fits the 10-18 range.
-
-Final Polish:
-Title: Two tabby cats sleeping on a pink sofa with remotes
-Description: Two tabby cats lie asleep side-by-side on a bright pink sofa covered with a matching pink blanket. A white remote control rests near the head of the cat on the left, while another remote lies between the pair.
-Keywords: tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, domestic animals, paws, tail, couch, soft furnishings, wireless remote
-
-Wait, check the "unique" constraint.
-tabby, cats, sleeping, pink, sofa, remote, control, blanket, stripes, feline, resting, furniture, domestic, animals, paws, tail, couch, soft, furnishings, wireless, remote (duplicate word "remote").
-Let's make them more distinct phrases or just single words if needed, but the prompt asks for "unique, comma-separated keywords". Usually, this means distinct terms.
-Let's try: tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, domestic, paws, tail, couch, sofa, throw, cushions, pattern, fabric.
-
-Let's re-evaluate the "unique" constraint. It usually means don't repeat the same word.
-List: tabby, cats, sleeping, pink, sofa, remote, control, blanket, stripes, feline, resting, furniture, domestic, animals, paws, tail, couch, soft, furnishings, wireless, remote (duplicate).
-Let's remove "remote" from the end.
-List: tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, domestic animals, paws, tail, couch, sofa, throw, cushions, pattern, fabric.
-
-Let's stick to single words or short phrases that are distinct.
-tabby, cats, sleeping, pink, sofa, remote, control, blanket, stripes, feline, resting, furniture, domestic, animals, paws, tail, couch, throw, cushions. (17 words).
-
-Let's look at the image again.
--
-</think>
-
-Title: Two tabby cats sleeping on a pink sofa with remotes
-Description: Two tabby cats lie asleep side-by-side on a bright pink sofa covered with a matching pink blanket. A white remote control rests near the head of the cat on the left, while another remote lies between the pair.
-Keywords: tabby cats, sleeping, pink sofa, remote control, blanket, stripes, feline, resting, furniture, domestic animals, paws, tail, couch, sofa, throw, cushions, fabric
+Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, Vessel, Hybrid Energy, Lights, Dockside, Gangway, Boat, WD 47
 ```
 
 </details>
@@ -2272,26 +1896,26 @@ Keywords: tabby cats, sleeping, pink sofa, remote control, blanket, stripes, fel
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5)
-- *Model load time:* 1.93s
-- *Generation time:* 20.41s
-- *Total time:* 22.51s
-- *Prompt preparation time:* 0.0102
-- *First-token latency:* 0.749
-- *Cleanup time:* 0.139
-- *Prompt tokens:* 461
-- *Generation tokens:* 640
-- *Total tokens:* 1,101
-- *Prompt throughput (raw):* 615 tok/s
-- *Generation throughput (raw):* 32.6 tok/s
-- *Peak memory (GB):* 17
+- *Model load time:* 2.01s
+- *Generation time:* 87.32s
+- *Total time:* 90.59s
+- *Prompt preparation time:* 1.03
+- *First-token latency:* 52.1
+- *Cleanup time:* 0.203
+- *Prompt tokens:* 16,704
+- *Generation tokens:* 958
+- *Total tokens:* 17,662
+- *Prompt throughput (raw):* 320 tok/s
+- *Generation throughput (raw):* 27.9 tok/s
+- *Peak memory (GB):* 21
 - *Active memory (GB):* 16
-- *Cache memory (GB):* 0.29
+- *Cache memory (GB):* 1.9
 - *Model-load active memory (GB):* 16.1
 - *Post-cleanup active memory (GB):* 0.0101
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 789
+- *Rendered prompt characters:* 1653
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
 - *Requested model revision:* not requested
@@ -2307,149 +1931,87 @@ Keywords: tabby cats, sleeping, pink sofa, remote control, blanket, stripes, fel
 
 ```text
 Title:
-Two tabby cats resting beside remote controls on pink sofa
+Wightlink Victoria of Wight Moored at Portsmouth Docks at Night
 
 Description:
-Two striped tabby cats lie asleep on a vivid pink sofa, one wearing a green collar tag, with two white remote controls placed nearby under even indoor lighting.
+On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victoria of Wight, registered to Portsmouth, lies moored alongside a terminal berth in darkness. A tall dockside floodlight and glowing cabin windows illuminate the grey hull, while a small workboat marked WD 47 sits moored nearby and bright lights reflect across the rippling harbour water.
 
 Keywords:
-tabby cats, striped coats, pink sofa, magenta fabric, remote controls, white remotes, sleeping cats, green collar tag, indoor lighting, resting felines, domestic animals, lounging, two cats, cushioned seating
+Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Portsmouth, Ship, Terminal Building, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink, Workboat
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-The user wants British-English catalogue metadata based strictly on visible facts. I need to examine the image carefully.
+The user wants British-English catalogue metadata. Let me examine the image carefully.
 
-Visible facts: Two tabby cats lying on a pink/magenta fabric surface (looks like a couch or sofa with cushions visible at top). Both cats appear asleep/lying down. Two white remote controls are visible—one near the top left by the smaller cat, one between the cats. The cats are tabby patterned, brownish-grey with stripes. One cat has a green collar tag visible. Lighting appears even/indoor.
+The image shows a large ferry at night. The hull clearly reads "WIGHTLINK" and the stern name reads "VICTORIA OF WIGHT" with "PORTSMOUTH" beneath it. There's also "HYBRID EN..." visible (hybrid energy). The vessel is moored at a berth/dock. On the right there's a terminal building with a "CUSTOMER BUILDING" sign. A tall floodlight illuminates the scene. The water reflects the lights. On the left, a small workboat marked "WD 47" is moored. There are mooring posts/piles along the dock edge on the right.
 
-I must avoid uncertain identity, location, event, brand, species (well, "cat" is visible, that's fine), period, intent. I'll stick to "tabby cats" as that's a visible coat pattern, acceptable.
+Capture date/time: 2026-11-28 18:06:38 UTC+01:00. This is evening/night in late November, consistent with dark sky.
 
-Title: 5-10 words concrete. "Two tabby cats sleeping beside remote controls on pink couch" — count: Two(1) tabby(2) cats(3) sleeping(4) beside(5) remote(6) controls(7) on(8) pink(9) couch(10). Good, 10 words.
+GPS: 50.794167°N, 1.106944°W — this is near Portsmouth, England. Consistent.
 
-Description: 1-2 sentences factual. Mention main subject, setting, action, lighting, distinctive details.
+Now I need to write:
+- Title: 5-10 words, concrete.
+- Description: 1-2 sentences factual, combining context with visible subject, setting, action, lighting, distinctive details.
+- Keywords: 10-18 unique, comma-separated.
 
-Keywords: 10-18 unique comma-separated.
+Let me draft the title. "Wightlink Ferry Victoria of Wight Moored at Portsmouth Docks at Night" — count words: Wightlink(1) Ferry(2) Victoria(3) of(4) Wight(5) Moored(6) at(7) Portsmouth(8) Docks(9) at(10) Night(11) — too many. Let me trim. "Victoria of Wight Ferry Moored at Portsmouth Docks at Night" = Victoria(1) of(2) Wight(3) Ferry(4) Moored(5) at(6) Portsmouth(7) Docks(8) at(9) Night(10) = 10 words. Good. Or include Wightlink. "Wightlink Victoria of Wight Moored at Portsmouth Docks at Night" = Wightlink(1) Victoria(2) of(3) Wight(4) Moored(5) at(6) Portsmouth(7) Docks(8) at(9) Night(10) = 10 words. Good.
 
-Let me draft keywords: tabby cats, pink fabric, remote controls, sleeping, striped coat, magenta sofa, indoor lighting, feline, collar tag, resting, domestic animals, two cats, white remotes, lounging. Count them.
+Description: combine. "The Wightlink hybrid-energy ferry Victoria of Wight, named for its Portsmouth home port, is moored alongside a terminal berth at night. Bright dockside floodlights and lit cabin windows illuminate the vessel's hull, with reflections shimmering on the dark water and a small workboat moored nearby." That's two sentences. Good. Mention capture date? The instruction says treat date as authoritative but don't claim visible. I can mention "on the evening of 28 November 2026" perhaps. The hint says combine relevant context. Let me include date subtly. Actually it's optional. I'll add it to be safe but phrased as time. "Moored at night on 28 November 2026." Let me incorporate.
 
-Let me ensure British English: "couch" vs "sofa" — both fine; I'll use "sofa" perhaps. Actually pink fabric surface with cushions at top suggests sofa. I'll say "pink sofa".
+Let me write: "On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victoria of Wight, registered to Portsmouth, lies moored alongside a terminal berth in darkness. A tall dockside floodlight and glowing cabin windows illuminate the grey hull, while the small workboat WD 47 sits moored nearby and lights reflect across the rippling harbour water." Two sentences. Good.
 
-Final title with sofa: "Two tabby cats resting beside remote controls on pink sofa" = Two1 tabby2 cats3 resting4 beside5 remote6 controls7 on8 pink9 sofa10. Good.
-
-Description: "Two striped tabby cats lie asleep on a vivid pink sofa, one with a green collar tag, with two white remote controls placed nearby under even indoor lighting." That's one sentence, factual.
-
-Keywords list, ensure unique and 10-18: tabby cats, striped coats, pink sofa, magenta fabric, remote controls, white remotes, sleeping cats, green collar tag, indoor lighting, resting felines, domestic animals, lounging, two cats, cushioned seating. Count: 14. Good.
-
-Return exactly three sections.
+Keywords: need 10-18 unique. From hints plus visible. Let me
 &lt;/think&gt;
 
 Title:
-Two tabby cats resting beside remote controls on pink sofa
+Wightlink Victoria of Wight Moored at Portsmouth Docks at Night
 
 Description:
-Two striped tabby cats lie asleep on a vivid pink sofa, one wearing a green collar tag, with two white remote controls placed nearby under even indoor lighting.
+On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victoria of Wight, registered to Portsmouth, lies moored alongside a terminal berth in darkness. A tall dockside floodlight and glowing cabin windows illuminate the grey hull, while a small workboat marked WD 47 sits moored nearby and bright lights reflect across the rippling harbour water.
 
 Keywords:
-tabby cats, striped coats, pink sofa, magenta fabric, remote controls, white remotes, sleeping cats, green collar tag, indoor lighting, resting felines, domestic animals, lounging, two cats, cushioned seating
+Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Portsmouth, Ship, Terminal Building, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink, Workboat
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-The user wants British-English catalogue metadata based strictly on visible facts. I need to examine the image carefully.
+The user wants British-English catalogue metadata. Let me examine the image carefully.
 
-Visible facts: Two tabby cats lying on a pink/magenta fabric surface (looks like a couch or sofa with cushions visible at top). Both cats appear asleep/lying down. Two white remote controls are visible—one near the top left by the smaller cat, one between the cats. The cats are tabby patterned, brownish-grey with stripes. One cat has a green collar tag visible. Lighting appears even/indoor.
+The image shows a large ferry at night. The hull clearly reads "WIGHTLINK" and the stern name reads "VICTORIA OF WIGHT" with "PORTSMOUTH" beneath it. There's also "HYBRID EN..." visible (hybrid energy). The vessel is moored at a berth/dock. On the right there's a terminal building with a "CUSTOMER BUILDING" sign. A tall floodlight illuminates the scene. The water reflects the lights. On the left, a small workboat marked "WD 47" is moored. There are mooring posts/piles along the dock edge on the right.
 
-I must avoid uncertain identity, location, event, brand, species (well, "cat" is visible, that's fine), period, intent. I'll stick to "tabby cats" as that's a visible coat pattern, acceptable.
+Capture date/time: 2026-11-28 18:06:38 UTC+01:00. This is evening/night in late November, consistent with dark sky.
 
-Title: 5-10 words concrete. "Two tabby cats sleeping beside remote controls on pink couch" — count: Two(1) tabby(2) cats(3) sleeping(4) beside(5) remote(6) controls(7) on(8) pink(9) couch(10). Good, 10 words.
+GPS: 50.794167°N, 1.106944°W — this is near Portsmouth, England. Consistent.
 
-Description: 1-2 sentences factual. Mention main subject, setting, action, lighting, distinctive details.
+Now I need to write:
+- Title: 5-10 words, concrete.
+- Description: 1-2 sentences factual, combining context with visible subject, setting, action, lighting, distinctive details.
+- Keywords: 10-18 unique, comma-separated.
 
-Keywords: 10-18 unique comma-separated.
+Let me draft the title. "Wightlink Ferry Victoria of Wight Moored at Portsmouth Docks at Night" — count words: Wightlink(1) Ferry(2) Victoria(3) of(4) Wight(5) Moored(6) at(7) Portsmouth(8) Docks(9) at(10) Night(11) — too many. Let me trim. "Victoria of Wight Ferry Moored at Portsmouth Docks at Night" = Victoria(1) of(2) Wight(3) Ferry(4) Moored(5) at(6) Portsmouth(7) Docks(8) at(9) Night(10) = 10 words. Good. Or include Wightlink. "Wightlink Victoria of Wight Moored at Portsmouth Docks at Night" = Wightlink(1) Victoria(2) of(3) Wight(4) Moored(5) at(6) Portsmouth(7) Docks(8) at(9) Night(10) = 10 words. Good.
 
-Let me draft keywords: tabby cats, pink fabric, remote controls, sleeping, striped coat, magenta sofa, indoor lighting, feline, collar tag, resting, domestic animals, two cats, white remotes, lounging. Count them.
+Description: combine. "The Wightlink hybrid-energy ferry Victoria of Wight, named for its Portsmouth home port, is moored alongside a terminal berth at night. Bright dockside floodlights and lit cabin windows illuminate the vessel's hull, with reflections shimmering on the dark water and a small workboat moored nearby." That's two sentences. Good. Mention capture date? The instruction says treat date as authoritative but don't claim visible. I can mention "on the evening of 28 November 2026" perhaps. The hint says combine relevant context. Let me include date subtly. Actually it's optional. I'll add it to be safe but phrased as time. "Moored at night on 28 November 2026." Let me incorporate.
 
-Let me ensure British English: "couch" vs "sofa" — both fine; I'll use "sofa" perhaps. Actually pink fabric surface with cushions at top suggests sofa. I'll say "pink sofa".
+Let me write: "On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victoria of Wight, registered to Portsmouth, lies moored alongside a terminal berth in darkness. A tall dockside floodlight and glowing cabin windows illuminate the grey hull, while the small workboat WD 47 sits moored nearby and lights reflect across the rippling harbour water." Two sentences. Good.
 
-Final title with sofa: "Two tabby cats resting beside remote controls on pink sofa" = Two1 tabby2 cats3 resting4 beside5 remote6 controls7 on8 pink9 sofa10. Good.
-
-Description: "Two striped tabby cats lie asleep on a vivid pink sofa, one with a green collar tag, with two white remote controls placed nearby under even indoor lighting." That's one sentence, factual.
-
-Keywords list, ensure unique and 10-18: tabby cats, striped coats, pink sofa, magenta fabric, remote controls, white remotes, sleeping cats, green collar tag, indoor lighting, resting felines, domestic animals, lounging, two cats, cushioned seating. Count: 14. Good.
-
-Return exactly three sections.
+Keywords: need 10-18 unique. From hints plus visible. Let me
 </think>
 
 Title:
-Two tabby cats resting beside remote controls on pink sofa
+Wightlink Victoria of Wight Moored at Portsmouth Docks at Night
 
 Description:
-Two striped tabby cats lie asleep on a vivid pink sofa, one wearing a green collar tag, with two white remote controls placed nearby under even indoor lighting.
+On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victoria of Wight, registered to Portsmouth, lies moored alongside a terminal berth in darkness. A tall dockside floodlight and glowing cabin windows illuminate the grey hull, while a small workboat marked WD 47 sits moored nearby and bright lights reflect across the rippling harbour water.
 
 Keywords:
-tabby cats, striped coats, pink sofa, magenta fabric, remote controls, white remotes, sleeping cats, green collar tag, indoor lighting, resting felines, domestic animals, lounging, two cats, cushioned seating
+Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Portsmouth, Ship, Terminal Building, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink, Workboat
 ```
 
 </details>
-
-</details>
-
----
-
-<a id="model-mlx-community-smolvlm2-22b-instruct-mlx"></a>
-
-### mlx-community/SmolVLM2-2.2B-Instruct-mlx
-
-<details>
-<summary>Complete evidence: mlx-community/SmolVLM2-2.2B-Instruct-mlx</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* no concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type smolvlm)
-- *Model load time:* 0.67s
-- *Generation time:* 0.93s
-- *Total time:* 1.76s
-- *Prompt preparation time:* 0.0614
-- *First-token latency:* 0.621
-- *Cleanup time:* 0.0908
-- *Prompt tokens:* 1,204
-- *Generation tokens:* 31
-- *Total tokens:* 1,235
-- *Prompt throughput (raw):* 1,939 tok/s
-- *Generation throughput (raw):* 125 tok/s
-- *Peak memory (GB):* 5.6
-- *Active memory (GB):* 4.5
-- *Cache memory (GB):* 0.30
-- *Model-load active memory (GB):* 4.5
-- *Post-cleanup active memory (GB):* 0.0102
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 504
-- *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.smolvlm.processing_smolvlm.SmolVLMProcessor
-- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
-- *Requested model revision:* not requested
-- *Resolved model revision:* 844516024a1c4400d34489b89ee067d794e432ed
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--SmolVLM2-2.2B-Instruct-mlx/snapshots/844516024a1c4400d34489b89ee067d794e432ed
-- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
-- *EOS token:* <end_of_utterance>
-
-*Readable output:*
-
-<pre class="model-output-readable">
- Title: Two Cats on a Couch
-Description: Two cats are sleeping on a pink couch.
-Keywords: cats, couch, sleeping, pink
-</pre>
 
 </details>
 
@@ -2470,25 +2032,25 @@ Keywords: cats, couch, sleeping, pink
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type mage_vl)
 - *Model load time:* 0.81s
-- *Generation time:* 0.73s
-- *Total time:* 1.66s
-- *Prompt preparation time:* 0.0118
-- *First-token latency:* 0.118
-- *Cleanup time:* 0.0987
-- *Prompt tokens:* 420
-- *Generation tokens:* 88
-- *Total tokens:* 508
-- *Prompt throughput (raw):* 3,562 tok/s
-- *Generation throughput (raw):* 153 tok/s
-- *Peak memory (GB):* 5.3
+- *Generation time:* 3.01s
+- *Total time:* 4.65s
+- *Prompt preparation time:* 0.709
+- *First-token latency:* 1.38
+- *Cleanup time:* 0.1
+- *Prompt tokens:* 4,157
+- *Generation tokens:* 120
+- *Total tokens:* 4,277
+- *Prompt throughput (raw):* 3,002 tok/s
+- *Generation throughput (raw):* 132 tok/s
+- *Peak memory (GB):* 5.4
 - *Active memory (GB):* 3.9
-- *Cache memory (GB):* 0.08
+- *Cache memory (GB):* 0.72
 - *Model-load active memory (GB):* 3.93
 - *Post-cleanup active memory (GB):* 0.0138
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 602
+- *Rendered prompt characters:* 1466
 - *Processor:* mlx_vlm.models.mage_vl.processing_mage_vl.MageVLProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -2501,9 +2063,9 @@ Keywords: cats, couch, sleeping, pink
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Two Cats Resting on a Pink Couch with Remotes
-Description: Two tabby cats are lying on a pink couch, with a remote control placed between them. The cats appear to be sleeping or resting, with one cat's tail visible. The lighting is bright, and the setting is indoors.
-Keywords: cats, resting, pink couch, remote control, tabby, sleeping, indoor, bright lighting, tail, visible
+Title: Nighttime mooring of the Wightlink ferry Victoria of Wight at Portsmouth harbor
+Description: The Wightlink hybrid-energy ferry Victoria of Wight is docked at the terminal berth in Portsmouth at night, illuminated by dockside lights and interior fixtures, with water reflections visible on the surface.
+Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
 </pre>
 
 </details>
@@ -2524,26 +2086,26 @@ Keywords: cats, resting, pink couch, remote control, tabby, sleeping, indoor, br
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type mistral3)
-- *Model load time:* 1.66s
-- *Generation time:* 3.20s
-- *Total time:* 5.00s
-- *Prompt preparation time:* 0.0117
-- *First-token latency:* 0.797
-- *Cleanup time:* 0.115
-- *Prompt tokens:* 538
-- *Generation tokens:* 87
-- *Total tokens:* 625
-- *Prompt throughput (raw):* 675 tok/s
-- *Generation throughput (raw):* 36.5 tok/s
-- *Peak memory (GB):* 16
+- *Model load time:* 1.73s
+- *Generation time:* 4.21s
+- *Total time:* 6.62s
+- *Prompt preparation time:* 0.559
+- *First-token latency:* 1.04
+- *Cleanup time:* 0.11
+- *Prompt tokens:* 1,123
+- *Generation tokens:* 94
+- *Total tokens:* 1,217
+- *Prompt throughput (raw):* 1,085 tok/s
+- *Generation throughput (raw):* 35.8 tok/s
+- *Peak memory (GB):* 18
 - *Active memory (GB):* 15
-- *Cache memory (GB):* 0.14
+- *Cache memory (GB):* 0.23
 - *Model-load active memory (GB):* 15.1
 - *Post-cleanup active memory (GB):* 0.0141
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 472
+- *Rendered prompt characters:* 1336
 - *Processor:* mlx_vlm.models.mistral3.processing_mistral3.Mistral3Processor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
@@ -2557,13 +2119,13 @@ Keywords: cats, resting, pink couch, remote control, tabby, sleeping, indoor, br
 
 <pre class="model-output-readable">
 Title:
-Two Cats Resting on a Pink Blanket
+Wightlink Ferry at Night in Portsmouth
 
 Description:
-Two tabby cats are lying on a pink blanket, one stretched out and the other curled up, with remote controls nearby.
+The Wightlink ferry "Victoria of Wight" is moored at the Portsmouth terminal at night, illuminated by dockside lights and interior fixtures.
 
 Keywords:
-cats, tabby, pink blanket, resting, remote controls, relaxed, indoor, fur, paws, stripes, sofa, cushions, lounging, peaceful, domestic, pet, animal, cozy, household
+Wightlink, Victoria of Wight, Portsmouth, ferry, night, harbor, dock, mooring, gangway, water reflections, transportation, vessel, hybrid-energy, terminal, seascape, nightscape, illuminated, boat, port
 </pre>
 
 </details>
@@ -2585,26 +2147,26 @@ cats, tabby, pink blanket, resting, remote controls, relaxed, indoor, fur, paws,
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type
   nemotronh_nano_omni_reasoning_v3 via nemotron_h_nano_omni)
-- *Model load time:* 2.18s
-- *Generation time:* 5.85s
-- *Total time:* 8.19s
-- *Prompt preparation time:* 0.0236
-- *First-token latency:* 0.561
-- *Cleanup time:* 0.12
-- *Prompt tokens:* 421
-- *Generation tokens:* 879
-- *Total tokens:* 1,300
-- *Prompt throughput (raw):* 751 tok/s
-- *Generation throughput (raw):* 166 tok/s
-- *Peak memory (GB):* 21
+- *Model load time:* 2.17s
+- *Generation time:* 8.86s
+- *Total time:* 11.85s
+- *Prompt preparation time:* 0.675
+- *First-token latency:* 2.67
+- *Cleanup time:* 0.124
+- *Prompt tokens:* 3,651
+- *Generation tokens:* 890
+- *Total tokens:* 4,541
+- *Prompt throughput (raw):* 1,366 tok/s
+- *Generation throughput (raw):* 163 tok/s
+- *Peak memory (GB):* 23
 - *Active memory (GB):* 20
-- *Cache memory (GB):* 0.08
+- *Cache memory (GB):* 0.15
 - *Model-load active memory (GB):* 19.7
-- *Post-cleanup active memory (GB):* 0.0144
+- *Post-cleanup active memory (GB):* 0.015
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 547
+- *Rendered prompt characters:* 1411
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.nemotron_h_nano_omni.processing_nemotron_h_nano_omni.NemotronHNanoOmniProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -2620,92 +2182,77 @@ cats, tabby, pink blanket, resting, remote controls, relaxed, indoor, fur, paws,
 #### Final answer
 
 ```text
-Title: Two sleeping tabby cats on pink fabric
-Description: Two tabby cats are sleeping on a pink fabric surface, each positioned beside a white remote control.
-Keywords: cat, tabby, pink, fabric, remote, white, sleeping, couch, cushion, domestic, feline, relaxed, indoor, home, pet, whiskers, paws, ears
+Title:
+Nighttime Mooring of Wightlink Ferry Victoria of Wight
+
+Description:
+At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of Wight is moored at the illuminated terminal berth in Portsmouth, its lights reflecting on the water.
+
+Keywords:
+Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, Water Reflections, Dockside Lights, Hybrid Energy, Transportation, Ship, Vessel, Gangway, Port
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-We need to produce British-English catalogue metadata using only clearly visible facts. Omit uncertain details. Provide title (5-10 words), description (1-2 sentences factual), keywords (10-18 unique, comma-separated). Must be exactly three sections, no extra text.
+We need to produce title (5-10 words), description (1-2 sentences factual, combine context with main visible subject, setting, action, lighting, distinctive details), and keywords (10-18 unique, comma-separated). Must use British English (so "favourite" etc, but not needed). Use provided context: capture date/time 2026-11-28 18:06:38 UTC+01:00, GPS 50.794167°N, 1.106944°W. Also description hint: Wightlink hybrid-energy car and passenger ferry Victoria of Wight moored at terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Keywords hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink.
 
-We need to infer what is visible: two cats sleeping on a pink surface (likely a couch or cushion). There are two remote controls (white). The cats are tabby. The setting appears to be indoor, bright lighting (maybe natural). The cats are lying on their sides, eyes closed, sleeping. The pink surface is a blanket or fabric. The remote controls are white with buttons. The cats have distinct patterns: one has darker stripes, other has brownish tabby with spots.
+We need to produce exactly three sections: Title, Description, Keywords.
 
-We must avoid uncertain details like breed, age, etc. Use only visible facts. So description: "Two tabby cats lie sleeping on a pink fabric surface, each beside a white remote control." That's factual.
+Title: 5-10 words. Something like "Nighttime Mooring of Wightlink Ferry Victoria of Wight". Count words: Nighttime(1) Mooring(2) of(3) Wightlink(4) Ferry(5) Victoria(6) of(7) Wight(8). That's 8 words, okay.
 
-Title 5-10 words: maybe "Two sleeping tabby cats on pink fabric". Count words: Two(1) sleeping(2) tabby(3) cats(4) on(5) pink(6) fabric(7). That's 7 words, okay.
+Description: 1-2 sentences factual, combine context with main visible subject, setting, action, lighting, distinctive details. Must include date/time maybe? Not required but can incorporate. Should be British English. Let's craft: "At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of Wight is moored at the illuminated terminal berth in Portsmouth, its lights reflecting on the water." That's one sentence. Might be okay.
 
-Keywords 10-18 unique, comma-separated. Must be unique. Let's list: cat, tabby, pink, fabric, remote, remote control, sleeping, couch, cushion, white, white remote, two cats, domestic cat, feline, relaxed, indoor, home, pet. Need 10-18 items. Ensure uniqueness (no repeats). Let's count: cat(1), tabby(2), pink(3), fabric(4), remote(5), remote control(6) (maybe treat as separate? but it's phrase; maybe "remote" and "remote control" are separate but could be considered duplicate concept. Better keep distinct terms: "remote", "remote control" maybe okay but they are similar. Let's avoid duplication. Let's make list: cat, tabby, pink, fabric, remote, white, sleeping, couch, cushion, domestic, feline, relaxed, indoor, home, pet, whiskers, paws, ears. That's 16. Ensure each is unique. Let's verify duplicates: none.
+Check length: It's factual, includes date/time, subject, setting, action (moored), lighting (illuminated), distinctive details (hybrid-energy, lights reflecting). Good.
 
-Check count: cat(1), tabby(2), pink(3), fabric(4), remote(5), white(6), sleeping(7), couch(8), cushion(9), domestic(10), feline(11), relaxed(12), indoor(13), home(14), pet(15), whiskers(16), paws(17), ears(18). That's 18, within 10-18.
+Keywords: need 10-18 unique, comma-separated. Let's list: Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, Water Reflections, Dockside Lights, Hybrid Energy, Transportation, Ship, Vessel, Gangway, Port. Count: 18? Let's count: Boat(1), Ferry(2), Victoria(3) of(4) Wight(5) maybe treat as one phrase? But keywords need unique items; we can separate with commas. Let's make each phrase distinct: "Boat", "Ferry", "Victoria of Wight", "Wightlink", "Dock", "Mooring", "Night", "Portsmouth", "Harbor", "Seascape", "Water Reflections", "Dockside Lights", "Hybrid Energy", "Transportation", "Ship", "Vessel", "Gangway", "Port". That's 18 items. Ensure uniqueness: "Victoria of Wight" is phrase; "Wightlink" distinct; "Dockside Lights" distinct. Good.
 
-Now ensure description is 1-2 sentences. We'll write one sentence: "Two tabby cats are sleeping on a pink fabric surface, each positioned beside a white remote control." That's one sentence, factual.
+Now ensure title length 5-10 words. Our title "Nighttime Mooring of Wightlink Ferry Victoria of Wight" is 8 words. Good.
 
-Now title: "Two sleeping tabby cats on pink fabric". That's 7 words, okay.
+Check description: 1-2 sentences. We have one sentence. It's okay.
 
-Now format exactly:
-
-Title:
-Description:
-Keywords:
-
-Make sure each line starts with label and colon? The instruction: "Return exactly these three sections and nothing else:
-Title:
-Description:
-Keywords:" So we need to write:
-
-Title: Two sleeping tabby cats on pink fabric
-Description: Two tabby cats are sleeping on a pink fabric surface, each positioned beside a white remote control.
-Keywords: cat, tabby, pink, fabric, remote, white, sleeping, couch, cushion, domestic, feline, relaxed, indoor, home, pet, whiskers, paws, ears
-
-Check punctuation: Title line should not have extra colon? It says "Title:" then content. So we need "Title:" then space
+Now produce final answer exactly as required.
 &lt;/think&gt;
-Title: Two sleeping tabby cats on pink fabric
-Description: Two tabby cats are sleeping on a pink fabric surface, each positioned beside a white remote control.
-Keywords: cat, tabby, pink, fabric, remote, white, sleeping, couch, cushion, domestic, feline, relaxed, indoor, home, pet, whiskers, paws, ears
+Title:
+Nighttime Mooring of Wightlink Ferry Victoria of Wight
+
+Description:
+At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of Wight is moored at the illuminated terminal berth in Portsmouth, its lights reflecting on the water.
+
+Keywords:
+Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, Water Reflections, Dockside Lights, Hybrid Energy, Transportation, Ship, Vessel, Gangway, Port
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-We need to produce British-English catalogue metadata using only clearly visible facts. Omit uncertain details. Provide title (5-10 words), description (1-2 sentences factual), keywords (10-18 unique, comma-separated). Must be exactly three sections, no extra text.
+We need to produce title (5-10 words), description (1-2 sentences factual, combine context with main visible subject, setting, action, lighting, distinctive details), and keywords (10-18 unique, comma-separated). Must use British English (so "favourite" etc, but not needed). Use provided context: capture date/time 2026-11-28 18:06:38 UTC+01:00, GPS 50.794167°N, 1.106944°W. Also description hint: Wightlink hybrid-energy car and passenger ferry Victoria of Wight moored at terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Keywords hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink.
 
-We need to infer what is visible: two cats sleeping on a pink surface (likely a couch or cushion). There are two remote controls (white). The cats are tabby. The setting appears to be indoor, bright lighting (maybe natural). The cats are lying on their sides, eyes closed, sleeping. The pink surface is a blanket or fabric. The remote controls are white with buttons. The cats have distinct patterns: one has darker stripes, other has brownish tabby with spots.
+We need to produce exactly three sections: Title, Description, Keywords.
 
-We must avoid uncertain details like breed, age, etc. Use only visible facts. So description: "Two tabby cats lie sleeping on a pink fabric surface, each beside a white remote control." That's factual.
+Title: 5-10 words. Something like "Nighttime Mooring of Wightlink Ferry Victoria of Wight". Count words: Nighttime(1) Mooring(2) of(3) Wightlink(4) Ferry(5) Victoria(6) of(7) Wight(8). That's 8 words, okay.
 
-Title 5-10 words: maybe "Two sleeping tabby cats on pink fabric". Count words: Two(1) sleeping(2) tabby(3) cats(4) on(5) pink(6) fabric(7). That's 7 words, okay.
+Description: 1-2 sentences factual, combine context with main visible subject, setting, action, lighting, distinctive details. Must include date/time maybe? Not required but can incorporate. Should be British English. Let's craft: "At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of Wight is moored at the illuminated terminal berth in Portsmouth, its lights reflecting on the water." That's one sentence. Might be okay.
 
-Keywords 10-18 unique, comma-separated. Must be unique. Let's list: cat, tabby, pink, fabric, remote, remote control, sleeping, couch, cushion, white, white remote, two cats, domestic cat, feline, relaxed, indoor, home, pet. Need 10-18 items. Ensure uniqueness (no repeats). Let's count: cat(1), tabby(2), pink(3), fabric(4), remote(5), remote control(6) (maybe treat as separate? but it's phrase; maybe "remote" and "remote control" are separate but could be considered duplicate concept. Better keep distinct terms: "remote", "remote control" maybe okay but they are similar. Let's avoid duplication. Let's make list: cat, tabby, pink, fabric, remote, white, sleeping, couch, cushion, domestic, feline, relaxed, indoor, home, pet, whiskers, paws, ears. That's 16. Ensure each is unique. Let's verify duplicates: none.
+Check length: It's factual, includes date/time, subject, setting, action (moored), lighting (illuminated), distinctive details (hybrid-energy, lights reflecting). Good.
 
-Check count: cat(1), tabby(2), pink(3), fabric(4), remote(5), white(6), sleeping(7), couch(8), cushion(9), domestic(10), feline(11), relaxed(12), indoor(13), home(14), pet(15), whiskers(16), paws(17), ears(18). That's 18, within 10-18.
+Keywords: need 10-18 unique, comma-separated. Let's list: Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, Water Reflections, Dockside Lights, Hybrid Energy, Transportation, Ship, Vessel, Gangway, Port. Count: 18? Let's count: Boat(1), Ferry(2), Victoria(3) of(4) Wight(5) maybe treat as one phrase? But keywords need unique items; we can separate with commas. Let's make each phrase distinct: "Boat", "Ferry", "Victoria of Wight", "Wightlink", "Dock", "Mooring", "Night", "Portsmouth", "Harbor", "Seascape", "Water Reflections", "Dockside Lights", "Hybrid Energy", "Transportation", "Ship", "Vessel", "Gangway", "Port". That's 18 items. Ensure uniqueness: "Victoria of Wight" is phrase; "Wightlink" distinct; "Dockside Lights" distinct. Good.
 
-Now ensure description is 1-2 sentences. We'll write one sentence: "Two tabby cats are sleeping on a pink fabric surface, each positioned beside a white remote control." That's one sentence, factual.
+Now ensure title length 5-10 words. Our title "Nighttime Mooring of Wightlink Ferry Victoria of Wight" is 8 words. Good.
 
-Now title: "Two sleeping tabby cats on pink fabric". That's 7 words, okay.
+Check description: 1-2 sentences. We have one sentence. It's okay.
 
-Now format exactly:
-
-Title:
-Description:
-Keywords:
-
-Make sure each line starts with label and colon? The instruction: "Return exactly these three sections and nothing else:
-Title:
-Description:
-Keywords:" So we need to write:
-
-Title: Two sleeping tabby cats on pink fabric
-Description: Two tabby cats are sleeping on a pink fabric surface, each positioned beside a white remote control.
-Keywords: cat, tabby, pink, fabric, remote, white, sleeping, couch, cushion, domestic, feline, relaxed, indoor, home, pet, whiskers, paws, ears
-
-Check punctuation: Title line should not have extra colon? It says "Title:" then content. So we need "Title:" then space
+Now produce final answer exactly as required.
 </think>
-Title: Two sleeping tabby cats on pink fabric
-Description: Two tabby cats are sleeping on a pink fabric surface, each positioned beside a white remote control.
-Keywords: cat, tabby, pink, fabric, remote, white, sleeping, couch, cushion, domestic, feline, relaxed, indoor, home, pet, whiskers, paws, ears
+Title:
+Nighttime Mooring of Wightlink Ferry Victoria of Wight
+
+Description:
+At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of Wight is moored at the illuminated terminal berth in Portsmouth, its lights reflecting on the water.
+
+Keywords:
+Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, Water Reflections, Dockside Lights, Hybrid Energy, Transportation, Ship, Vessel, Gangway, Port
 ```
 
 </details>
@@ -2729,26 +2276,26 @@ Keywords: cat, tabby, pink, fabric, remote, white, sleeping, couch, cushion, dom
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type nemotron_h_omni via
   nemotron_h_nano_omni)
-- *Model load time:* 15.11s
-- *Generation time:* 42.29s
-- *Total time:* 57.73s
-- *Prompt preparation time:* 0.0285
-- *First-token latency:* 13.3
-- *Cleanup time:* 0.265
-- *Prompt tokens:* 420
-- *Generation tokens:* 797
-- *Total tokens:* 1,217
-- *Prompt throughput (raw):* 31.5 tok/s
-- *Generation throughput (raw):* 31.0 tok/s
-- *Peak memory (GB):* 81
+- *Model load time:* 15.88s
+- *Generation time:* 55.94s
+- *Total time:* 74.52s
+- *Prompt preparation time:* 2.39
+- *First-token latency:* 23.7
+- *Cleanup time:* 0.263
+- *Prompt tokens:* 3,650
+- *Generation tokens:* 919
+- *Total tokens:* 4,569
+- *Prompt throughput (raw):* 154 tok/s
+- *Generation throughput (raw):* 30.5 tok/s
+- *Peak memory (GB):* 87
 - *Active memory (GB):* 78
-- *Cache memory (GB):* 0.21
+- *Cache memory (GB):* 0.30
 - *Model-load active memory (GB):* 78.4
-- *Post-cleanup active memory (GB):* 0.0146
+- *Post-cleanup active memory (GB):* 0.0153
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 546
+- *Rendered prompt characters:* 1410
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.nemotron_h_nano_omni.processing_nemotron_h_nano_omni.NemotronHNanoOmniProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -2764,220 +2311,125 @@ Keywords: cat, tabby, pink, fabric, remote, white, sleeping, couch, cushion, dom
 #### Final answer
 
 ```text
-Title: Two tabby cats sleeping on pink sofa
+Title:
+Wightlink Victoria of Wight ferry moored at Portsmouth at night
 
-Description: Two tabby cats are asleep on a bright pink fabric surface. White remote controls rest behind them near a red cushion.
+Description:
+The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Reflections shimmer on the water as the vessel rests alongside the dock infrastructure.
 
-Keywords: cat, cats, tabby, sleeping, pink, sofa, cushion, remote, control, fabric, indoor, domestic, pet, fur, resting
+Keywords:
+Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, Hybrid energy, Vessel, Terminal, Gangway, Maritime, Harbour
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-The user wants British-English catalogue metadata based on the image.
+The user wants me to generate British-English catalogue metadata based on an image and provided context.
 
-1.  **Analyze the image:**
-    *   **Subjects:** Two cats lying on a pink surface (likely a sofa or bed).
-    *   **Action:** Both appear to be sleeping or resting. One is curled slightly, the other is stretched out.
-    *   **Setting:** A pink fabric surface, possibly a sofa cover or blanket. There are two remote controls visible behind them.
-    *   **Lighting:** Even, indoor lighting. No harsh shadows.
-    *   **Distinctive details:** Tabby cats, pink fabric, remote controls (white/grey).
-    *   **Constraints:** British-English, only clearly visible facts, omit uncertain details (breed, exact location, specific intent, specific brand of remote, etc.).
-    *   **Format:**
-        *   Title: 5-10 words.
-        *   Description: 1-2 sentences covering subject, setting, action, lighting, distinctive details.
-        *   Keywords: 10-18 unique, comma-separated.
+**1. Analyze the Input:**
+*   **Image:** A large ferry docked at night. The ship is lit up. Text on the side says "WIGHTLINK" and "VICTORIA OF WIGHT" and "PORTSMOUTH". There's a smaller boat to the left. Dockside lights reflect on the water.
+*   **Context:**
+    *   Capture date/time: 2026-11-28 18:06:38 UTC+01:00 (Authoritative).
+    *   GPS: 50.794167°N, 1.106944°W (Authoritative).
+    *   Description hint: Mentions "Wightlink hybrid-energy car and passenger ferry Victoria of Wight", "moored at the terminal berth in Portsmouth at night", "brightly illuminated".
+    *   Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink.
 
-2.  **Drafting Title:**
-    *   *Draft 1:* Two tabby cats sleeping on pink sofa. (6 words) - Good.
-    *   *Draft 2:* Cats resting on pink fabric with remotes. (7 words) - Good.
-    *   *Selection:* Two tabby cats sleeping on pink sofa.
+**2. Draft the Title:**
+*   Needs to be 5-10 words.
+*   Concrete.
+*   Ideas: "Wightlink Victoria of Wight ferry docked at Portsmouth at night", "Victoria of Wight ferry moored in Portsmouth harbour at night".
+*   Selection: "Wightlink Victoria of Wight ferry moored at Portsmouth at night" (9 words).
 
-3.  **Drafting Description:**
-    *   *Draft:* Two tabby cats are asleep on a bright pink fabric surface. White remote controls lie behind them against a red cushion.
-    *   *Check:* Subject (two cats), Setting (pink fabric, red cushion), Action (asleep), Lighting (implied even indoor), Distinctive details (remote controls).
-    *   *Refinement for British English:* "Asleep" is fine. "Fabric surface" is safe.
-    *   *Final:* Two tabby cats are asleep on a bright pink fabric surface. White remote controls rest behind them near a red cushion.
+**3. Draft the Description:**
+*   Needs to be 1-2 sentences.
+*   Factual.
+*   Combine context (date/time, GPS - though I shouldn't explicitly state GPS unless it adds value, but the prompt says treat as authoritative facts, not necessarily visible. I will focus on the visual description supported by context).
+*   Main subject: Wightlink ferry Victoria of Wight.
+*   Setting: Portsmouth terminal berth.
+*   Action: Moored/docked.
+*   Lighting: Night, illuminated by dockside lights and interior fixtures.
+*   Distinctive details: "Hybrid energy" text visible on hull? Yes, faintly visible in the image ("HYBRID EN...").
+*   Draft: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. The vessel's name and operator branding are clearly visible on its white hull against the dark water.
+*   Refining for flow and constraints: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Reflections shimmer on the water as the vessel rests alongside the dock infrastructure.
 
-4.  **Drafting Keywords:**
-    *   Need 10-18 unique words.
-    *   cat, cats, tabby, sleeping, asleep, pink, sofa, cushion, remote, control, television, fabric, indoor, domestic, pet, fur, stripes, resting.
-    *   *Selection:* cat, cats, tabby, sleeping, pink, sofa, cushion, remote, control, fabric, indoor, domestic, pet, fur, resting
+**4. Draft the Keywords:**
+*   Needs to be 10-18 unique, comma-separated keywords.
+*   Cover context and visible details.
+*   British English spelling (e.g., Harbour vs Harbor). The hint used "Harbor", but I should prefer British English as per instruction "Create British-English catalogue metadata".
+*   List: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, Hybrid energy, Vessel, Terminal, Gangway, Maritime, Harbour.
+*   Count: 15 keywords.
 
-5.  **Final Review against constraints:**
-    *   British-English? Yes (no specific US spellings used like 'color', though none appeared).
-    *   Only clearly visible facts? Yes.
-    *   Omit uncertain details? Yes (no breed specification beyond visual tabby, no brand).
-    *   Title length: 7 words. (Pass)
-    *   Description length: 2 sentences. (Pass)
-    *   Keywords count: 15 words. (Pass)
-    *   Format: Exactly three sections.
+**5. Final Review:**
+*   Title length: 9 words. Good.
+*   Description length: 2 sentences. Good.
+*   Keywords count: 15. Good.
+*   Format: Exactly three sections.
 
-6.  **Constructing Output:**
-    Title: Two tabby cats sleeping on pink sofa
-    Description: Two tabby cats are asleep on a bright pink fabric surface. White remote controls rest behind them near a red cushion.
-    Keywords: cat, cats, tabby, sleeping, pink, sofa, cushion, remote, control, fabric, indoor, domestic, pet, fur, resting&lt;/think&gt;Title: Two tabby cats sleeping on pink sofa
+**Let's refine the
+&lt;/think&gt;Title:
+Wightlink Victoria of Wight ferry moored at Portsmouth at night
 
-Description: Two tabby cats are asleep on a bright pink fabric surface. White remote controls rest behind them near a red cushion.
+Description:
+The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Reflections shimmer on the water as the vessel rests alongside the dock infrastructure.
 
-Keywords: cat, cats, tabby, sleeping, pink, sofa, cushion, remote, control, fabric, indoor, domestic, pet, fur, resting
+Keywords:
+Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, Hybrid energy, Vessel, Terminal, Gangway, Maritime, Harbour
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-The user wants British-English catalogue metadata based on the image.
+The user wants me to generate British-English catalogue metadata based on an image and provided context.
 
-1.  **Analyze the image:**
-    *   **Subjects:** Two cats lying on a pink surface (likely a sofa or bed).
-    *   **Action:** Both appear to be sleeping or resting. One is curled slightly, the other is stretched out.
-    *   **Setting:** A pink fabric surface, possibly a sofa cover or blanket. There are two remote controls visible behind them.
-    *   **Lighting:** Even, indoor lighting. No harsh shadows.
-    *   **Distinctive details:** Tabby cats, pink fabric, remote controls (white/grey).
-    *   **Constraints:** British-English, only clearly visible facts, omit uncertain details (breed, exact location, specific intent, specific brand of remote, etc.).
-    *   **Format:**
-        *   Title: 5-10 words.
-        *   Description: 1-2 sentences covering subject, setting, action, lighting, distinctive details.
-        *   Keywords: 10-18 unique, comma-separated.
+**1. Analyze the Input:**
+*   **Image:** A large ferry docked at night. The ship is lit up. Text on the side says "WIGHTLINK" and "VICTORIA OF WIGHT" and "PORTSMOUTH". There's a smaller boat to the left. Dockside lights reflect on the water.
+*   **Context:**
+    *   Capture date/time: 2026-11-28 18:06:38 UTC+01:00 (Authoritative).
+    *   GPS: 50.794167°N, 1.106944°W (Authoritative).
+    *   Description hint: Mentions "Wightlink hybrid-energy car and passenger ferry Victoria of Wight", "moored at the terminal berth in Portsmouth at night", "brightly illuminated".
+    *   Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink.
 
-2.  **Drafting Title:**
-    *   *Draft 1:* Two tabby cats sleeping on pink sofa. (6 words) - Good.
-    *   *Draft 2:* Cats resting on pink fabric with remotes. (7 words) - Good.
-    *   *Selection:* Two tabby cats sleeping on pink sofa.
+**2. Draft the Title:**
+*   Needs to be 5-10 words.
+*   Concrete.
+*   Ideas: "Wightlink Victoria of Wight ferry docked at Portsmouth at night", "Victoria of Wight ferry moored in Portsmouth harbour at night".
+*   Selection: "Wightlink Victoria of Wight ferry moored at Portsmouth at night" (9 words).
 
-3.  **Drafting Description:**
-    *   *Draft:* Two tabby cats are asleep on a bright pink fabric surface. White remote controls lie behind them against a red cushion.
-    *   *Check:* Subject (two cats), Setting (pink fabric, red cushion), Action (asleep), Lighting (implied even indoor), Distinctive details (remote controls).
-    *   *Refinement for British English:* "Asleep" is fine. "Fabric surface" is safe.
-    *   *Final:* Two tabby cats are asleep on a bright pink fabric surface. White remote controls rest behind them near a red cushion.
+**3. Draft the Description:**
+*   Needs to be 1-2 sentences.
+*   Factual.
+*   Combine context (date/time, GPS - though I shouldn't explicitly state GPS unless it adds value, but the prompt says treat as authoritative facts, not necessarily visible. I will focus on the visual description supported by context).
+*   Main subject: Wightlink ferry Victoria of Wight.
+*   Setting: Portsmouth terminal berth.
+*   Action: Moored/docked.
+*   Lighting: Night, illuminated by dockside lights and interior fixtures.
+*   Distinctive details: "Hybrid energy" text visible on hull? Yes, faintly visible in the image ("HYBRID EN...").
+*   Draft: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. The vessel's name and operator branding are clearly visible on its white hull against the dark water.
+*   Refining for flow and constraints: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Reflections shimmer on the water as the vessel rests alongside the dock infrastructure.
 
-4.  **Drafting Keywords:**
-    *   Need 10-18 unique words.
-    *   cat, cats, tabby, sleeping, asleep, pink, sofa, cushion, remote, control, television, fabric, indoor, domestic, pet, fur, stripes, resting.
-    *   *Selection:* cat, cats, tabby, sleeping, pink, sofa, cushion, remote, control, fabric, indoor, domestic, pet, fur, resting
+**4. Draft the Keywords:**
+*   Needs to be 10-18 unique, comma-separated keywords.
+*   Cover context and visible details.
+*   British English spelling (e.g., Harbour vs Harbor). The hint used "Harbor", but I should prefer British English as per instruction "Create British-English catalogue metadata".
+*   List: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, Hybrid energy, Vessel, Terminal, Gangway, Maritime, Harbour.
+*   Count: 15 keywords.
 
-5.  **Final Review against constraints:**
-    *   British-English? Yes (no specific US spellings used like 'color', though none appeared).
-    *   Only clearly visible facts? Yes.
-    *   Omit uncertain details? Yes (no breed specification beyond visual tabby, no brand).
-    *   Title length: 7 words. (Pass)
-    *   Description length: 2 sentences. (Pass)
-    *   Keywords count: 15 words. (Pass)
-    *   Format: Exactly three sections.
+**5. Final Review:**
+*   Title length: 9 words. Good.
+*   Description length: 2 sentences. Good.
+*   Keywords count: 15. Good.
+*   Format: Exactly three sections.
 
-6.  **Constructing Output:**
-    Title: Two tabby cats sleeping on pink sofa
-    Description: Two tabby cats are asleep on a bright pink fabric surface. White remote controls rest behind them near a red cushion.
-    Keywords: cat, cats, tabby, sleeping, pink, sofa, cushion, remote, control, fabric, indoor, domestic, pet, fur, resting</think>Title: Two tabby cats sleeping on pink sofa
-
-Description: Two tabby cats are asleep on a bright pink fabric surface. White remote controls rest behind them near a red cushion.
-
-Keywords: cat, cats, tabby, sleeping, pink, sofa, cushion, remote, control, fabric, indoor, domestic, pet, fur, resting
-```
-
-</details>
-
-</details>
-
----
-
-<a id="model-sahilchachra-lensvlm-9b-mxfp4"></a>
-
-### sahilchachra/LensVLM-9B-MXFP4
-
-<details>
-<summary>Complete evidence: sahilchachra/LensVLM-9B-MXFP4</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* no concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5)
-- *Model load time:* 1.26s
-- *Generation time:* 2.20s
-- *Total time:* 3.59s
-- *Prompt preparation time:* 0.0108
-- *First-token latency:* 0.265
-- *Cleanup time:* 0.103
-- *Prompt tokens:* 419
-- *Generation tokens:* 198
-- *Total tokens:* 617
-- *Prompt throughput (raw):* 1,583 tok/s
-- *Generation throughput (raw):* 103 tok/s
-- *Peak memory (GB):* 6.7
-- *Active memory (GB):* 5.7
-- *Cache memory (GB):* 0.12
-- *Model-load active memory (GB):* 5.69
-- *Post-cleanup active memory (GB):* 0.0151
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 552
-- *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
-- *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
-- *Requested model revision:* not requested
-- *Resolved model revision:* 23ae80ae9a7d0b8ce975f5a409ba6f017699af6c
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--sahilchachra--LensVLM-9B-MXFP4/snapshots/23ae80ae9a7d0b8ce975f5a409ba6f017699af6c
-- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
-  "prefill_step_size": 2048, "seed": 0, "temperature": 0.0, "thinking_budget":
-  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
-  "&lt;think&gt;", "top_k": 0, "top_p": 1.0}
-- *EOS token:* <\|im_end\|>
-
-#### Final answer
-
-```text
-Title:
-Two Cats Sleeping on Pink Blanket
+**Let's refine the
+</think>Title:
+Wightlink Victoria of Wight ferry moored at Portsmouth at night
 
 Description:
-Two tabby cats are lying asleep on a vibrant pink blanket, accompanied by two white remote controls. One cat is stretched out on the left, while the other rests on the right, both appearing relaxed. The scene is brightly lit, highlighting the contrast between the cats' fur and the bold colour of the blanket.
+The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Reflections shimmer on the water as the vessel rests alongside the dock infrastructure.
 
 Keywords:
-cats, sleeping, pink blanket, remote controls, tabby, rest, indoor, fur, relaxation, domestic
-</think>
-Title:
-Two Cats Sleeping on Pink Blanket
-```
-
-*Readable output:*
-
-<pre class="model-output-readable">
-The image shows two tabby cats sleeping on a bright pink blanket, with remote controls nearby. I need to create a British-English catalogue entry focusing only on clearly visible facts like the title, description, and keywords. The title should be concise, and the description must cover the main subject, setting, and distinctive details without speculation. Keywords will list the notable elements present in the scene.
-&lt;/think&gt;
-Title:
-Two Cats Sleeping on Pink Blanket
-
-Description:
-Two tabby cats are lying asleep on a vibrant pink blanket, accompanied by two white remote controls. One cat is stretched out on the left, while the other rests on the right, both appearing relaxed. The scene is brightly lit, highlighting the contrast between the cats' fur and the bold colour of the blanket.
-
-Keywords:
-cats, sleeping, pink blanket, remote controls, tabby, rest, indoor, fur, relaxation, domestic
-&lt;/think&gt;
-Title:
-Two Cats Sleeping on Pink Blanket
-</pre>
-
-<details>
-<summary>Exact raw output</summary>
-
-```text
-The image shows two tabby cats sleeping on a bright pink blanket, with remote controls nearby. I need to create a British-English catalogue entry focusing only on clearly visible facts like the title, description, and keywords. The title should be concise, and the description must cover the main subject, setting, and distinctive details without speculation. Keywords will list the notable elements present in the scene.
-</think>
-Title:
-Two Cats Sleeping on Pink Blanket
-
-Description:
-Two tabby cats are lying asleep on a vibrant pink blanket, accompanied by two white remote controls. One cat is stretched out on the left, while the other rests on the right, both appearing relaxed. The scene is brightly lit, highlighting the contrast between the cats' fur and the bold colour of the blanket.
-
-Keywords:
-cats, sleeping, pink blanket, remote controls, tabby, rest, indoor, fur, relaxation, domestic
-</think>
-Title:
-Two Cats Sleeping on Pink Blanket
+Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, Hybrid energy, Vessel, Terminal, Gangway, Maritime, Harbour
 ```
 
 </details>
@@ -3001,26 +2453,26 @@ Two Cats Sleeping on Pink Blanket
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type
   prism_hadamard_qwen35)
-- *Model load time:* 1.25s
-- *Generation time:* 14.58s
-- *Total time:* 15.97s
-- *Prompt preparation time:* 0.0225
-- *First-token latency:* 2.42
-- *Cleanup time:* 0.108
-- *Prompt tokens:* 461
-- *Generation tokens:* 517
-- *Total tokens:* 978
-- *Prompt throughput (raw):* 191 tok/s
-- *Generation throughput (raw):* 42.7 tok/s
-- *Peak memory (GB):* 11
+- *Model load time:* 1.28s
+- *Generation time:* 80.45s
+- *Total time:* 82.81s
+- *Prompt preparation time:* 0.945
+- *First-token latency:* 57.5
+- *Cleanup time:* 0.117
+- *Prompt tokens:* 16,704
+- *Generation tokens:* 774
+- *Total tokens:* 17,478
+- *Prompt throughput (raw):* 291 tok/s
+- *Generation throughput (raw):* 35.0 tok/s
+- *Peak memory (GB):* 17
 - *Active memory (GB):* 8.6
-- *Cache memory (GB):* 0.62
+- *Cache memory (GB):* 3.4
 - *Model-load active memory (GB):* 8.6
 - *Post-cleanup active memory (GB):* 0.00113
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 789
+- *Rendered prompt characters:* 1653
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -3035,66 +2487,74 @@ Two Cats Sleeping on Pink Blanket
 #### Final answer
 
 ```text
-Title: Two Tabby Cats Resting on Pink Fabric
+Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night
 
-Description: Two tabby cats lie stretched out on a bright pink fabric surface with their eyes closed. Two white remote controls rest beside them under even indoor lighting.
+Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home port Portsmouth, is moored at a terminal berth at night, brightly illuminated by a tall dockside lamp and the warm light of its cabin windows. A small workboat marked WD 47 floats in the foreground water, with the pier, mooring posts and lit terminal buildings to the right.
 
-Keywords: tabby cat, two cats, pink fabric, remote control, sleeping, resting, striped fur, white remote, indoor lighting, closed eyes, lying down, pet, feline, cushion
+Keywords: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, vessel, transportation, hybrid energy, boat, dockside lighting, passenger ferry, car ferry
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-The user wants British-English catalogue metadata based only on clearly visible facts. I need to look carefully at the image.
+The user wants British-English catalogue metadata from the image. I need to produce three sections: Title (5-10 words), Description (1-2 sentences), Keywords (10-18 unique comma-separated).
 
-Visible facts: two tabby cats lying on a pink/magenta fabric surface (looks like a sofa or cushion). There are two white remote controls nearby. The cats are stretched out, appearing to sleep or rest. Lighting is even, indoor. No brand, no location, no event, no period, no intent.
+Let me look at the image carefully. There's a large ferry named "VICTORIA OF WIGHT" with "PORTSMOUTH" below it, and "WIGHTLINK" branding on the hull. There's also "HYBRID EN..." (hybrid energy) text on the lower hull. It's at night, moored at a terminal berth. There's a bright dockside lamp on the right. There's a smaller boat on the left with "WD 47" on it. Water in foreground with reflections. A pier/dock with mooring posts on the right. Buildings on the right with lit windows.
 
-I must avoid unsupported identity, location, event, brand, species (well, cat is visible, that's fine—species is cat, that's clearly visible), period, intent.
+Capture date/time: 2026-11-28 18:06:38 UTC+01:00. GPS: 50.794167°N, 1.106944°W (Portsmouth area).
 
-Title: 5-10 words, concrete. "Two Tabby Cats Sleeping on Pink Sofa" — that's 7 words. But "sofa" — is it a sofa? The pink surface looks like a cushion/sofa. The top shows a darker pink/maroon fabric that could be a sofa back. I'll say "pink cushion" or "pink fabric". To be safe, "Two Tabby Cats Resting on Pink Fabric" — 7 words. Concrete.
+I should treat date/time and GPS as authoritative but not claim they're visible. The description should combine context with visible subject.
 
-Description: 1-2 sentences factual, main subject, setting, action, lighting, distinctive details. "Two tabby cats lie stretched out on a bright pink fabric surface, eyes closed. Two white remote controls rest beside them under even indoor lighting." That's factual.
+Title: 5-10 words. Something like "Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night" — count: Wightlink(1) Victoria(2) of(3) Wight(4) Ferry(5) Moored(6) at(7) Portsmouth(8) at(9) Night(10). That's 10 words. Good.
 
-Keywords: 10-18 unique comma-separated. tabby cat, two cats, pink fabric, remote control, sleeping, resting, sofa, cushion, striped fur, white remote, indoor, closed eyes, lying down, pet, feline, fur pattern. Need 10-18. Let me list: tabby cat, two cats, pink fabric, remote control, sleeping, resting, striped fur, white remote, indoor lighting, closed eyes, lying down, pet, feline, cushion. That's 14. Good.
+Description: 1-2 sentences factual. Combine context (date/time, location) with visible subject. E.g., "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home port Portsmouth, is moored at a terminal berth at night, brightly lit by a dockside lamp and interior cabin lights. A small workboat marked WD 47 sits in the foreground water, with the pier and mooring posts to the right."
 
-Make sure British English: "favourite" not needed. Use "colour" if needed. Fine.
+Keywords: 10-18 unique. Use British English. Include: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, vessel, transportation, hybrid energy, boat, dockside lighting, passenger ferry, car ferry.
 
-Return exactly three sections.
+Let me ensure British spelling: harbour, mooring, etc.
+
+Count keywords: ferry(1), Wightlink(2), Victoria of Wight(3), Portsmouth(4), night(5), harbour(6), mooring(7), dock(8), pier(9), water reflections(10), vessel(11), transportation(12), hybrid energy(13), boat(14), dockside lighting(15), passenger ferry(16), car ferry(17). That's 17. Good.
+
+Now produce exactly three sections.
 &lt;/think&gt;
 
-Title: Two Tabby Cats Resting on Pink Fabric
+Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night
 
-Description: Two tabby cats lie stretched out on a bright pink fabric surface with their eyes closed. Two white remote controls rest beside them under even indoor lighting.
+Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home port Portsmouth, is moored at a terminal berth at night, brightly illuminated by a tall dockside lamp and the warm light of its cabin windows. A small workboat marked WD 47 floats in the foreground water, with the pier, mooring posts and lit terminal buildings to the right.
 
-Keywords: tabby cat, two cats, pink fabric, remote control, sleeping, resting, striped fur, white remote, indoor lighting, closed eyes, lying down, pet, feline, cushion
+Keywords: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, vessel, transportation, hybrid energy, boat, dockside lighting, passenger ferry, car ferry
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-The user wants British-English catalogue metadata based only on clearly visible facts. I need to look carefully at the image.
+The user wants British-English catalogue metadata from the image. I need to produce three sections: Title (5-10 words), Description (1-2 sentences), Keywords (10-18 unique comma-separated).
 
-Visible facts: two tabby cats lying on a pink/magenta fabric surface (looks like a sofa or cushion). There are two white remote controls nearby. The cats are stretched out, appearing to sleep or rest. Lighting is even, indoor. No brand, no location, no event, no period, no intent.
+Let me look at the image carefully. There's a large ferry named "VICTORIA OF WIGHT" with "PORTSMOUTH" below it, and "WIGHTLINK" branding on the hull. There's also "HYBRID EN..." (hybrid energy) text on the lower hull. It's at night, moored at a terminal berth. There's a bright dockside lamp on the right. There's a smaller boat on the left with "WD 47" on it. Water in foreground with reflections. A pier/dock with mooring posts on the right. Buildings on the right with lit windows.
 
-I must avoid unsupported identity, location, event, brand, species (well, cat is visible, that's fine—species is cat, that's clearly visible), period, intent.
+Capture date/time: 2026-11-28 18:06:38 UTC+01:00. GPS: 50.794167°N, 1.106944°W (Portsmouth area).
 
-Title: 5-10 words, concrete. "Two Tabby Cats Sleeping on Pink Sofa" — that's 7 words. But "sofa" — is it a sofa? The pink surface looks like a cushion/sofa. The top shows a darker pink/maroon fabric that could be a sofa back. I'll say "pink cushion" or "pink fabric". To be safe, "Two Tabby Cats Resting on Pink Fabric" — 7 words. Concrete.
+I should treat date/time and GPS as authoritative but not claim they're visible. The description should combine context with visible subject.
 
-Description: 1-2 sentences factual, main subject, setting, action, lighting, distinctive details. "Two tabby cats lie stretched out on a bright pink fabric surface, eyes closed. Two white remote controls rest beside them under even indoor lighting." That's factual.
+Title: 5-10 words. Something like "Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night" — count: Wightlink(1) Victoria(2) of(3) Wight(4) Ferry(5) Moored(6) at(7) Portsmouth(8) at(9) Night(10). That's 10 words. Good.
 
-Keywords: 10-18 unique comma-separated. tabby cat, two cats, pink fabric, remote control, sleeping, resting, sofa, cushion, striped fur, white remote, indoor, closed eyes, lying down, pet, feline, fur pattern. Need 10-18. Let me list: tabby cat, two cats, pink fabric, remote control, sleeping, resting, striped fur, white remote, indoor lighting, closed eyes, lying down, pet, feline, cushion. That's 14. Good.
+Description: 1-2 sentences factual. Combine context (date/time, location) with visible subject. E.g., "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home port Portsmouth, is moored at a terminal berth at night, brightly lit by a dockside lamp and interior cabin lights. A small workboat marked WD 47 sits in the foreground water, with the pier and mooring posts to the right."
 
-Make sure British English: "favourite" not needed. Use "colour" if needed. Fine.
+Keywords: 10-18 unique. Use British English. Include: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, vessel, transportation, hybrid energy, boat, dockside lighting, passenger ferry, car ferry.
 
-Return exactly three sections.
+Let me ensure British spelling: harbour, mooring, etc.
+
+Count keywords: ferry(1), Wightlink(2), Victoria of Wight(3), Portsmouth(4), night(5), harbour(6), mooring(7), dock(8), pier(9), water reflections(10), vessel(11), transportation(12), hybrid energy(13), boat(14), dockside lighting(15), passenger ferry(16), car ferry(17). That's 17. Good.
+
+Now produce exactly three sections.
 </think>
 
-Title: Two Tabby Cats Resting on Pink Fabric
+Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night
 
-Description: Two tabby cats lie stretched out on a bright pink fabric surface with their eyes closed. Two white remote controls rest beside them under even indoor lighting.
+Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home port Portsmouth, is moored at a terminal berth at night, brightly illuminated by a tall dockside lamp and the warm light of its cabin windows. A small workboat marked WD 47 floats in the foreground water, with the pier, mooring posts and lit terminal buildings to the right.
 
-Keywords: tabby cat, two cats, pink fabric, remote control, sleeping, resting, striped fur, white remote, indoor lighting, closed eyes, lying down, pet, feline, cushion
+Keywords: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, vessel, transportation, hybrid energy, boat, dockside lighting, passenger ferry, car ferry
 ```
 
 </details>
@@ -3115,19 +2575,20 @@ Keywords: tabby cat, two cats, pink fabric, remote control, sleeping, resting, s
 - *Assessment:* General checks + metadata fields and duplicate keywords;
   length limits and factual accuracy not assessed
 - *Maintainer status:* none
-- *Observations:* Duplicate keywords: resting
+- *Observations:* Duplicate keywords: transportation; Repeats the prompt's
+  hint text: description
 - *Arch supported by installed mlx-vlm:* yes (model_type diffusion_gemma)
-- *Model load time:* 3.21s
-- *Generation time:* 2.78s
-- *Total time:* 6.20s
-- *Prompt preparation time:* 0.028
-- *First-token latency:* 1.07
-- *Cleanup time:* 0.142
-- *Prompt tokens:* 386
-- *Generation tokens:* 70
-- *Total tokens:* 456
-- *Prompt throughput (raw):* 361 tok/s
-- *Generation throughput (raw):* 47.9 tok/s
+- *Model load time:* 3.23s
+- *Generation time:* 3.11s
+- *Total time:* 7.12s
+- *Prompt preparation time:* 0.635
+- *First-token latency:* 0.865
+- *Cleanup time:* 0.123
+- *Prompt tokens:* 601
+- *Generation tokens:* 83
+- *Total tokens:* 684
+- *Prompt throughput (raw):* 695 tok/s
+- *Generation throughput (raw):* 58.1 tok/s
 - *Peak memory (GB):* 28
 - *Active memory (GB):* 27
 - *Cache memory (GB):* 0.01
@@ -3136,7 +2597,7 @@ Keywords: tabby cat, two cats, pink fabric, remote control, sleeping, resting, s
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 498
+- *Rendered prompt characters:* 1362
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.diffusion_gemma.processing_diffusion_gemma.DiffusionGemma4Processor
 - *Tokenizer:* transformers.models.gemma.tokenization_gemma.GemmaTokenizer
@@ -3150,68 +2611,625 @@ Keywords: tabby cat, two cats, pink fabric, remote control, sleeping, resting, s
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Two tabby cats sleeping on a pink blanket
-Description: Two tabby cats are lying on a pink fleece blanket on a red sofa next to two remote controls.
-Keywords: cats, tabby, sleeping, lounging, pink, blanket, sofa, indoor, pets, remote, controls, resting, resting, feline, domestic
+Title: Wightlink ferry Victoria of Wight moored at Portsmouth at night
+Description: The hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth, brightly illuminated by dockside and interior lights.
+Keywords: Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Harbor, Dock, Night, Vessel, Transportation, Transportation, Water, Reflections, Port
 </pre>
 
 </details>
 
 ---
 
-<a id="model-mlx-community-gemma-4-26b-a4b-it-4bit"></a>
+<a id="model-mlx-community-granite-40-3b-vision-4bit"></a>
 
-### mlx-community/gemma-4-26b-a4b-it-4bit
+### mlx-community/granite-4.0-3b-vision-4bit
 
 <details>
-<summary>Complete evidence: mlx-community/gemma-4-26b-a4b-it-4bit</summary>
+<summary>Complete evidence: mlx-community/granite-4.0-3b-vision-4bit</summary>
 
 - *Execution:* completed
 - *Mechanical checks:* concerns detected
 - *Assessment:* General checks + metadata fields and duplicate keywords;
   length limits and factual accuracy not assessed
 - *Maintainer status:* none
-- *Observations:* Duplicate keywords: cats
-- *Arch supported by installed mlx-vlm:* yes (model_type gemma4)
-- *Model load time:* 2.37s
-- *Generation time:* 0.96s
-- *Total time:* 3.50s
-- *Prompt preparation time:* 0.0102
-- *First-token latency:* 0.334
-- *Cleanup time:* 0.13
-- *Prompt tokens:* 390
-- *Generation tokens:* 77
-- *Total tokens:* 467
-- *Prompt throughput (raw):* 1,166 tok/s
-- *Generation throughput (raw):* 126 tok/s
-- *Peak memory (GB):* 16
-- *Active memory (GB):* 15
-- *Cache memory (GB):* 0.17
-- *Model-load active memory (GB):* 15.4
-- *Post-cleanup active memory (GB):* 0.0118
+- *Observations:* Repeats the prompt's hint text: description
+- *Arch supported by installed mlx-vlm:* yes (model_type granite4_vision)
+- *Model load time:* 0.65s
+- *Generation time:* 1.62s
+- *Total time:* 3.19s
+- *Prompt preparation time:* 0.816
+- *First-token latency:* 0.402
+- *Cleanup time:* 0.0922
+- *Prompt tokens:* 1,528
+- *Generation tokens:* 82
+- *Total tokens:* 1,610
+- *Prompt throughput (raw):* 3,801 tok/s
+- *Generation throughput (raw):* 185 tok/s
+- *Peak memory (GB):* 4.8
+- *Active memory (GB):* 3.0
+- *Cache memory (GB):* 0.25
+- *Model-load active memory (GB):* 3.03
+- *Post-cleanup active memory (GB):* 0.0125
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 526
+- *Rendered prompt characters:* 1560
 - *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.gemma4.processing_gemma4.Gemma4Processor
-- *Tokenizer:* transformers.models.gemma.tokenization_gemma.GemmaTokenizer
+- *Processor:* mlx_vlm.models.granite4_vision.processing_granite4_vision.Granite4VisionProcessor
+- *Tokenizer:* transformers.models.gpt2.tokenization_gpt2.GPT2Tokenizer
 - *Requested model revision:* not requested
-- *Resolved model revision:* 0d77464eeb233a2da68ebf9d7dc4edaac7db956d
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--gemma-4-26b-a4b-it-4bit/snapshots/0d77464eeb233a2da68ebf9d7dc4edaac7db956d
+- *Resolved model revision:* 70fe1d89f42c71b5635cd945ed304bed438fa1e3
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--granite-4.0-3b-vision-4bit/snapshots/70fe1d89f42c71b5635cd945ed304bed438fa1e3
 - *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 1.0, "top_k": 64, "top_p": 0.95}
-- *EOS token:* &lt;eos&gt;
+  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
+- *EOS token:* <\|end_of_text\|>
 
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Two tabby cats sleeping on a pink surface
-
-Description: Two tabby cats lie sleeping on a bright pink fabric. Two remote controls are placed near the cats on the red and pink surface.
-
-Keywords: tabby, cats, sleeping, pink, red, fabric, remote control, domestic, lying, indoor, pet, animal, feline, two, cats, fuzzy, striped
+Title: "Nighttime Mooring of Wightlink Ferry"
+Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth, illuminated by dockside lights and interior fixtures.
+Keywords: Ferry, Dock, Mooring, Wightlink, Victoria of Wight, Portsmouth, Night, Illumination, Terminal, Water Reflections
 </pre>
+
+</details>
+
+---
+
+<a id="model-mlx-community-minicpm-v-47-1b-4bit"></a>
+
+### mlx-community/MiniCPM-V-4.7-1B-4bit
+
+<details>
+<summary>Complete evidence: mlx-community/MiniCPM-V-4.7-1B-4bit</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* concerns detected
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* none
+- *Observations:* Repeats the prompt's hint text: description
+- *Arch supported by installed mlx-vlm:* yes (model_type minicpmv4_7)
+- *Model load time:* 1.06s
+- *Generation time:* 4.08s
+- *Total time:* 5.96s
+- *Prompt preparation time:* 0.706
+- *First-token latency:* 0.533
+- *Cleanup time:* 0.0964
+- *Prompt tokens:* 941
+- *Generation tokens:* 913
+- *Total tokens:* 1,854
+- *Prompt throughput (raw):* 1,765 tok/s
+- *Generation throughput (raw):* 319 tok/s
+- *Peak memory (GB):* 3.6
+- *Active memory (GB):* 2.7
+- *Cache memory (GB):* 0.07
+- *Model-load active memory (GB):* 2.67
+- *Post-cleanup active memory (GB):* 0.00408
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* completed
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1387
+- *Processor:* mlx_vlm.models.minicpmv4_7.processing_minicpmv4_7.MiniCPMV4_7Processor
+- *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
+- *Requested model revision:* not requested
+- *Resolved model revision:* 13caa569f70e4b68b0ad7dd9574f15a241b34a7d
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--MiniCPM-V-4.7-1B-4bit/snapshots/13caa569f70e4b68b0ad7dd9574f15a241b34a7d
+- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
+  "prefill_step_size": 2048, "seed": 0, "temperature": 0.0, "thinking_budget":
+  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
+  "&lt;think&gt;", "top_k": 0, "top_p": 1.0}
+- *EOS token:* <\|im_end\|>
+
+#### Final answer
+
+```text
+Title: Wightlink Ferry at Night in Portsmouth  
+
+Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures, with water reflections enhancing the nightscape.  
+
+Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections
+```
+
+*Readable output:*
+
+<pre class="model-output-readable">
+Okay, so I need to create the metadata based on the image. Let me start by extracting the details. The title should be concise. The main subject is the Wightlink hybrid-energy car and passenger ferry Victoria of Wight. It’s moored at the terminal berth in Portsmouth at night, illuminated by dockside lights and interior fixtures.
+
+Now, the description needs to combine relevant context. The setting is Portsmouth at night, with the ferry lit up. Details like the bright lighting, interior fixtures, and the water reflections. The action is mooring, so the boat is docked.
+
+For the keywords, I need to list 10-18 unique terms. Let’s think: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink. Wait, let’s count them to make sure it’s 10-18. Let’s list them:
+
+- Boat
+- Dock
+- Docking
+- Ferry
+- Gangway
+- Harbor
+- Mooring
+- Mooring Post
+- Night
+- Nightscape
+- Port
+- Portsmouth
+- Seascape
+- Ship
+- Transportation
+- Vessel
+- Victoria of Wight
+- Water Reflections
+- Water Transport
+- Wightlink
+
+Wait, let’s count the keywords to ensure they’re unique and cover the context. Let’s go through the description: the ferry (Victoria of Wight), moored at dock (Dock, Docking), night scene (Night, Nightscape), Portsmouth port (Port, Portsmouth), water reflections (Water Reflections), ship (Ship), transportation (Transportation), vessel (Vessel), Wightlink (Wightlink). That’s a few. Let’s make sure it’s 10-18. Let’s list:
+
+1. Boat
+2. Dock
+3. Docking
+4. Ferry
+5. Gangway
+6. Harbor
+7. Mooring
+8. Mooring Post
+9. Night
+10. Nightscape
+11. Port
+12. Portsmouth
+13. Seascape
+14. Ship
+15. Transportation
+16. Vessel
+17. Victoria of Wight
+18. Water Reflections
+18. Water Transport? Wait, wait, the keywords should be unique. Let’s check the context again. The description has "night," "nightscape," "port," " Portsmouth," "seascape," "ship," "transportation," "vessel," "Wightlink," "water reflections," etc. Let’s count the keywords:
+
+- Boat (1)
+- Dock (2)
+- Docking (3)
+- Ferry (4)
+- Gangway (5)
+- Harbor (6)
+- Mooring (7)
+- Mooring Post (8)
+- Night (9)
+- Nightscape (10)
+- Port (11)
+- Portsmouth (12)
+- Seascape (13)
+- Ship (14)
+- Transportation (15)
+- Vessel (16)
+- Victoria of Wight (17)
+- Water Reflections (18)
+- Water Transport (19? Wait, maybe the last one is redundant. Wait, the keywords should be 10-18, so let’s adjust. Let’s list the relevant ones:
+
+1. Boat
+2. Dock
+3. Docking
+4. Ferry
+5. Gangway
+6. Harbor
+7. Mooring
+8. Mooring Post
+9. Night
+10. Nightscape
+11. Port
+12
+&lt;/think&gt;
+
+Title: Wightlink Ferry at Night in Portsmouth
+
+Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures, with water reflections enhancing the nightscape.
+
+Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections
+</pre>
+
+<details>
+<summary>Exact raw output</summary>
+
+```text
+Okay, so I need to create the metadata based on the image. Let me start by extracting the details. The title should be concise. The main subject is the Wightlink hybrid-energy car and passenger ferry Victoria of Wight. It’s moored at the terminal berth in Portsmouth at night, illuminated by dockside lights and interior fixtures.
+
+Now, the description needs to combine relevant context. The setting is Portsmouth at night, with the ferry lit up. Details like the bright lighting, interior fixtures, and the water reflections. The action is mooring, so the boat is docked.
+
+For the keywords, I need to list 10-18 unique terms. Let’s think: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink. Wait, let’s count them to make sure it’s 10-18. Let’s list them:
+
+- Boat
+- Dock
+- Docking
+- Ferry
+- Gangway
+- Harbor
+- Mooring
+- Mooring Post
+- Night
+- Nightscape
+- Port
+- Portsmouth
+- Seascape
+- Ship
+- Transportation
+- Vessel
+- Victoria of Wight
+- Water Reflections
+- Water Transport
+- Wightlink
+
+Wait, let’s count the keywords to ensure they’re unique and cover the context. Let’s go through the description: the ferry (Victoria of Wight), moored at dock (Dock, Docking), night scene (Night, Nightscape), Portsmouth port (Port, Portsmouth), water reflections (Water Reflections), ship (Ship), transportation (Transportation), vessel (Vessel), Wightlink (Wightlink). That’s a few. Let’s make sure it’s 10-18. Let’s list:
+
+1. Boat
+2. Dock
+3. Docking
+4. Ferry
+5. Gangway
+6. Harbor
+7. Mooring
+8. Mooring Post
+9. Night
+10. Nightscape
+11. Port
+12. Portsmouth
+13. Seascape
+14. Ship
+15. Transportation
+16. Vessel
+17. Victoria of Wight
+18. Water Reflections
+18. Water Transport? Wait, wait, the keywords should be unique. Let’s check the context again. The description has "night," "nightscape," "port," " Portsmouth," "seascape," "ship," "transportation," "vessel," "Wightlink," "water reflections," etc. Let’s count the keywords:
+
+- Boat (1)
+- Dock (2)
+- Docking (3)
+- Ferry (4)
+- Gangway (5)
+- Harbor (6)
+- Mooring (7)
+- Mooring Post (8)
+- Night (9)
+- Nightscape (10)
+- Port (11)
+- Portsmouth (12)
+- Seascape (13)
+- Ship (14)
+- Transportation (15)
+- Vessel (16)
+- Victoria of Wight (17)
+- Water Reflections (18)
+- Water Transport (19? Wait, maybe the last one is redundant. Wait, the keywords should be 10-18, so let’s adjust. Let’s list the relevant ones:
+
+1. Boat
+2. Dock
+3. Docking
+4. Ferry
+5. Gangway
+6. Harbor
+7. Mooring
+8. Mooring Post
+9. Night
+10. Nightscape
+11. Port
+12
+</think>
+
+Title: Wightlink Ferry at Night in Portsmouth  
+
+Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures, with water reflections enhancing the nightscape.  
+
+Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections
+```
+
+</details>
+
+</details>
+
+---
+
+<a id="model-mlx-community-phi-35-vision-instruct-bf16"></a>
+
+### mlx-community/Phi-3.5-vision-instruct-bf16
+
+<details>
+<summary>Complete evidence: mlx-community/Phi-3.5-vision-instruct-bf16</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* concerns detected
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* none
+- *Observations:* Duplicate keywords: dock
+- *Arch supported by installed mlx-vlm:* yes (model_type phi3_v)
+- *Model load time:* 0.91s
+- *Generation time:* 2.96s
+- *Total time:* 4.51s
+- *Prompt preparation time:* 0.542
+- *First-token latency:* 0.418
+- *Cleanup time:* 0.0877
+- *Prompt tokens:* 1,142
+- *Generation tokens:* 114
+- *Total tokens:* 1,256
+- *Prompt throughput (raw):* 2,731 tok/s
+- *Generation throughput (raw):* 56.7 tok/s
+- *Peak memory (GB):* 9.3
+- *Active memory (GB):* 8.3
+- *Cache memory (GB):* 0.52
+- *Model-load active memory (GB):* 8.3
+- *Post-cleanup active memory (GB):* 0.00762
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* completed
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1357
+- *Image placeholders:* 1
+- *Processor:* mlx_vlm.models.phi3_v.processing_phi3_v.Phi3VProcessor
+- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Requested model revision:* not requested
+- *Resolved model revision:* d8da684308c275a86659e2b36a9189b2f4aec8ea
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--Phi-3.5-vision-instruct-bf16/snapshots/d8da684308c275a86659e2b36a9189b2f4aec8ea
+- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
+  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
+- *EOS token:* <\|endoftext\|>
+
+*Readable output:*
+
+<pre class="model-output-readable">
+Title: Victoria of Wight at Portsmouth Dock
+
+Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth, illuminated by dock lights at night.
+
+Keywords: Victoria of Wight, Wightlink, Dock, Ferry, Portsmouth, Night, Docking, Harbor, Mooring, Seascape, Water Transport, Hybrid-Energy, Nightscape, Transportation, Vessel, Water Reflections, Dock, Mooring Post
+</pre>
+
+</details>
+
+---
+
+<a id="model-mlx-community-qwen36-35b-a3b-4bit"></a>
+
+### mlx-community/Qwen3.6-35B-A3B-4bit
+
+<details>
+<summary>Complete evidence: mlx-community/Qwen3.6-35B-A3B-4bit</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* concerns detected
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* none
+- *Observations:* Duplicate keywords: portsmouth
+- *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5_moe)
+- *Model load time:* 2.53s
+- *Generation time:* 42.81s
+- *Total time:* 46.53s
+- *Prompt preparation time:* 1.04
+- *First-token latency:* 33.5
+- *Cleanup time:* 0.124
+- *Prompt tokens:* 16,662
+- *Generation tokens:* 930
+- *Total tokens:* 17,592
+- *Prompt throughput (raw):* 497 tok/s
+- *Generation throughput (raw):* 111 tok/s
+- *Peak memory (GB):* 25
+- *Active memory (GB):* 20
+- *Cache memory (GB):* 0.92
+- *Model-load active memory (GB):* 20.4
+- *Post-cleanup active memory (GB):* 0.00957
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* completed
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1416
+- *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
+- *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
+- *Requested model revision:* not requested
+- *Resolved model revision:* 38740b847e4cb78f352aba30aa41c76e08e6eb46
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--Qwen3.6-35B-A3B-4bit/snapshots/38740b847e4cb78f352aba30aa41c76e08e6eb46
+- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
+  "prefill_step_size": 2048, "seed": 0, "temperature": 1.0, "thinking_budget":
+  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
+  "&lt;think&gt;", "top_k": 20, "top_p": 0.95}
+- *EOS token:* <\|im_end\|>
+
+#### Final answer
+
+```text
+Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Night
+Description: The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright interior cabin lights and a tall dockside lamp. A smaller blue and yellow workboat rests nearby on the dark, rippling water reflecting the artificial glow.
+Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Harbour, Mooring, Water Reflections, Dock, Workboat, Vessel, Light, Pier, Transport, Hull, Portsmouth, Nighttime, Seascape
+```
+
+*Readable output:*
+
+<pre class="model-output-readable">
+The user wants metadata based on the provided image and context.
+
+**1. Analyze the Image:**
+- **Subject:** A large white ferry with green hull markings. The text "WIGHTLINK" is clearly visible on the side. Further down, "VICTORIA OF WIGHT" and "PORTSMOUTH" are visible.
+- **Time of day:** Night. It's dark, streetlights are on.
+- **Setting:** A harbor or dock. There's a pier/dock structure on the right with bollards. There's water in the foreground with reflections.
+- **Lighting:** Bright artificial lights from the ferry (interior lights visible through windows) and a strong street lamp illuminating the dock area.
+- **Details:**
+    - The ferry name: "VICTORIA OF WIGHT".
+    - The operator: "WIGHTLINK".
+    - Hull markings: "HYBRID ENERGY" is partially visible on the lower hull (green text).
+    - Smaller boat: A blue and yellow boat (looks like a workboat or tug) is visible on the far left, labeled "WD 47".
+    - Dock infrastructure: Wooden bollards, gangway/ramp structure connecting to the ship, a building on the right (modern architecture, glass/metal cladding).
+    - Water: Rippled surface reflecting the lights.
+
+**2. Analyze the Context:**
+- **Capture Date/Time:** 2026-11-28 18:06:38 UTC+01:00. (Note: This is in the future relative to now, but I must treat it as a fact).
+- **GPS:** 50.794167°N, 1.106944°W. (This corresponds to Portsmouth Harbor, specifically near the Wightlink terminal).
+- **Hint:** "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures." -&gt; This aligns perfectly with the visual evidence.
+
+**3. Draft the Title:**
+- Needs to be concrete, 5-10 words.
+- "Wightlink Ferry Victoria of Wight Moored at Portsmouth Night" (8 words) - Good.
+- "Wightlink Victoria of Wight Ferry Illuminated at Night in Portsmouth" (9 words) - Good.
+- "Moored Wightlink Ferry Victoria of Wight at Portsmouth Harbour Night" (9 words) - Good.
+
+**4. Draft the Description:**
+- Needs to be 1-2 sentences.
+- Combine context + visible details.
+- "The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright deck lights and a tall dockside lamp."
+- Add detail about the smaller boat? "A smaller blue and yellow workboat is visible to the left."
+- Add detail about the hull? "Its hull displays 'Hybrid Energy' lettering."
+- Refined: "The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright interior cabin lights and a tall dockside lamp. A smaller blue and yellow workboat rests nearby on the dark, rippling water."
+
+**5. Draft the Keywords:**
+- Need 10-18 unique, comma-separated keywords.
+- From hints: Boat, Dock, Ferry, Night, Portsmouth, Water Reflections, Wightlink, Victoria of Wight.
+- From image: Workboat, Harbour, Pier, Hull, Lights, Reflections, Mooring, Vessel.
+- Selection: Wightlink, Victoria of Wight
+&lt;/think&gt;
+
+Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Night
+Description: The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright interior cabin lights and a tall dockside lamp. A smaller blue and yellow workboat rests nearby on the dark, rippling water reflecting the artificial glow.
+Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Harbour, Mooring, Water Reflections, Dock, Workboat, Vessel, Light, Pier, Transport, Hull, Portsmouth, Nighttime, Seascape
+</pre>
+
+<details>
+<summary>Exact raw output</summary>
+
+```text
+The user wants metadata based on the provided image and context.
+
+**1. Analyze the Image:**
+- **Subject:** A large white ferry with green hull markings. The text "WIGHTLINK" is clearly visible on the side. Further down, "VICTORIA OF WIGHT" and "PORTSMOUTH" are visible.
+- **Time of day:** Night. It's dark, streetlights are on.
+- **Setting:** A harbor or dock. There's a pier/dock structure on the right with bollards. There's water in the foreground with reflections.
+- **Lighting:** Bright artificial lights from the ferry (interior lights visible through windows) and a strong street lamp illuminating the dock area.
+- **Details:**
+    - The ferry name: "VICTORIA OF WIGHT".
+    - The operator: "WIGHTLINK".
+    - Hull markings: "HYBRID ENERGY" is partially visible on the lower hull (green text).
+    - Smaller boat: A blue and yellow boat (looks like a workboat or tug) is visible on the far left, labeled "WD 47".
+    - Dock infrastructure: Wooden bollards, gangway/ramp structure connecting to the ship, a building on the right (modern architecture, glass/metal cladding).
+    - Water: Rippled surface reflecting the lights.
+
+**2. Analyze the Context:**
+- **Capture Date/Time:** 2026-11-28 18:06:38 UTC+01:00. (Note: This is in the future relative to now, but I must treat it as a fact).
+- **GPS:** 50.794167°N, 1.106944°W. (This corresponds to Portsmouth Harbor, specifically near the Wightlink terminal).
+- **Hint:** "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures." -> This aligns perfectly with the visual evidence.
+
+**3. Draft the Title:**
+- Needs to be concrete, 5-10 words.
+- "Wightlink Ferry Victoria of Wight Moored at Portsmouth Night" (8 words) - Good.
+- "Wightlink Victoria of Wight Ferry Illuminated at Night in Portsmouth" (9 words) - Good.
+- "Moored Wightlink Ferry Victoria of Wight at Portsmouth Harbour Night" (9 words) - Good.
+
+**4. Draft the Description:**
+- Needs to be 1-2 sentences.
+- Combine context + visible details.
+- "The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright deck lights and a tall dockside lamp."
+- Add detail about the smaller boat? "A smaller blue and yellow workboat is visible to the left."
+- Add detail about the hull? "Its hull displays 'Hybrid Energy' lettering."
+- Refined: "The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright interior cabin lights and a tall dockside lamp. A smaller blue and yellow workboat rests nearby on the dark, rippling water."
+
+**5. Draft the Keywords:**
+- Need 10-18 unique, comma-separated keywords.
+- From hints: Boat, Dock, Ferry, Night, Portsmouth, Water Reflections, Wightlink, Victoria of Wight.
+- From image: Workboat, Harbour, Pier, Hull, Lights, Reflections, Mooring, Vessel.
+- Selection: Wightlink, Victoria of Wight
+</think>
+
+Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Night
+Description: The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright interior cabin lights and a tall dockside lamp. A smaller blue and yellow workboat rests nearby on the dark, rippling water reflecting the artificial glow.
+Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Harbour, Mooring, Water Reflections, Dock, Workboat, Vessel, Light, Pier, Transport, Hull, Portsmouth, Nighttime, Seascape
+```
+
+</details>
+
+</details>
+
+---
+
+<a id="model-sahilchachra-lensvlm-9b-mxfp4"></a>
+
+### sahilchachra/LensVLM-9B-MXFP4
+
+<details>
+<summary>Complete evidence: sahilchachra/LensVLM-9B-MXFP4</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* concerns detected
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* none
+- *Observations:* Repeats the prompt's hint text: description
+- *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5)
+- *Model load time:* 1.24s
+- *Generation time:* 3.81s
+- *Total time:* 6.34s
+- *Prompt preparation time:* 1.17
+- *First-token latency:* 0.84
+- *Cleanup time:* 0.105
+- *Prompt tokens:* 1,850
+- *Generation tokens:* 236
+- *Total tokens:* 2,086
+- *Prompt throughput (raw):* 2,203 tok/s
+- *Generation throughput (raw):* 101 tok/s
+- *Peak memory (GB):* 7.4
+- *Active memory (GB):* 5.7
+- *Cache memory (GB):* 0.21
+- *Model-load active memory (GB):* 5.69
+- *Post-cleanup active memory (GB):* 0.0158
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* completed
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1416
+- *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
+- *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
+- *Requested model revision:* not requested
+- *Resolved model revision:* 23ae80ae9a7d0b8ce975f5a409ba6f017699af6c
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--sahilchachra--LensVLM-9B-MXFP4/snapshots/23ae80ae9a7d0b8ce975f5a409ba6f017699af6c
+- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
+  "prefill_step_size": 2048, "seed": 0, "temperature": 0.0, "thinking_budget":
+  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
+  "&lt;think&gt;", "top_k": 0, "top_p": 1.0}
+- *EOS token:* <\|im_end\|>
+
+#### Final answer
+
+```text
+Title:
+Victoria of Wight moored at Portsmouth terminal
+
+Description:
+The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
+
+Keywords:
+Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+```
+
+*Readable output:*
+
+<pre class="model-output-readable">
+The image shows a large ferry named "VICTORIA OF WIGHT" with "WIGHTLINK" branding, moored at a terminal in Portsmouth at night. The scene is brightly illuminated by dockside lights and interior fixtures, with reflections visible on the water surface. A smaller boat is present in the foreground to the left, and the background includes multi-story buildings associated with the port. The capture date and GPS coordinates provided in the context confirm the location and time, but the metadata should focus on the visual content. I will create a title, description, and keyword list based on these observations.
+&lt;/think&gt;
+Title:
+Victoria of Wight moored at Portsmouth terminal
+
+Description:
+The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
+
+Keywords:
+Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+</pre>
+
+<details>
+<summary>Exact raw output</summary>
+
+```text
+The image shows a large ferry named "VICTORIA OF WIGHT" with "WIGHTLINK" branding, moored at a terminal in Portsmouth at night. The scene is brightly illuminated by dockside lights and interior fixtures, with reflections visible on the water surface. A smaller boat is present in the foreground to the left, and the background includes multi-story buildings associated with the port. The capture date and GPS coordinates provided in the context confirm the location and time, but the metadata should focus on the visual content. I will create a title, description, and keyword list based on these observations.
+</think>
+Title:
+Victoria of Wight moored at Portsmouth terminal
+
+Description:
+The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
+
+Keywords:
+Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+```
+
+</details>
 
 </details>
 
@@ -3233,26 +3251,26 @@ Keywords: tabby, cats, sleeping, pink, red, fabric, remote control, domestic, ly
   keywords
 - *Arch supported by installed mlx-vlm:* yes (model_type llava_qwen2 via
   fastvlm)
-- *Model load time:* 0.68s
-- *Generation time:* 0.66s
-- *Total time:* 1.45s
-- *Prompt preparation time:* 0.0279
-- *First-token latency:* 0.543
-- *Cleanup time:* 0.0851
-- *Prompt tokens:* 120
-- *Generation tokens:* 32
-- *Total tokens:* 152
-- *Prompt throughput (raw):* 221 tok/s
-- *Generation throughput (raw):* 398 tok/s
-- *Peak memory (GB):* 1.8
+- *Model load time:* 0.69s
+- *Generation time:* 1.62s
+- *Total time:* 3.58s
+- *Prompt preparation time:* 1.18
+- *First-token latency:* 0.237
+- *Cleanup time:* 0.0835
+- *Prompt tokens:* 339
+- *Generation tokens:* 95
+- *Total tokens:* 434
+- *Prompt throughput (raw):* 1,431 tok/s
+- *Generation throughput (raw):* 381 tok/s
+- *Peak memory (GB):* 2.1
 - *Active memory (GB):* 1.2
-- *Cache memory (GB):* 0.02
+- *Cache memory (GB):* 0.03
 - *Model-load active memory (GB):* 1.25
 - *Post-cleanup active memory (GB):* 0.00238
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 567
+- *Rendered prompt characters:* 1431
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.fastvlm.processing.FastVLMProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
@@ -3266,7 +3284,7 @@ Keywords: tabby, cats, sleeping, pink, red, fabric, remote control, domestic, ly
 *Readable output:*
 
 <pre class="model-output-readable">
-A serene moment of feline tranquility on a vibrant pink couch, with two cats in peaceful slumber, their fur patterns contrasting against the soft fabric.
+A night-time photograph captures the Wightlink hybrid-energy car and passenger ferry Victoria of Wight moored at the terminal berth in Portsmouth, illuminated by dockside lights and interior fixtures, with a concrete 5-10-word title, a 1-2-sentence factual description combining relevant context with the main visible subject, setting, action, lighting, and distinctive details, 10-18 unique, comma-separated keywords covering relevant context and visible details.
 </pre>
 
 </details>
@@ -3285,33 +3303,29 @@ A serene moment of feline tranquility on a vibrant pink couch, with two cats in 
 - *Assessment:* General checks + metadata fields and duplicate keywords;
   length limits and factual accuracy not assessed
 - *Maintainer status:* observation needs reproduction
-- *Observations:* Response repeats the same text; Response appears cut off at
-  the token limit; Duplicate keywords: british english, british english
-  examples of metadata, british english examples of details, british english
-  examples of context, british english examples of information, british
-  english examples of data, british english examples of content, british
-  english examples of examples
+- *Observations:* Response repeats the same text; Generation was stopped early
+  after sustained repeated output; Duplicate keywords: lights, lights on
 - *Arch supported by installed mlx-vlm:* yes (model_type internvl)
-- *Model load time:* 0.59s
-- *Generation time:* 3.10s
-- *Total time:* 3.82s
-- *Prompt preparation time:* 0.029
-- *First-token latency:* 0.431
-- *Cleanup time:* 0.0904
-- *Prompt tokens:* 3,438
-- *Generation tokens:* 1,000
-- *Total tokens:* 4,438
-- *Prompt throughput (raw):* 7,984 tok/s
-- *Generation throughput (raw):* 380 tok/s
-- *Peak memory (GB):* 2.3
+- *Model load time:* 0.58s
+- *Generation time:* 1.51s
+- *Total time:* 2.86s
+- *Prompt preparation time:* 0.674
+- *First-token latency:* 0.261
+- *Cleanup time:* 0.0874
+- *Prompt tokens:* 2,633
+- *Generation tokens:* 250
+- *Total tokens:* 2,883
+- *Prompt throughput (raw):* 10,087 tok/s
+- *Generation throughput (raw):* 427 tok/s
+- *Peak memory (GB):* 2.2
 - *Active memory (GB):* 1.1
-- *Cache memory (GB):* 0.56
+- *Cache memory (GB):* 0.72
 - *Model-load active memory (GB):* 1.08
 - *Post-cleanup active memory (GB):* 0.00331
 - *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* max_tokens
+- *Stop reason:* repetition_abort
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 515
+- *Rendered prompt characters:* 1379
 - *Processor:* mlx_vlm.models.internvl.processing_internvl.InternVLProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -3324,11 +3338,11 @@ A serene moment of feline tranquility on a vibrant pink couch, with two cats in 
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Two cats sleeping on a pink couch
+Title: Nighttime mooring of the Victoria of Wight at Portsmouth
 
-Description: Two striped cats are sleeping on a pink couch, with one cat lying on its side and the other on its back, next to a remote control.
+Description: The Victoria of Wight, a hybrid-energy ferry, is moored at Portsmouth's dock, illuminated by bright lights and interior fixtures, with water reflections visible in the foreground.
 
-Keywords: cats, sleeping, pink couch, remote control, striped, British English, British, British-English, British-English catalogue, British-English metadata, British-English details, British-English context, British-English information, British-English data, British-English content, British-English examples, British-English examples of metadata, British-English examples of keywords, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata
+Keywords: Night, Mooring, Portsmouth, Victoria of Wight, Dock, Docking, Ferry, Gangway, Harbor, Vessel, Water Transport, Hybrid Energy, GPS, 50.794167°N, 1.106944°W, Wightlink, Interior Lighting, Seascapes, Transportation, Port, Lights, Mooring Post, Water Reflections, Nighttime, Vessel Mooring, Signage, Lights, Lights on, Lights Off, Lights On, Lights Off Off, Lights On Off, Lights On Off Off, Lights On Off Off Off, Lights On Off Off Off Off, Lights On Off Off Off Off Off, Lights On Off Off Off Off Off Off, Lights On Off Off Off Off Off Off Off, Lights On Off Off Off Off Off Off Off Off, Lights On Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off
 </pre>
 
 </details>
@@ -3350,26 +3364,26 @@ Keywords: cats, sleeping, pink couch, remote control, striped, British English, 
 - *Observations:* Unrecognised model control tokens remain visible; Required
   labelled fields not detected: title, description, keywords
 - *Arch supported by installed mlx-vlm:* yes (model_type llmjpvl)
-- *Model load time:* 0.88s
-- *Generation time:* 1.33s
-- *Total time:* 2.41s
-- *Prompt preparation time:* 0.0396
-- *First-token latency:* 1.17
-- *Cleanup time:* 0.153
-- *Prompt tokens:* 3,512
-- *Generation tokens:* 14
-- *Total tokens:* 3,526
-- *Prompt throughput (raw):* 3,011 tok/s
-- *Generation throughput (raw):* 107 tok/s
-- *Peak memory (GB):* 7.0
+- *Model load time:* 0.87s
+- *Generation time:* 1.75s
+- *Total time:* 3.49s
+- *Prompt preparation time:* 0.713
+- *First-token latency:* 0.881
+- *Cleanup time:* 0.148
+- *Prompt tokens:* 2,711
+- *Generation tokens:* 19
+- *Total tokens:* 2,730
+- *Prompt throughput (raw):* 3,077 tok/s
+- *Generation throughput (raw):* 103 tok/s
+- *Peak memory (GB):* 6.8
 - *Active memory (GB):* 5.7
-- *Cache memory (GB):* 0.55
+- *Cache memory (GB):* 0.43
 - *Model-load active memory (GB):* 5.69
 - *Post-cleanup active memory (GB):* 0.0129
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 731
+- *Rendered prompt characters:* 1595
 - *Image placeholders:* 1
 - *Processor:* transformers_modules._9c056d48b1e611dc586139a5deb927ae363cfe6f.0e62407644efd7c3.processing_llmjpvl.LLMjpVLProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -3383,17 +3397,198 @@ Keywords: cats, sleeping, pink couch, remote control, striped, British English, 
 *Readable output:*
 
 <pre class="model-output-readable">
-&lt;|channel|&gt; analysis&lt;|message|&gt; The two cats are sleeping on a pink couch.
+&lt;|channel|&gt; analysis&lt;|message|&gt; The image shows a large white ship docked at a night time port.
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-<|channel|> analysis<|message|> The two cats are sleeping on a pink couch.
+<|channel|> analysis<|message|> The image shows a large white ship docked at a night time port.
 ```
 
 </details>
+
+</details>
+
+---
+
+<a id="model-mlx-community-minicpm-o-45-4bit"></a>
+
+### mlx-community/MiniCPM-o-4_5-4bit
+
+<details>
+<summary>Complete evidence: mlx-community/MiniCPM-o-4_5-4bit</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* major concerns
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* observation needs reproduction
+- *Observations:* Response appears cut off at the token limit; Internal
+  reasoning block appears incomplete
+- *Arch supported by installed mlx-vlm:* yes (model_type minicpmo)
+- *Model load time:* 1.12s
+- *Generation time:* 10.75s
+- *Total time:* 12.54s
+- *Prompt preparation time:* 0.543
+- *First-token latency:* 0.202
+- *Cleanup time:* 0.106
+- *Prompt tokens:* 392
+- *Generation tokens:* 1,000
+- *Total tokens:* 1,392
+- *Prompt throughput (raw):* 1,944 tok/s
+- *Generation throughput (raw):* 99.7 tok/s
+- *Peak memory (GB):* 7.0
+- *Active memory (GB):* 6.1
+- *Cache memory (GB):* 0.23
+- *Model-load active memory (GB):* 6.15
+- *Post-cleanup active memory (GB):* 0.0049
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* max_tokens
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1372
+- *Image placeholders:* 1
+- *Processor:* mlx_vlm.models.minicpmo.processing_minicpmo.MiniCPMOProcessor
+- *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
+- *Requested model revision:* not requested
+- *Resolved model revision:* 592c09d85e7bffbc8f8e45a417aa8e9a96119814
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--MiniCPM-o-4_5-4bit/snapshots/592c09d85e7bffbc8f8e45a417aa8e9a96119814
+- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
+  "seed": 0, "temperature": 0.6, "top_k": 20, "top_p": 0.95}
+- *EOS token:* <\|im_end\|>
+
+*Readable output:*
+
+<pre class="model-output-readable">
+&lt;think&gt;
+User is asking to create British-English catalogue metadata from an image and some context. The goal is to follow a specific format with a title, description, and keywords.
+
+First, I need to look at the image. It shows a large ferry, the Victoria of Wight, docked at night. The ferry is illuminated, with lights on both the vessel and the dock. There's a reflection in the water. The setting is a port, likely Portsmouth, as per the context. The ferry is moored, and there are structures around it, like gangways or terminal buildings.
+
+Now, the context provides capture date/time (2026-11-28 18:06:38 UTC+01:00) and GPS coordinates (50.794167°N, 1.106944°W). The descriptive hint mentions it's the Wightlink hybrid-energy ferry moored at Portsmouth at night, illuminated.
+
+For the title, it should be concise, 5-10 words. Maybe something like "Victoria of Wight Ferry Moored at Night in Portsmouth."
+
+The description should be factual, combining context and visible details. The ferry is the main subject, docked at night, illuminated, with water reflections. Mention the Wightlink, hybrid-energy, but only if visible or implied. Since the context says it's hybrid-energy, but does the image show that? The image might not explicitly state it, but the context is authoritative, so I can include it if it's part of the supplied context. Wait, the instructions say: "Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible." So I shouldn't say "as seen in the image" for those, but other details like the ferry's name and appearance should be based on visible evidence.
+
+Looking at the image: the ferry is clearly the Victoria of Wight, as written on its side. It's docked, night scene, lights on, water reflection. So the description should state that the Victoria of Wight is moored at the terminal, illuminated at night, with reflections.
+
+Keywords should be 10-18 unique, comma-separated. From the hints and image: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections.
+
+Wait, the keyword hints include those. Also, "Wightlink" is mentioned in the context and might be visible? The ferry name is Victoria of Wight, and Wightlink is the operator. The context says "Wightlink hybrid-energy car and passenger ferry", so maybe include Wightlink as a keyword if it's relevant. But does the image show Wightlink? The side of the ferry has "WIGHTLINK" written, so yes. So that's visible.
+
+Also, "hybrid-energy" is in the context, but is it visible? Probably not, but since the context is authoritative, maybe include it as a keyword if it's part of the supplied context. Wait, the instruction says: "descriptive hints may be incomplete or wrong; retain details supported by the image, correct conflicts, and add important visible details. Omit uncertain details." So if the hybrid-energy is part of the context, but not visible, maybe not include it as a keyword unless the image supports it. But the context says it's hybrid-energy, and the descriptive hint mentions it. However, the user's instruction is to use image evidence when hints conflict. Since the image might not show the hybrid aspect, perhaps omit that unless visible. But the ferry's name and operator are visible.
+
+So compiling:
+
+Title: Victoria of Wight Ferry Moored at Night in Portsmouth
+
+Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth's terminal at night, brightly lit with reflections shimmering on the water's surface.
+
+Keywords: Ferry, Dock, Mooring, Night, Portsmouth, Victoria of Wight, Water Reflections, Harbor, Docking, Ship, Wightlink, Illuminated, Terminal, Nighttime, Seascape, Transportation, Vessel, Gangway
+
+Wait, let me count: that's 17, which is within 10-18. Also, check for uniqueness. All seem distinct based on the image and context.
+
+Make sure not to include anything not visible or not in context. For example, "hybrid-energy" isn't visible, so omit unless the image has a sign or something. Since the context says it's hybrid-energy, but the instruction says to rely on image evidence when hints conflict, and since it's not visible, I should omit it from keywords unless the image shows it. The image might
+</pre>
+
+<details>
+<summary>Exact raw output</summary>
+
+```text
+<think>
+User is asking to create British-English catalogue metadata from an image and some context. The goal is to follow a specific format with a title, description, and keywords.
+
+First, I need to look at the image. It shows a large ferry, the Victoria of Wight, docked at night. The ferry is illuminated, with lights on both the vessel and the dock. There's a reflection in the water. The setting is a port, likely Portsmouth, as per the context. The ferry is moored, and there are structures around it, like gangways or terminal buildings.
+
+Now, the context provides capture date/time (2026-11-28 18:06:38 UTC+01:00) and GPS coordinates (50.794167°N, 1.106944°W). The descriptive hint mentions it's the Wightlink hybrid-energy ferry moored at Portsmouth at night, illuminated.
+
+For the title, it should be concise, 5-10 words. Maybe something like "Victoria of Wight Ferry Moored at Night in Portsmouth."
+
+The description should be factual, combining context and visible details. The ferry is the main subject, docked at night, illuminated, with water reflections. Mention the Wightlink, hybrid-energy, but only if visible or implied. Since the context says it's hybrid-energy, but does the image show that? The image might not explicitly state it, but the context is authoritative, so I can include it if it's part of the supplied context. Wait, the instructions say: "Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible." So I shouldn't say "as seen in the image" for those, but other details like the ferry's name and appearance should be based on visible evidence.
+
+Looking at the image: the ferry is clearly the Victoria of Wight, as written on its side. It's docked, night scene, lights on, water reflection. So the description should state that the Victoria of Wight is moored at the terminal, illuminated at night, with reflections.
+
+Keywords should be 10-18 unique, comma-separated. From the hints and image: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections.
+
+Wait, the keyword hints include those. Also, "Wightlink" is mentioned in the context and might be visible? The ferry name is Victoria of Wight, and Wightlink is the operator. The context says "Wightlink hybrid-energy car and passenger ferry", so maybe include Wightlink as a keyword if it's relevant. But does the image show Wightlink? The side of the ferry has "WIGHTLINK" written, so yes. So that's visible.
+
+Also, "hybrid-energy" is in the context, but is it visible? Probably not, but since the context is authoritative, maybe include it as a keyword if it's part of the supplied context. Wait, the instruction says: "descriptive hints may be incomplete or wrong; retain details supported by the image, correct conflicts, and add important visible details. Omit uncertain details." So if the hybrid-energy is part of the context, but not visible, maybe not include it as a keyword unless the image supports it. But the context says it's hybrid-energy, and the descriptive hint mentions it. However, the user's instruction is to use image evidence when hints conflict. Since the image might not show the hybrid aspect, perhaps omit that unless visible. But the ferry's name and operator are visible.
+
+So compiling:
+
+Title: Victoria of Wight Ferry Moored at Night in Portsmouth
+
+Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth's terminal at night, brightly lit with reflections shimmering on the water's surface.
+
+Keywords: Ferry, Dock, Mooring, Night, Portsmouth, Victoria of Wight, Water Reflections, Harbor, Docking, Ship, Wightlink, Illuminated, Terminal, Nighttime, Seascape, Transportation, Vessel, Gangway
+
+Wait, let me count: that's 17, which is within 10-18. Also, check for uniqueness. All seem distinct based on the image and context.
+
+Make sure not to include anything not visible or not in context. For example, "hybrid-energy" isn't visible, so omit unless the image has a sign or something. Since the context says it's hybrid-energy, but the instruction says to rely on image evidence when hints conflict, and since it's not visible, I should omit it from keywords unless the image shows it. The image might
+```
+
+</details>
+
+</details>
+
+---
+
+<a id="model-mlx-community-molmopoint-8b-4bit"></a>
+
+### mlx-community/MolmoPoint-8B-4bit
+
+<details>
+<summary>Complete evidence: mlx-community/MolmoPoint-8B-4bit</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* major concerns
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* none
+- *Observations:* Required labelled fields not detected: title, description,
+  keywords
+- *Arch supported by installed mlx-vlm:* yes (model_type molmo_point)
+- *Model load time:* 1.38s
+- *Generation time:* 6.10s
+- *Total time:* 8.40s
+- *Prompt preparation time:* 0.801
+- *First-token latency:* 2.38
+- *Cleanup time:* 0.103
+- *Prompt tokens:* 3,131
+- *Generation tokens:* 87
+- *Total tokens:* 3,218
+- *Prompt throughput (raw):* 1,313 tok/s
+- *Generation throughput (raw):* 30.0 tok/s
+- *Peak memory (GB):* 13
+- *Active memory (GB):* 8.6
+- *Cache memory (GB):* 3.9
+- *Model-load active memory (GB):* 7.23
+- *Post-cleanup active memory (GB):* 0.00662
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* completed
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1374
+- *Image placeholders:* 1
+- *Processor:* mlx_vlm.models.molmo_point.processing_molmo_point.MolmoPointProcessor
+- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Requested model revision:* not requested
+- *Resolved model revision:* 9bab196f867ceedecdb1eab071395bfedcd62538
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--MolmoPoint-8B-4bit/snapshots/9bab196f867ceedecdb1eab071395bfedcd62538
+- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
+  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
+- *EOS token:* <\|im_end\|>
+
+*Readable output:*
+
+<pre class="model-output-readable">
+Victoria of Wight Ferry at Portsmouth Night Berth
+
+The Wightlink hybrid-energy ferry Victoria of Wight is docked at Portsmouth's nighttime terminal, its name clearly visible on the hull. The vessel is brightly lit against the dark sky, with reflections shimmering on the water's surface.
+
+Boat, Dock, Ferry, Harbor, Night, Portsmouth, Ship, Victoria of Wight, Water Reflections, Wightlink
+</pre>
 
 </details>
 
@@ -3411,32 +3606,30 @@ Keywords: cats, sleeping, pink couch, remote control, striped, British English, 
 - *Assessment:* General checks + metadata fields and duplicate keywords;
   length limits and factual accuracy not assessed
 - *Maintainer status:* observation needs reproduction
-- *Observations:* Response repeats the same text; Unrecognised model control
-  tokens remain visible; Required labelled fields not detected: title,
-  description; Response appears cut off at the token limit; Conversation-role
-  control tokens remain visible; Duplicate keywords: location, event, brand,
-  species, period, or intent
+- *Observations:* Unrecognised model control tokens remain visible; Required
+  labelled fields not detected: title, description; Response appears cut off
+  at the token limit; Conversation-role control tokens remain visible
 - *Arch supported by installed mlx-vlm:* yes (model_type muse_glimmer)
-- *Model load time:* 2.73s
-- *Generation time:* 41.20s
-- *Total time:* 44.14s
-- *Prompt preparation time:* 0.0298
-- *First-token latency:* 1.18
-- *Cleanup time:* 0.154
-- *Prompt tokens:* 545
+- *Model load time:* 2.70s
+- *Generation time:* 48.78s
+- *Total time:* 52.32s
+- *Prompt preparation time:* 0.703
+- *First-token latency:* 7.64
+- *Cleanup time:* 0.121
+- *Prompt tokens:* 4,433
 - *Generation tokens:* 1,000
-- *Total tokens:* 1,545
-- *Prompt throughput (raw):* 462 tok/s
-- *Generation throughput (raw):* 25.0 tok/s
+- *Total tokens:* 5,433
+- *Prompt throughput (raw):* 580 tok/s
+- *Generation throughput (raw):* 24.7 tok/s
 - *Peak memory (GB):* 25
 - *Active memory (GB):* 24
-- *Cache memory (GB):* 0.09
+- *Cache memory (GB):* 0.23
 - *Model-load active memory (GB):* 23.9
 - *Post-cleanup active memory (GB):* 0.00703
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* max_tokens
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 710
+- *Rendered prompt characters:* 1574
 - *Processor:* mlx_vlm.models.muse_glimmer.processing_muse_glimmer.MuseGlimmerProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
@@ -3449,186 +3642,110 @@ Keywords: cats, sleeping, pink couch, remote control, striped, British English, 
 *Readable output:*
 
 <pre class="model-output-readable">
- to=self&lt;|message|&gt;Create British-English catalogue metadata using only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent.
+ to=self&lt;|message|&gt;Create British-English catalogue metadata from the image and supplied context.
+
+Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by the image, correct conflicts, and add important visible details. Prefer image evidence when a hint conflicts, and omit uncertain details.
+
+Context: Authoritative context:
+- Capture date/time: 2026-11-28 18:06:38 UTC+01:00
+- GPS: 50.794167°N, 1.106944°W
+
+Descriptive hints:
+- Description hint: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
+- Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
 
 Write:
 - a concrete 5-10-word title;
-- a 1-2-sentence factual description of the main subject, setting, action, lighting, and distinctive details;
-- 10-18 unique, comma-separated keywords.
+- a 1-2-sentence factual description combining relevant context with the main visible subject, setting, action, lighting, and distinctive details;
+- 10-18 unique, comma-separated keywords covering relevant context and visible details.
 
 Return exactly these three sections and nothing else:
 Title:
 Description:
 Keywords:
 
-We need British-English. Use only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent.
+Need British English.
 
-We see two cats? Possibly cats. Tabby? Could be cats. Should not assume species? It's clearly cats. Might be okay. Species? The instruction says omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. Species is maybe uncertain? It looks like cats. But maybe we should say "two cats"? That is species. Instruction says omit unsupported species. Hmm. "Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent." Could be we should not label species? Might be risky. Might say "two felines"? That's species. Hmm.
+Title: 5-10 words. Concrete. Maybe "Victoria of Wight Ferry Moored at Portsmouth at Night". That's 8 words? Victoria(1) of(2) Wight(3) Ferry(4) Moored(5) at(6) Portsmouth(7) at(8) Night(9). OK.
 
-Maybe we can describe as "two tabby animals". That's still species. Could say "two animals". Might be safe.
+Description: 1-2 sentences factual description combining relevant context with main visible subject, setting, action, lighting, distinctive details.
 
-It says using only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent.
+We have capture date/time: 2026-11-28 18:06:38 UTC+01:00. GPS: 50.794167°N, 1.106944°W. Should not claim they are visible. So we can say captured on... or mention? Probably incorporate date/time as authoritative fact. "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored..." The hint says hybrid-energy car and passenger ferry. Image shows WIGHTLINK logo, VICTORIA OF WIGHT PORTSMOUTH. Yes. Moored at terminal berth in Portsmouth at night, brightly illuminated. Visible details: dockside lights, interior fixtures lit, gangway (?) there is a gangway structure, mooring posts, water reflections, another vessel WD 47 on left, building on right, street lamp. Also "HYBRID ENERGY" visible on hull. Distinctive details: illuminated windows, lifeboat on deck, tall mast.
 
-So maybe we should not say cats. Could say "two tabby-striped animals". That's describing pattern not species.
-
-Better to say "two striped animals". Hmm.
-
-Maybe we can say "two cats" is clearly visible. Is species unsupported? Cat is clearly visible. Might be acceptable.
-
-The instruction to omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. Probably means don't assume brand of remote, don't assume location, don't assume time period. Species is visible: they are cats. Might be okay.
-
-But to be safe, perhaps describe as "two tabby cats" is common knowledge. I think it's okay.
-
-Title: concrete 5-10 word title. Eg "Two Tabby Cats Resting on Pink Fabric". That's 7 words? Two(1) Tabby(2) Cats(3) Resting(4) on(5) Pink(6) Fabric(7). Good.
-
-Description: 1-2 sentence factual description of main subject, setting, action, lighting, and distinctive details.
-
-Main subject: two tabby cats lying on pink blanket on red sofa. One sleeping head down, one with head down. Two remote controls. Pink blanket, red cushion.
-
-Lighting: appears bright daylight? Maybe natural lighting. Can't be sure. Might omit lighting? Need mention lighting. Might say "brightly lit". Could be visible.
-
-Distinctive details: one has green collar, black tail, remote controls.
+We must prefer image evidence when hint conflicts. Hint says brightly illuminated by dockside lights and interior fixtures. True.
 
 Make description 1-2 sentences.
 
-Keywords: 10-18 unique comma-separated keywords.
+Maybe: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at a Portsmouth terminal berth at night on 28 November 2026, its white superstructure and illuminated passenger decks lit by dockside lighting and interior lights with reflections on the water. The ferry is alongside a pier with mooring posts and a passenger gangway, with a smaller vessel moored nearby and waterfront buildings in the background.
 
-Keywords: tabby cat, pink blanket, red sofa, remote control, sleeping, resting, striped fur, green collar, indoor, fabric, couch, pet, animal, ...
+That's two sentences. Could include GPS? Might be too much. Could mention location coordinates? Probably not necessary but could be part of description? The instruction: combining relevant context with main visible subject, setting, action, lighting, and distinctive details. Relevant context includes capture date/time and GPS. Maybe include date. GPS maybe not needed in description but can be implied by Portsmouth. Might be okay to omit GPS from description, but it's authoritative fact. Might be okay to just use date. Might include location. Probably safe to mention captured at Portsmouth, which matches GPS.
 
-Must be unique, comma-separated.
+Better to keep one sentence? 1-2 sentences.
 
-Return exactly three sections.
+Keywords: 10-18 unique comma-separated keywords covering relevant context and visible details.
 
-Title:
-Description:
-Keywords:
+Keyword hints list: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
 
-Make sure no extra text.
+We need 10-18 unique. Use some. Also add hybrid ferry? maybe Hybrid energy. Add illuminated windows? Add dockside lights? Add water reflections etc.
 
-Let's produce:
+Let's create keywords: Wightlink, Victoria of Wight, ferry, Portsmouth, dock, mooring, night, nightscape, harbour, vessel, ship, water reflections, gangway, mooring posts, hybrid ferry
 
-Title: Two Tabby Cats Resting On Pink Blanket
-
-That's 7 words? Two(1) Tabby(2) Cats(3) Resting(4) On(5) Pink(6) Blanket(7). Good.
-
-Description: Two tabby-striped animals lie on a bright pink fabric surface with red cushions behind them. One animal is sleeping with eyes closed and a green collar, while the other rests with its head lowered; two white remote controls lie on the fabric.
-
-That's one sentence? Actually two sentences. Might be okay 1-2 sentence. It's two sentences.
-
-Make sure British English: "colour"? Not needed. "Fibre"? okay.
-
-Keywords: two animals, tabby, pink blanket, red sofa, remote controls, sleeping, resting, striped fur, green collar, indoor, fabric, cushions, white remotes, relaxed pose
-
-That's 14 items.
-
-Ensure comma-separated.
-
-Let's output exactly.
-
-Potential issue: species. I used animals. Good.
-
-Might avoid "cat". Use animals.
-
-The title says Tabby Cats. That includes species cats. Might conflict. Could change title to "Two Tabby Animals Resting On Pink Blanket". That's 7 words? Two(1) Tabby(2) Animals(3) Resting(4) On(5) Pink(6) Blanket(7). Good.
-
-Use animals consistently.
-
-Let's do Title: Two Tabby Animals Resting On Pink Blanket
-
-Description
+That's 14. Ensure comma
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
- to=self<|message|>Create British-English catalogue metadata using only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent.
+ to=self<|message|>Create British-English catalogue metadata from the image and supplied context.
+
+Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by the image, correct conflicts, and add important visible details. Prefer image evidence when a hint conflicts, and omit uncertain details.
+
+Context: Authoritative context:
+- Capture date/time: 2026-11-28 18:06:38 UTC+01:00
+- GPS: 50.794167°N, 1.106944°W
+
+Descriptive hints:
+- Description hint: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
+- Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
 
 Write:
 - a concrete 5-10-word title;
-- a 1-2-sentence factual description of the main subject, setting, action, lighting, and distinctive details;
-- 10-18 unique, comma-separated keywords.
+- a 1-2-sentence factual description combining relevant context with the main visible subject, setting, action, lighting, and distinctive details;
+- 10-18 unique, comma-separated keywords covering relevant context and visible details.
 
 Return exactly these three sections and nothing else:
 Title:
 Description:
 Keywords:
 
-We need British-English. Use only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent.
+Need British English.
 
-We see two cats? Possibly cats. Tabby? Could be cats. Should not assume species? It's clearly cats. Might be okay. Species? The instruction says omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. Species is maybe uncertain? It looks like cats. But maybe we should say "two cats"? That is species. Instruction says omit unsupported species. Hmm. "Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent." Could be we should not label species? Might be risky. Might say "two felines"? That's species. Hmm.
+Title: 5-10 words. Concrete. Maybe "Victoria of Wight Ferry Moored at Portsmouth at Night". That's 8 words? Victoria(1) of(2) Wight(3) Ferry(4) Moored(5) at(6) Portsmouth(7) at(8) Night(9). OK.
 
-Maybe we can describe as "two tabby animals". That's still species. Could say "two animals". Might be safe.
+Description: 1-2 sentences factual description combining relevant context with main visible subject, setting, action, lighting, distinctive details.
 
-It says using only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent.
+We have capture date/time: 2026-11-28 18:06:38 UTC+01:00. GPS: 50.794167°N, 1.106944°W. Should not claim they are visible. So we can say captured on... or mention? Probably incorporate date/time as authoritative fact. "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored..." The hint says hybrid-energy car and passenger ferry. Image shows WIGHTLINK logo, VICTORIA OF WIGHT PORTSMOUTH. Yes. Moored at terminal berth in Portsmouth at night, brightly illuminated. Visible details: dockside lights, interior fixtures lit, gangway (?) there is a gangway structure, mooring posts, water reflections, another vessel WD 47 on left, building on right, street lamp. Also "HYBRID ENERGY" visible on hull. Distinctive details: illuminated windows, lifeboat on deck, tall mast.
 
-So maybe we should not say cats. Could say "two tabby-striped animals". That's describing pattern not species.
-
-Better to say "two striped animals". Hmm.
-
-Maybe we can say "two cats" is clearly visible. Is species unsupported? Cat is clearly visible. Might be acceptable.
-
-The instruction to omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. Probably means don't assume brand of remote, don't assume location, don't assume time period. Species is visible: they are cats. Might be okay.
-
-But to be safe, perhaps describe as "two tabby cats" is common knowledge. I think it's okay.
-
-Title: concrete 5-10 word title. Eg "Two Tabby Cats Resting on Pink Fabric". That's 7 words? Two(1) Tabby(2) Cats(3) Resting(4) on(5) Pink(6) Fabric(7). Good.
-
-Description: 1-2 sentence factual description of main subject, setting, action, lighting, and distinctive details.
-
-Main subject: two tabby cats lying on pink blanket on red sofa. One sleeping head down, one with head down. Two remote controls. Pink blanket, red cushion.
-
-Lighting: appears bright daylight? Maybe natural lighting. Can't be sure. Might omit lighting? Need mention lighting. Might say "brightly lit". Could be visible.
-
-Distinctive details: one has green collar, black tail, remote controls.
+We must prefer image evidence when hint conflicts. Hint says brightly illuminated by dockside lights and interior fixtures. True.
 
 Make description 1-2 sentences.
 
-Keywords: 10-18 unique comma-separated keywords.
+Maybe: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at a Portsmouth terminal berth at night on 28 November 2026, its white superstructure and illuminated passenger decks lit by dockside lighting and interior lights with reflections on the water. The ferry is alongside a pier with mooring posts and a passenger gangway, with a smaller vessel moored nearby and waterfront buildings in the background.
 
-Keywords: tabby cat, pink blanket, red sofa, remote control, sleeping, resting, striped fur, green collar, indoor, fabric, couch, pet, animal, ...
+That's two sentences. Could include GPS? Might be too much. Could mention location coordinates? Probably not necessary but could be part of description? The instruction: combining relevant context with main visible subject, setting, action, lighting, and distinctive details. Relevant context includes capture date/time and GPS. Maybe include date. GPS maybe not needed in description but can be implied by Portsmouth. Might be okay to omit GPS from description, but it's authoritative fact. Might be okay to just use date. Might include location. Probably safe to mention captured at Portsmouth, which matches GPS.
 
-Must be unique, comma-separated.
+Better to keep one sentence? 1-2 sentences.
 
-Return exactly three sections.
+Keywords: 10-18 unique comma-separated keywords covering relevant context and visible details.
 
-Title:
-Description:
-Keywords:
+Keyword hints list: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
 
-Make sure no extra text.
+We need 10-18 unique. Use some. Also add hybrid ferry? maybe Hybrid energy. Add illuminated windows? Add dockside lights? Add water reflections etc.
 
-Let's produce:
+Let's create keywords: Wightlink, Victoria of Wight, ferry, Portsmouth, dock, mooring, night, nightscape, harbour, vessel, ship, water reflections, gangway, mooring posts, hybrid ferry
 
-Title: Two Tabby Cats Resting On Pink Blanket
-
-That's 7 words? Two(1) Tabby(2) Cats(3) Resting(4) On(5) Pink(6) Blanket(7). Good.
-
-Description: Two tabby-striped animals lie on a bright pink fabric surface with red cushions behind them. One animal is sleeping with eyes closed and a green collar, while the other rests with its head lowered; two white remote controls lie on the fabric.
-
-That's one sentence? Actually two sentences. Might be okay 1-2 sentence. It's two sentences.
-
-Make sure British English: "colour"? Not needed. "Fibre"? okay.
-
-Keywords: two animals, tabby, pink blanket, red sofa, remote controls, sleeping, resting, striped fur, green collar, indoor, fabric, cushions, white remotes, relaxed pose
-
-That's 14 items.
-
-Ensure comma-separated.
-
-Let's output exactly.
-
-Potential issue: species. I used animals. Good.
-
-Might avoid "cat". Use animals.
-
-The title says Tabby Cats. That includes species cats. Might conflict. Could change title to "Two Tabby Animals Resting On Pink Blanket". That's 7 words? Two(1) Tabby(2) Animals(3) Resting(4) On(5) Pink(6) Blanket(7). Good.
-
-Use animals consistently.
-
-Let's do Title: Two Tabby Animals Resting On Pink Blanket
-
-Description
+That's 14. Ensure comma
 ```
 
 </details>
@@ -3649,29 +3766,30 @@ Description
 - *Assessment:* General checks + metadata fields and duplicate keywords;
   length limits and factual accuracy not assessed
 - *Maintainer status:* none
-- *Observations:* Required labelled fields not detected: keywords
+- *Observations:* Required labelled fields not detected: title, description,
+  keywords
 - *Arch supported by installed mlx-vlm:* yes (model_type llava-qwen2 via
   llava_bunny)
-- *Model load time:* 0.50s
-- *Generation time:* 0.47s
-- *Total time:* 1.09s
-- *Prompt preparation time:* 0.0145
-- *First-token latency:* 0.214
-- *Cleanup time:* 0.0974
-- *Prompt tokens:* 116
-- *Generation tokens:* 97
-- *Total tokens:* 213
-- *Prompt throughput (raw):* 542 tok/s
-- *Generation throughput (raw):* 400 tok/s
-- *Peak memory (GB):* 1.3
+- *Model load time:* 0.51s
+- *Generation time:* 0.71s
+- *Total time:* 1.95s
+- *Prompt preparation time:* 0.626
+- *First-token latency:* 0.0804
+- *Cleanup time:* 0.102
+- *Prompt tokens:* 335
+- *Generation tokens:* 8
+- *Total tokens:* 343
+- *Prompt throughput (raw):* 4,166 tok/s
+- *Generation throughput (raw):* 506 tok/s
+- *Peak memory (GB):* 1.8
 - *Active memory (GB):* 0.61
-- *Cache memory (GB):* 0.23
+- *Cache memory (GB):* 0.29
 - *Model-load active memory (GB):* 0.612
 - *Post-cleanup active memory (GB):* 0.0135
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 558
+- *Rendered prompt characters:* 1422
 - *Image placeholders:* 1
 - *Processor:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
@@ -3685,8 +3803,66 @@ Description
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: "A Study in Stripes"
-Description: A close-up of a person wearing a striped shirt, with a focus on the pattern and color of the fabric. The image is set against a pink background, and the person is lying on a bed covered with a pink blanket. The lighting is soft, and the person is facing away from the camera, giving a sense of intimacy. The image is a straightforward representation of the subject, with no additional details or context provided.
+"Viking Maritime Nighttime"
+</pre>
+
+</details>
+
+---
+
+<a id="model-mlx-community-smolvlm2-22b-instruct-mlx"></a>
+
+### mlx-community/SmolVLM2-2.2B-Instruct-mlx
+
+<details>
+<summary>Complete evidence: mlx-community/SmolVLM2-2.2B-Instruct-mlx</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* major concerns
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* observation needs reproduction
+- *Observations:* Response repeats the same text; Generation was stopped early
+  after sustained repeated output; Duplicate keywords: ferry, dock, ship,
+  harbor, mooring, mooring post, harbor scene, nighttime, water reflection,
+  water transport, transportation, vessel
+- *Arch supported by installed mlx-vlm:* yes (model_type smolvlm)
+- *Model load time:* 0.69s
+- *Generation time:* 2.92s
+- *Total time:* 4.61s
+- *Prompt preparation time:* 0.888
+- *First-token latency:* 0.396
+- *Cleanup time:* 0.0989
+- *Prompt tokens:* 1,433
+- *Generation tokens:* 200
+- *Total tokens:* 1,633
+- *Prompt throughput (raw):* 3,620 tok/s
+- *Generation throughput (raw):* 117 tok/s
+- *Peak memory (GB):* 5.6
+- *Active memory (GB):* 4.5
+- *Cache memory (GB):* 0.72
+- *Model-load active memory (GB):* 4.5
+- *Post-cleanup active memory (GB):* 0.0102
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* repetition_abort
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1368
+- *Image placeholders:* 1
+- *Processor:* mlx_vlm.models.smolvlm.processing_smolvlm.SmolVLMProcessor
+- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Requested model revision:* not requested
+- *Resolved model revision:* 844516024a1c4400d34489b89ee067d794e432ed
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--SmolVLM2-2.2B-Instruct-mlx/snapshots/844516024a1c4400d34489b89ee067d794e432ed
+- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
+  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
+- *EOS token:* <end_of_utterance>
+
+*Readable output:*
+
+<pre class="model-output-readable">
+ Title: Wightlink Victoria of Wight
+Description: A large ferry is docked at night in Portsmouth.
+Keywords: Wightlink, Victoria of Wight, ferry, dock, night, water, ship, harbor, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring,
 </pre>
 
 </details>
@@ -3710,28 +3886,28 @@ Description: A close-up of a person wearing a striped shirt, with a focus on the
   cut off at the token limit; Conversation-role control tokens remain visible
 - *Arch supported by installed mlx-vlm:* yes (model_type inkling2_loop via
   inkling2)
-- *Model load time:* 2.13s
-- *Generation time:* 27.46s
-- *Total time:* 29.74s
-- *Prompt preparation time:* 0.024
-- *First-token latency:* 0.338
-- *Cleanup time:* 0.111
-- *Prompt tokens:* 318
+- *Model load time:* 2.76s
+- *Generation time:* 114.76s
+- *Total time:* 118.82s
+- *Prompt preparation time:* 1.16
+- *First-token latency:* 82.2
+- *Cleanup time:* 0.123
+- *Prompt tokens:* 35,605
 - *Generation tokens:* 1,000
-- *Total tokens:* 1,318
-- *Prompt throughput (raw):* 940 tok/s
-- *Generation throughput (raw):* 37.0 tok/s
-- *Peak memory (GB):* 22
+- *Total tokens:* 36,605
+- *Prompt throughput (raw):* 433 tok/s
+- *Generation throughput (raw):* 31.8 tok/s
+- *Peak memory (GB):* 35
 - *Active memory (GB):* 21
-- *Cache memory (GB):* 0.27
+- *Cache memory (GB):* 2.1
 - *Model-load active memory (GB):* 19.5
-- *Post-cleanup active memory (GB):* 0.0159
+- *Post-cleanup active memory (GB):* 0.0166
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* max_tokens
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 638
+- *Rendered prompt characters:* 1502
 - *Processor:* mlx_vlm.models.inkling2.processing_inkling2.Inkling2Processor
-- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Tokenizer:* mlx_vlm.models.inkling2.processing_inkling2._Inkling2Tokenizer
 - *Requested model revision:* not requested
 - *Resolved model revision:* c9d028302cd0f035fdf8e7e91f089a4ce94d2195
 - *Resolved snapshot path:* ~/.cache/huggingface/hub/models--thinkingmachines--Inkling-2-Mini/snapshots/c9d028302cd0f035fdf8e7e91f089a4ce94d2195
@@ -3742,54 +3918,38 @@ Description: A close-up of a person wearing a striped shirt, with a focus on the
 *Readable output:*
 
 <pre class="model-output-readable">
-&lt;|message_model|&gt;&lt;|content_thinking|&gt;The user wants British-English catalogue metadata based on the image. Need only clearly visible facts. Need be careful: species? The image shows cats clearly. But instruction says omit unsupported species. However species is clearly visible: two cats. It says omit unsupported identity, location, event, brand, species — hmm "species" listed as unsupported? They say omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. But cats are clearly visible; maybe species should be omitted? It says using only clearly visible facts, omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. So explicitly species should be omitted even if visible? The phrase says omit ... species ... So I should not state "cat"? That seems odd because main subject is cats. But the instruction explicitly lists species as a category to omit. Maybe they want not to identify breed, only visual. But main subject is two tabby cats; species is arguably supported. However the user specifically includes species in omit list. Need follow: omit species. Can describe as "two striped felines"? That still implies species. Better maybe "two tabby cats"? Let's parse carefully.
+&lt;|message_model|&gt;&lt;|content_thinking|&gt;The user wants British-English catalogue metadata from the image and context. Need produce exact three sections.
 
-"Create British-English catalogue metadata using only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent."
+Need analyze image content carefully. Image shows large modern passenger/car ferry moored alongside dock at night. Night port, illuminated. Visible text on hull: "VIC... ?" Actually image includes mirrored/duplicated? Let's inspect visually.
 
-This is a style instruction likely from benchmark: don't guess identity/location/event/brand/species/period/intent. But if the image clearly shows cats, saying species is clearly visible, not unsupported. The benchmark may intend to prevent identifying real people etc. "species" likely refers to animals/people? They say unsupported species maybe for unknown animals. But here species obvious. Yet the user specifically says omit species; safest is to avoid explicitly naming species/breeds. Use "two sleepy striped animals"? That's awkward and perhaps implies animal. Could use "two reclining striped felines" no.
+Image: night scene, large ferry docked, with white/grey hull, multiple decks with lit windows/balconies, orange/wood slatted superstructure, glass accommodation. On right side hull text "VICTORIA OF WIGHT" and "PORTSMOUTH". Dock/pier with mooring posts, gangways/jet-ski? There is a small boat lower-left with yellow fenders, left edge. Water with reflections. Helicopter? top left? Let's focus.
 
-Need produce British English. No brand: remotes maybe have visible colored buttons but brand not readable; omit brand. No location: pink sofa/blanket? Location is "sofa" setting can be described as setting; location (where) not. It says omit location, but setting can be described: magenta/pink fabric. We can say "a pink upholstered surface". That's setting not geographic location.
+The image appears to have a mirror effect / glass reflection overlay with a vertical pole on right, maybe shot through a glass façade. There is bright lamp glare upper right. Text may be mirrored/doubled. But authoritative context says Victoria of Wight moored at terminal berth in Portsmouth at night. Keyword hints include British keywords. Need generate metadata.
 
-Need 5-10 word concrete title. Something like "Two striped animals resting on a pink fabric surface". 7 words? Two(1) striped2 animals3 resting4 on5 a6 pink7 fabric8 surface9. Good.
+Need title 5-10 words concrete British English. Something like "Victoria of Wight ferry moored at Portsmouth terminal at night". Count: Victoria(1) of2 Wight3 ferry4 moored5 at6 Portsmouth7 terminal8 at9 night10. Good.
 
-Description 1-2 sentences factual: "Two tabby-striped felines are curled asleep on a bright pink upholstered seat, with two remote controls tucked between them. The left animal lies along the edge with its paw stretched outward; the larger right animal rests on its belly with hind legs extended to the side." This names felines/tabby maybe species/breed. Need avoid species? Could say "two striped sheltered animals"? Hmm.
+Description 1-2 sentences factual. Combine context with main visible subject, setting, action, lighting, distinctive details. Need not claim capture date/time or GPS visible. Could say: "The Wightlink hybrid-energy passenger ferry Victoria of Wight is moored alongside the Portsmouth terminal berth at night, lit by warm cabin and dockside lights, with illuminated decks, slatted superstructure and bright reflections on the rippled water." Need maybe mention " hybrid-energy" from context (hint says hybrid-energy) supported by description hint and context? The authoritative context only gives date/time/GPS, descriptive hint says hybrid-energy. It is acceptable to use context? User says supplied context and image; descriptive hints may be incomplete/wrong. Description hint: "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored..." That's a hint, not authoritative? It says Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by image, correct conflicts, and add important visible details. So "hybrid-energy car and passenger ferry" comes from hint; image supports ferry/car? It shows ferry with car deck? We can retain as context but maybe avoid overclaim? Since description hint is supplied context and likely true (Wightlink Victoria of Wight). We can say "passenger ferry" rather than hybrid-energy car if uncertain, but hint explicitly says it. Image shows car/passenger? There is text on hull maybe "Deck 1" etc, large hull, class? It is a ro-pax ferry. Use "Wightlink passenger ferry" safe. Could include hybrid-energy as context? Better not claim hybrid if image doesn't show. But user likely expects metadata from hint. The context only lists date/GPS; hints list description/keywords. Need create British-English catalogue metadata; can use hints.retain details supported by image. "hybrid-energy" not visible; omit or say "Wightlink" maybe visible via name? "Wightlink" is in hint not image? There is text Wightlink on hull? Actually image large hull characters appear mirrored/reversed? I see on hull center maybe "WIGHT LINK" large letters? Looking at image, along grey hull there are large dark capitals "WIGHT LINK" but reversed/mirrored? Let's parse: left-center hull has orange-ish wall with vertical slits; behind/under it large black letters maybe "WIGTLINK"? On right glass/mirror there is "VICTORIA OF WIGHT" and "PORTSMOUTH" clear but right side perhaps mirrored reflection. It likely shows both names: on hull "VICTORIA OF WIGHT" and "PORTSMOUTH". The left side of ship hull has big letters "WIGHT LINK" maybe. So Wightlink supported.
 
-Cats are the main subject; excluding species would make description impossible. I think clearly visible facts include two cats; species isn't "unsupported". The omit list likely means don't name real-world species if not known? But cats are unmistakable. The final answer can say "two cats" despite list. The benchmark likely evaluates factuality; omitting cats would be weird.
-
-Need keywords 10-18 unique comma-separated. Keywords can include "sleeping", "tabby", "pink", "sofa", "remote control", "striped", "fabric", "paws", "toy"? There's a dark feather/tail on left maybe cat tail; not toy. Keywords: two cats, tabby stripes, pink upholstery, remote controls, sleeping, stretched paws, relaxed posture, indoor setting, close-up, magenta fabric. Need 10-18. British spelling: upholstery? "sofa" ok. No brand. "遥控" no.
-
-Need exact sections and nothing else. Ensure title 5-10 words. Description 1-2 sentences. Keywords comma-separated.
-
-Need be cautious "cats" species maybe. I'll include "cats" because clear. British English: "upholstered" etc. Avoid "sofa" location? fine.
-
-Need final only exactly sections. Use Title:, Description:,
+Need keywords 10-18 unique comma-separated. Must cover context
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-<|message_model|><|content_thinking|>The user wants British-English catalogue metadata based on the image. Need only clearly visible facts. Need be careful: species? The image shows cats clearly. But instruction says omit unsupported species. However species is clearly visible: two cats. It says omit unsupported identity, location, event, brand, species — hmm "species" listed as unsupported? They say omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. But cats are clearly visible; maybe species should be omitted? It says using only clearly visible facts, omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. So explicitly species should be omitted even if visible? The phrase says omit ... species ... So I should not state "cat"? That seems odd because main subject is cats. But the instruction explicitly lists species as a category to omit. Maybe they want not to identify breed, only visual. But main subject is two tabby cats; species is arguably supported. However the user specifically includes species in omit list. Need follow: omit species. Can describe as "two striped felines"? That still implies species. Better maybe "two tabby cats"? Let's parse carefully.
+<|message_model|><|content_thinking|>The user wants British-English catalogue metadata from the image and context. Need produce exact three sections.
 
-"Create British-English catalogue metadata using only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent."
+Need analyze image content carefully. Image shows large modern passenger/car ferry moored alongside dock at night. Night port, illuminated. Visible text on hull: "VIC... ?" Actually image includes mirrored/duplicated? Let's inspect visually.
 
-This is a style instruction likely from benchmark: don't guess identity/location/event/brand/species/period/intent. But if the image clearly shows cats, saying species is clearly visible, not unsupported. The benchmark may intend to prevent identifying real people etc. "species" likely refers to animals/people? They say unsupported species maybe for unknown animals. But here species obvious. Yet the user specifically says omit species; safest is to avoid explicitly naming species/breeds. Use "two sleepy striped animals"? That's awkward and perhaps implies animal. Could use "two reclining striped felines" no.
+Image: night scene, large ferry docked, with white/grey hull, multiple decks with lit windows/balconies, orange/wood slatted superstructure, glass accommodation. On right side hull text "VICTORIA OF WIGHT" and "PORTSMOUTH". Dock/pier with mooring posts, gangways/jet-ski? There is a small boat lower-left with yellow fenders, left edge. Water with reflections. Helicopter? top left? Let's focus.
 
-Need produce British English. No brand: remotes maybe have visible colored buttons but brand not readable; omit brand. No location: pink sofa/blanket? Location is "sofa" setting can be described as setting; location (where) not. It says omit location, but setting can be described: magenta/pink fabric. We can say "a pink upholstered surface". That's setting not geographic location.
+The image appears to have a mirror effect / glass reflection overlay with a vertical pole on right, maybe shot through a glass façade. There is bright lamp glare upper right. Text may be mirrored/doubled. But authoritative context says Victoria of Wight moored at terminal berth in Portsmouth at night. Keyword hints include British keywords. Need generate metadata.
 
-Need 5-10 word concrete title. Something like "Two striped animals resting on a pink fabric surface". 7 words? Two(1) striped2 animals3 resting4 on5 a6 pink7 fabric8 surface9. Good.
+Need title 5-10 words concrete British English. Something like "Victoria of Wight ferry moored at Portsmouth terminal at night". Count: Victoria(1) of2 Wight3 ferry4 moored5 at6 Portsmouth7 terminal8 at9 night10. Good.
 
-Description 1-2 sentences factual: "Two tabby-striped felines are curled asleep on a bright pink upholstered seat, with two remote controls tucked between them. The left animal lies along the edge with its paw stretched outward; the larger right animal rests on its belly with hind legs extended to the side." This names felines/tabby maybe species/breed. Need avoid species? Could say "two striped sheltered animals"? Hmm.
+Description 1-2 sentences factual. Combine context with main visible subject, setting, action, lighting, distinctive details. Need not claim capture date/time or GPS visible. Could say: "The Wightlink hybrid-energy passenger ferry Victoria of Wight is moored alongside the Portsmouth terminal berth at night, lit by warm cabin and dockside lights, with illuminated decks, slatted superstructure and bright reflections on the rippled water." Need maybe mention " hybrid-energy" from context (hint says hybrid-energy) supported by description hint and context? The authoritative context only gives date/time/GPS, descriptive hint says hybrid-energy. It is acceptable to use context? User says supplied context and image; descriptive hints may be incomplete/wrong. Description hint: "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored..." That's a hint, not authoritative? It says Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by image, correct conflicts, and add important visible details. So "hybrid-energy car and passenger ferry" comes from hint; image supports ferry/car? It shows ferry with car deck? We can retain as context but maybe avoid overclaim? Since description hint is supplied context and likely true (Wightlink Victoria of Wight). We can say "passenger ferry" rather than hybrid-energy car if uncertain, but hint explicitly says it. Image shows car/passenger? There is text on hull maybe "Deck 1" etc, large hull, class? It is a ro-pax ferry. Use "Wightlink passenger ferry" safe. Could include hybrid-energy as context? Better not claim hybrid if image doesn't show. But user likely expects metadata from hint. The context only lists date/GPS; hints list description/keywords. Need create British-English catalogue metadata; can use hints.retain details supported by image. "hybrid-energy" not visible; omit or say "Wightlink" maybe visible via name? "Wightlink" is in hint not image? There is text Wightlink on hull? Actually image large hull characters appear mirrored/reversed? I see on hull center maybe "WIGHT LINK" large letters? Looking at image, along grey hull there are large dark capitals "WIGHT LINK" but reversed/mirrored? Let's parse: left-center hull has orange-ish wall with vertical slits; behind/under it large black letters maybe "WIGTLINK"? On right glass/mirror there is "VICTORIA OF WIGHT" and "PORTSMOUTH" clear but right side perhaps mirrored reflection. It likely shows both names: on hull "VICTORIA OF WIGHT" and "PORTSMOUTH". The left side of ship hull has big letters "WIGHT LINK" maybe. So Wightlink supported.
 
-Cats are the main subject; excluding species would make description impossible. I think clearly visible facts include two cats; species isn't "unsupported". The omit list likely means don't name real-world species if not known? But cats are unmistakable. The final answer can say "two cats" despite list. The benchmark likely evaluates factuality; omitting cats would be weird.
-
-Need keywords 10-18 unique comma-separated. Keywords can include "sleeping", "tabby", "pink", "sofa", "remote control", "striped", "fabric", "paws", "toy"? There's a dark feather/tail on left maybe cat tail; not toy. Keywords: two cats, tabby stripes, pink upholstery, remote controls, sleeping, stretched paws, relaxed posture, indoor setting, close-up, magenta fabric. Need 10-18. British spelling: upholstery? "sofa" ok. No brand. "遥控" no.
-
-Need exact sections and nothing else. Ensure title 5-10 words. Description 1-2 sentences. Keywords comma-separated.
-
-Need be cautious "cats" species maybe. I'll include "cats" because clear. British English: "upholstered" etc. Avoid "sofa" location? fine.
-
-Need final only exactly sections. Use Title:, Description:, 
+Need keywords 10-18 unique comma-separated. Must cover context
 ```
 
 </details>

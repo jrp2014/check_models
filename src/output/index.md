@@ -1,24 +1,24 @@
 # Check Models Output Index
 
-Run: started 2026-11-27 13:11:59 GMT; check_models 0.17.147 @ ec94ae2b6
+Run: started 2026-12-04 14:08:28 GMT; check_models 0.17.147 @ 66bfcbc70
 
 Assessment: General checks + metadata fields and duplicate keywords; length limits and factual accuracy not assessed
 
 This run records model responses to one shared image and prompt (evaluation
-lane: blind). Mechanical checks are not factual-accuracy judgments; inspect
+lane: assisted). Mechanical checks are not factual-accuracy judgments; inspect
 the image, prompt and final answers before choosing a model. Results do not
 establish fitness for other tasks.
 
 ## Run at a glance
 
-- Run duration: 6m 04s
-- Evaluation lane: blind
-- Prompt hints: no description or keyword hints
+- Run duration: 15m 12s
+- Evaluation lane: assisted
+- Prompt hints: the image's description and keyword hints were included in the prompt, so field content may be copied from them rather than seen
 - Assessment: General checks + metadata fields and duplicate keywords; length limits and factual accuracy not assessed
-- Input image: JPEG, 640 x 480 pixels (0.3 MP), 0.2 MB
+- Input image: JPEG, 9,984 x 5,616 pixels (56.1 MP), 60.4 MB
 - Models attempted: 42 (completed 42, crashed 0, indeterminate 0)
-- Mechanical checks: no concerns detected 34, concerns detected 2, major concerns 6 (generation 2, answer format 4), not assessed 0
-- Observations, most important first: Response repeats the same text (2), Unrecognised model control tokens remain visible (3), Required labelled fields not detected (5), Response appears cut off at the token limit (3), Conversation-role control tokens remain visible (2); 1 more kind in diagnostics
+- Mechanical checks: no concerns detected 27, concerns detected 6, major concerns 9 (generation 3, answer format 6), not assessed 0
+- Observations, most important first: Response repeats the same text (2), Generation was stopped early after sustained repeated output (2), Unrecognised model control tokens remain visible (3), Required labelled fields not detected (6), Response appears cut off at the token limit (3); 4 more kinds in diagnostics
 
 ## Start here
 

@@ -3,20 +3,21 @@
 <!-- markdownlint-disable MD004 MD037 -->
 
 This run records model responses to one shared image and prompt (evaluation
-lane: blind). Mechanical checks are not factual-accuracy judgments; inspect
+lane: assisted). Mechanical checks are not factual-accuracy judgments; inspect
 the image, prompt and final answers before choosing a model. Results do not
 establish fitness for other tasks.
 
 ## Run Summary
 
-- *Evaluation lane:* blind
-- *Prompt hints:* no description or keyword hints
+- *Evaluation lane:* assisted
+- *Prompt hints:* the image's description and keyword hints were included in
+  the prompt, so field content may be copied from them rather than seen
 - *Assessment:* General checks + metadata fields and duplicate keywords;
   length limits and factual accuracy not assessed
-- *Input image:* JPEG, 640 x 480 pixels (0.3 MP), 0.2 MB
+- *Input image:* JPEG, 9,984 x 5,616 pixels (56.1 MP), 60.4 MB
 - *Human accuracy notes:* 0 of 42 outputs reviewed by a person for this exact
   image, model revision and output (accuracy_notes.yaml); the others are
-  unreviewed; 1 earlier note out of date
+  unreviewed; 1 note for other images or models
 
 Outcome counts
 
@@ -32,36 +33,41 @@ Maintainer status counts
 
 | Maintainer status              | Count |
 |--------------------------------|-------|
-| none                           | 38    |
-| observation needs reproduction | 4     |
+| none                           | 36    |
+| observation needs reproduction | 6     |
 
 Mechanical-check counts
 
 | Mechanical checks    | Count |
 |----------------------|-------|
-| major concerns       | 6     |
-| no concerns detected | 34    |
-| concerns detected    | 2     |
+| major concerns       | 9     |
+| no concerns detected | 27    |
+| concerns detected    | 6     |
 
 Observation counts
 
-| Observation                                      | Count |
-|--------------------------------------------------|-------|
-| Response repeats the same text                   | 2     |
-| Unrecognised model control tokens remain visible | 3     |
-| Required labelled fields not detected            | 5     |
-| Response appears cut off at the token limit      | 3     |
-| Conversation-role control tokens remain visible  | 2     |
-| Repeated keyword entries                         | 4     |
+| Observation                                                  | Count |
+|--------------------------------------------------------------|-------|
+| Response repeats the same text                               | 2     |
+| Generation was stopped early after sustained repeated output | 2     |
+| Unrecognised model control tokens remain visible             | 3     |
+| Required labelled fields not detected                        | 6     |
+| Response appears cut off at the token limit                  | 3     |
+| Internal reasoning block appears incomplete                  | 1     |
+| Conversation-role control tokens remain visible              | 2     |
+| Repeated keyword entries                                     | 5     |
+| Output repeats the prompt's own hint text                    | 4     |
 
 ## Triage
 
-| Model                                                                                              | Execution | Mechanical checks | Maintainer status              | Observations                                                                                                                         |
-|----------------------------------------------------------------------------------------------------|-----------|-------------------|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| [mlx-community/InternVL3_5-1B-4bit](#diagnostic-mlx-community-internvl35-1b-4bit)                  | completed | major concerns    | observation needs reproduction | repeated text; cut off at token limit; duplicate keywords                                                                            |
-| [mlx-community/Muse-Glimmer-30B-OptiQ-4bit](#diagnostic-mlx-community-muse-glimmer-30b-optiq-4bit) | completed | major concerns    | observation needs reproduction | repeated text; control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible; duplicate keywords |
-| [mlx-community/llm-jp-4-vl-9b-mlx-4bit](#diagnostic-mlx-community-llm-jp-4-vl-9b-mlx-4bit)         | completed | major concerns    | observation needs reproduction | control tokens visible; labelled fields not detected                                                                                 |
-| [thinkingmachines/Inkling-2-Mini](#diagnostic-thinkingmachines-inkling-2-mini)                     | completed | major concerns    | observation needs reproduction | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible                                    |
+| Model                                                                                              | Execution | Mechanical checks | Maintainer status              | Observations                                                                                      |
+|----------------------------------------------------------------------------------------------------|-----------|-------------------|--------------------------------|---------------------------------------------------------------------------------------------------|
+| [mlx-community/InternVL3_5-1B-4bit](#diagnostic-mlx-community-internvl35-1b-4bit)                  | completed | major concerns    | observation needs reproduction | repeated text; stopped early: repeating; duplicate keywords                                       |
+| [mlx-community/SmolVLM2-2.2B-Instruct-mlx](#diagnostic-mlx-community-smolvlm2-22b-instruct-mlx)    | completed | major concerns    | observation needs reproduction | repeated text; stopped early: repeating; duplicate keywords                                       |
+| [mlx-community/llm-jp-4-vl-9b-mlx-4bit](#diagnostic-mlx-community-llm-jp-4-vl-9b-mlx-4bit)         | completed | major concerns    | observation needs reproduction | control tokens visible; labelled fields not detected                                              |
+| [mlx-community/Muse-Glimmer-30B-OptiQ-4bit](#diagnostic-mlx-community-muse-glimmer-30b-optiq-4bit) | completed | major concerns    | observation needs reproduction | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible |
+| [thinkingmachines/Inkling-2-Mini](#diagnostic-thinkingmachines-inkling-2-mini)                     | completed | major concerns    | observation needs reproduction | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible |
+| [mlx-community/MiniCPM-o-4_5-4bit](#diagnostic-mlx-community-minicpm-o-45-4bit)                    | completed | major concerns    | observation needs reproduction | cut off at token limit; incomplete thinking block                                                 |
 
 ## Crashes requiring action
 
@@ -72,7 +78,7 @@ None.
 <a id="diagnostic-mlx-community-internvl35-1b-4bit"></a>
 
 <details>
-<summary>mlx-community/InternVL3_5-1B-4bit — major concerns — repeated text; cut off at token limit; duplicate keywords</summary>
+<summary>mlx-community/InternVL3_5-1B-4bit — major concerns — repeated text; stopped early: repeating; duplicate keywords</summary>
 
 ### mlx-community/InternVL3_5-1B-4bit
 
@@ -83,30 +89,28 @@ None.
 - *Assessment:* General checks + metadata fields and duplicate keywords;
   length limits and factual accuracy not assessed
 - *Maintainer status:* observation needs reproduction
-- *Observations:* repeated_output, token_cap_truncation, duplicate_keywords
+- *Observations:* repeated_output, repetition_abort, duplicate_keywords
 - *Arch supported by installed mlx-vlm:* yes (model_type internvl)
 - *Family README in installed mlx-vlm:* none
-- *Repeated fragment:* keyword: "british english examples of me"
-- *Title word count:* 7
-- *Keyword count:* 144
-- *Duplicate keywords:* ["british english", "british english examples of
-  metadata", "british english examples of details", "british english examples
-  of context", "british english examples of information", "british english
-  examples of data", "british english examples of content", "british english
-  examples of examples"]
-- *Token-cap degradation evidence:* ["repetitive_tail", "unfinished_list"]
+- *Repeated fragment:* phrase: "off off off off..."
+- *Title word count:* 9
+- *Keyword count:* 40
+- *Keywords taken verbatim from the prompt's keyword hints:* 16
+- *Percent of words in four-word runs copied from the description hint:* 14
+- *Text compared with the description hint:* description
+- *Duplicate keywords:* ["lights", "lights on"]
 - *Resolved model revision:* f9d179a8be8ac53e96c6ee5cce8493856d4b8f09
 - *Processor class:* mlx_vlm.models.internvl.processing_internvl.InternVLProcessor
 - *Tokenizer class:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Image processor class:* mlx_vlm.models.internvl_chat.processor.InternVLImageProcessor
 - *Image processor settings:* do_resize=true, size=448, do_center_crop=false
   (preprocessor_config.json)
-- *Stop reason:* max_tokens
-- *Time to first token (s; measured: input preparation, prefill, first decode step):* 0.466
-- *Peak memory at first token (GB):* 2.304
-- *Tail generated tokens (id: text):* 10295: ' examples', 315: ' of', 10295: '
-  examples', 11: ',', 7855: ' British', 12: '-', 22574: 'English', 10295: '
-  examples', 315: ' of', 11160: ' metadata'
+- *Stop reason:* repetition_abort
+- *Time to first token (s; measured: input preparation, prefill, first decode step):* 0.92
+- *Peak memory at first token (GB):* 2.152
+- *Tail generated tokens (id: text):* 4114: ' Off', 4114: ' Off', 4114: '
+  Off', 4114: ' Off', 4114: ' Off', 4114: ' Off', 4114: ' Off', 4114: ' Off',
+  4114: ' Off', 4114: ' Off'
 - *Sampling settings source:* temperature: default; top_p: default; top_k:
   default; min_p: default; repetition_penalty: default
 - *EOS ids declared, by file:* {"config.json text_config": 151645,
@@ -114,8 +118,8 @@ None.
 - *Chat template found in (the first is the one the processor uses):* chat_template.jinja
 - *Post-cleanup active memory (GB):* 0.003
 - *Post-cleanup cache memory (GB):* 0.0
-- *Prompt tokens:* 3438
-- *Prompt composition:* 3,438 = 110 text/template + 3,328 image tokens (97%;
+- *Prompt tokens:* 2633
+- *Prompt composition:* 2,633 = 329 text/template + 2,304 image tokens (88%;
   exact, counted by token id in the prepared input)
 - *Checkpoint weights (GB):* 1.08
 - *Parameter count:* 1.00B (name-estimate)
@@ -125,7 +129,7 @@ None.
 - *Load active memory vs checkpoint:* 1.00x (1.08 GB vs 1.08 GB on disk)
 - *Loaded weights in memory (mx.get_array_buffer_size):* 1.08 GB; other
   load-time allocations 0.00 GB
-- *Generation tokens:* 1000
+- *Generation tokens:* 250
 - *Configured EOS token ID:* 151645
 - *Configured EOS token:* &lt;|im_end|&gt;
 - *Model reproduction flags:* --model mlx-community/InternVL3_5-1B-4bit
@@ -134,28 +138,28 @@ None.
   --prefill-step-size 2048
 - *System pressure snapshots (before/after; cannot rule out transient pressure during inference):* CPU
   speed limit min 100% over 2 sample(s); memory pressure max level 1 over 2
-  sample(s); power: AC over 2 sample(s); thermal state max nominal over 2
+  sample(s); power: AC over 2 sample(s); thermal state max fair over 2
   sample(s); GPU activity outside harness inference: max 0% at 2 instantaneous
   check(s); activity between checks is not observed; mode snapshot
 
 #### Complete output
 
 ```text
-Title: Two cats sleeping on a pink couch
+Title: Nighttime mooring of the Victoria of Wight at Portsmouth
 
-Description: Two striped cats are sleeping on a pink couch, with one cat lying on its side and the other on its back, next to a remote control.
+Description: The Victoria of Wight, a hybrid-energy ferry, is moored at Portsmouth's dock, illuminated by bright lights and interior fixtures, with water reflections visible in the foreground.
 
-Keywords: cats, sleeping, pink couch, remote control, striped, British English, British, British-English, British-English catalogue, British-English metadata, British-English details, British-English context, British-English information, British-English data, British-English content, British-English examples, British-English examples of metadata, British-English examples of keywords, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata, British-English examples of details, British-English examples of context, British-English examples of information, British-English examples of data, British-English examples of content, British-English examples of examples, British-English examples of metadata
+Keywords: Night, Mooring, Portsmouth, Victoria of Wight, Dock, Docking, Ferry, Gangway, Harbor, Vessel, Water Transport, Hybrid Energy, GPS, 50.794167°N, 1.106944°W, Wightlink, Interior Lighting, Seascapes, Transportation, Port, Lights, Mooring Post, Water Reflections, Nighttime, Vessel Mooring, Signage, Lights, Lights on, Lights Off, Lights On, Lights Off Off, Lights On Off, Lights On Off Off, Lights On Off Off Off, Lights On Off Off Off Off, Lights On Off Off Off Off Off, Lights On Off Off Off Off Off Off, Lights On Off Off Off Off Off Off Off, Lights On Off Off Off Off Off Off Off Off, Lights On Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off
 ```
 
 </details>
 
-<a id="diagnostic-mlx-community-muse-glimmer-30b-optiq-4bit"></a>
+<a id="diagnostic-mlx-community-smolvlm2-22b-instruct-mlx"></a>
 
 <details>
-<summary>mlx-community/Muse-Glimmer-30B-OptiQ-4bit — major concerns — repeated text; control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible; duplicate keywords</summary>
+<summary>mlx-community/SmolVLM2-2.2B-Instruct-mlx — major concerns — repeated text; stopped early: repeating; duplicate keywords</summary>
 
-### mlx-community/Muse-Glimmer-30B-OptiQ-4bit
+### mlx-community/SmolVLM2-2.2B-Instruct-mlx
 
 #### Execution and provenance
 
@@ -164,164 +168,66 @@ Keywords: cats, sleeping, pink couch, remote control, striped, British English, 
 - *Assessment:* General checks + metadata fields and duplicate keywords;
   length limits and factual accuracy not assessed
 - *Maintainer status:* observation needs reproduction
-- *Observations:* repeated_output, missing_requested_sections,
-  token_cap_truncation, unexpected_special_token, role_boundary_token_present,
-  duplicate_keywords
-- *Arch supported by installed mlx-vlm:* yes (model_type muse_glimmer)
+- *Observations:* repeated_output, repetition_abort, duplicate_keywords
+- *Arch supported by installed mlx-vlm:* yes (model_type smolvlm)
 - *Family README in installed mlx-vlm:* none
-- *Labelled fields not detected:* ["title", "description"]
-- *Repeated fragment:* keyword: "location"
-- *Unexpected special tokens:* ["&lt;|message|&gt;"]
-- *Role-boundary tokens in output:* ["&lt;|message|&gt;"]
-- *Title word count:* 0
-- *Keyword count:* 42
-- *Duplicate keywords:* ["location", "event", "brand", "species", "period",
-  "or intent"]
-- *Token-cap degradation evidence:* ["missing_sections", "repetitive_tail",
-  "unfinished_section"]
-- *Special tokens emitted (by token id):* ["&lt;|message|&gt;"]
-- *Resolved model revision:* 865ee8de65799cc4ee406587e4b607063708f358
-- *Processor class:* mlx_vlm.models.muse_glimmer.processing_muse_glimmer.MuseGlimmerProcessor
+- *Repeated fragment:* keyword: "ferry"
+- *Title word count:* 4
+- *Keyword count:* 69
+- *Keywords taken verbatim from the prompt's keyword hints:* 12
+- *Percent of words in four-word runs copied from the description hint:* 0
+- *Text compared with the description hint:* description
+- *Duplicate keywords:* ["ferry", "dock", "ship", "harbor", "mooring",
+  "mooring post", "harbor scene", "nighttime", "water reflection", "water
+  transport", "transportation", "vessel"]
+- *Resolved model revision:* 844516024a1c4400d34489b89ee067d794e432ed
+- *Processor class:* mlx_vlm.models.smolvlm.processing_smolvlm.SmolVLMProcessor
 - *Tokenizer class:* transformers.tokenization_utils_tokenizers.TokenizersBackend
-- *Image processor class:* mlx_vlm.models.muse_glimmer.processing_muse_glimmer.MuseGlimmerImageProcessor
-- *Image processor settings:* patch_size=14, merge_size=2,
-  temporal_patch_size=2 (processor default)
-- *Stop reason:* max_tokens
-- *Time to first token (s; measured: input preparation, prefill, first decode step):* 1.19
-- *Peak memory at first token (GB):* 24.968
-- *Tail generated tokens (id: text):* 2510: 'by', 86830: ' Animals', 17073: '
-  Rest', 300: 'ing', 2505: ' On', 63768: ' Pink', 83345: ' Blank', 296: 'et',
-  368: '\n\n', 8823: 'Description'
-- *Checkpoint-declared sampling (generation_config.json):* do_sample True;
-  temperature 1.0; top_p 0.95; top_k 64
-- *Sampling settings source:* temperature: generation_config; top_p:
-  generation_config; top_k: generation_config; min_p: default;
-  repetition_penalty: default
-- *generation_config.json settings not applied (by mlx-vlm or the harness):* {"max_length":
-  131072}
-- *EOS ids declared, by file:* {"config.json": [200001, 200008], "config.json
-  text_config": 200001, "generation_config.json": [200001, 200008]}
-- *Chat template found in (the first is the one the processor uses):* chat_template.jinja
-- *Post-cleanup active memory (GB):* 0.007
+- *Image processor class:* transformers.models.smolvlm.image_processing_pil_smolvlm.SmolVLMImageProcessorPil
+- *Image processor settings:* do_resize=true, size={"longest_edge": 1536}
+  (preprocessor_config.json)
+- *Stop reason:* repetition_abort
+- *Time to first token (s; measured: input preparation, prefill, first decode step):* 1.206
+- *Peak memory at first token (GB):* 5.623
+- *Tail generated tokens (id: text):* 28: ',', 31936: ' ferry', 28: ',',
+  19890: ' harbor', 28: ',', 26415: ' dock', 28: ',', 4752: ' mo', 1522:
+  'oring', 28: ','
+- *Sampling settings source:* temperature: default; top_p: default; top_k:
+  default; min_p: default; repetition_penalty: default
+- *EOS ids declared, by file:* {"config.json text_config": 2}
+- *Chat template found in (the first is the one the processor uses):* chat_template.json,
+  tokenizer_config.json
+- *Post-cleanup active memory (GB):* 0.01
 - *Post-cleanup cache memory (GB):* 0.0
-- *Prompt tokens:* 545
-- *Prompt composition:* 545 = 154 text/template + 391 image tokens (72%;
+- *Prompt tokens:* 1433
+- *Prompt composition:* 1,433 = 380 text/template + 1,053 image tokens (73%;
   exact, counted by token id in the prepared input)
-- *Checkpoint weights (GB):* 23.85
-- *Parameter count:* 30.00B (name-estimate)
-- *Quantization:* 4-bit, group 64, affine (config.json)
-- *Declared context length:* 131,072 (config.json
+- *Checkpoint weights (GB):* 4.49
+- *Parameter count:* 2.20B (name-estimate)
+- *Declared context length:* 8,192 (config.json
   text_config.max_position_embeddings)
-- *Load active memory vs checkpoint:* 1.00x (23.86 GB vs 23.85 GB on disk)
-- *Loaded weights in memory (mx.get_array_buffer_size):* 23.85 GB; other
+- *Load active memory vs checkpoint:* 1.00x (4.50 GB vs 4.49 GB on disk)
+- *Loaded weights in memory (mx.get_array_buffer_size):* 4.49 GB; other
   load-time allocations 0.01 GB
-- *Generation tokens:* 1000
-- *Configured EOS token ID:* 200001
-- *Configured EOS token:* &lt;|end_of_text|&gt;
-- *Auto thinking budget:* not applied: rendered prompt did not pre-open a
-  thinking block
-- *Model reproduction flags:* --model
-  mlx-community/Muse-Glimmer-30B-OptiQ-4bit --max-tokens 1000 --temperature
-  1.0 --revision 865ee8de65799cc4ee406587e4b607063708f358 --trust-remote-code
-  --seed 0 --prefill-step-size 2048 --top-p 0.95 --top-k 64
-- *Snapshot notes (neutral):* processor config missing from snapshot
-  (preprocessor_config.json, processor_config.json)
+- *Generation tokens:* 200
+- *Configured EOS token ID:* 49279
+- *Configured EOS token:* &lt;end_of_utterance&gt;
+- *Model reproduction flags:* --model mlx-community/SmolVLM2-2.2B-Instruct-mlx
+  --max-tokens 1000 --temperature 0.0 --revision
+  844516024a1c4400d34489b89ee067d794e432ed --trust-remote-code --seed 0
+  --prefill-step-size 2048
 - *System pressure snapshots (before/after; cannot rule out transient pressure during inference):* CPU
   speed limit min 100% over 2 sample(s); memory pressure max level 1 over 2
-  sample(s); power: AC over 2 sample(s); thermal state max nominal over 2
+  sample(s); power: AC over 2 sample(s); thermal state max fair over 2
   sample(s); GPU activity outside harness inference: max 0% at 2 instantaneous
   check(s); activity between checks is not observed; mode snapshot
 
 #### Complete output
 
 ```text
- to=self<|message|>Create British-English catalogue metadata using only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent.
-
-Write:
-- a concrete 5-10-word title;
-- a 1-2-sentence factual description of the main subject, setting, action, lighting, and distinctive details;
-- 10-18 unique, comma-separated keywords.
-
-Return exactly these three sections and nothing else:
-Title:
-Description:
-Keywords:
-
-We need British-English. Use only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent.
-
-We see two cats? Possibly cats. Tabby? Could be cats. Should not assume species? It's clearly cats. Might be okay. Species? The instruction says omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. Species is maybe uncertain? It looks like cats. But maybe we should say "two cats"? That is species. Instruction says omit unsupported species. Hmm. "Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent." Could be we should not label species? Might be risky. Might say "two felines"? That's species. Hmm.
-
-Maybe we can describe as "two tabby animals". That's still species. Could say "two animals". Might be safe.
-
-It says using only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent.
-
-So maybe we should not say cats. Could say "two tabby-striped animals". That's describing pattern not species.
-
-Better to say "two striped animals". Hmm.
-
-Maybe we can say "two cats" is clearly visible. Is species unsupported? Cat is clearly visible. Might be acceptable.
-
-The instruction to omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. Probably means don't assume brand of remote, don't assume location, don't assume time period. Species is visible: they are cats. Might be okay.
-
-But to be safe, perhaps describe as "two tabby cats" is common knowledge. I think it's okay.
-
-Title: concrete 5-10 word title. Eg "Two Tabby Cats Resting on Pink Fabric". That's 7 words? Two(1) Tabby(2) Cats(3) Resting(4) on(5) Pink(6) Fabric(7). Good.
-
-Description: 1-2 sentence factual description of main subject, setting, action, lighting, and distinctive details.
-
-Main subject: two tabby cats lying on pink blanket on red sofa. One sleeping head down, one with head down. Two remote controls. Pink blanket, red cushion.
-
-Lighting: appears bright daylight? Maybe natural lighting. Can't be sure. Might omit lighting? Need mention lighting. Might say "brightly lit". Could be visible.
-
-Distinctive details: one has green collar, black tail, remote controls.
-
-Make description 1-2 sentences.
-
-Keywords: 10-18 unique comma-separated keywords.
-
-Keywords: tabby cat, pink blanket, red sofa, remote control, sleeping, resting, striped fur, green collar, indoor, fabric, couch, pet, animal, ...
-
-Must be unique, comma-separated.
-
-Return exactly three sections.
-
-Title:
-Description:
-Keywords:
-
-Make sure no extra text.
-
-Let's produce:
-
-Title: Two Tabby Cats Resting On Pink Blanket
-
-That's 7 words? Two(1) Tabby(2) Cats(3) Resting(4) On(5) Pink(6) Blanket(7). Good.
-
-Description: Two tabby-striped animals lie on a bright pink fabric surface with red cushions behind them. One animal is sleeping with eyes closed and a green collar, while the other rests with its head lowered; two white remote controls lie on the fabric.
-
-That's one sentence? Actually two sentences. Might be okay 1-2 sentence. It's two sentences.
-
-Make sure British English: "colour"? Not needed. "Fibre"? okay.
-
-Keywords: two animals, tabby, pink blanket, red sofa, remote controls, sleeping, resting, striped fur, green collar, indoor, fabric, cushions, white remotes, relaxed pose
-
-That's 14 items.
-
-Ensure comma-separated.
-
-Let's output exactly.
-
-Potential issue: species. I used animals. Good.
-
-Might avoid "cat". Use animals.
-
-The title says Tabby Cats. That includes species cats. Might conflict. Could change title to "Two Tabby Animals Resting On Pink Blanket". That's 7 words? Two(1) Tabby(2) Animals(3) Resting(4) On(5) Pink(6) Blanket(7). Good.
-
-Use animals consistently.
-
-Let's do Title: Two Tabby Animals Resting On Pink Blanket
-
-Description
+ Title: Wightlink Victoria of Wight
+Description: A large ferry is docked at night in Portsmouth.
+Keywords: Wightlink, Victoria of Wight, ferry, dock, night, water, ship, harbor, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring,
 ```
 
 </details>
@@ -345,6 +251,8 @@ Description
 - *Family README in installed mlx-vlm:* none
 - *Labelled fields not detected:* ["title", "description", "keywords"]
 - *Unexpected special tokens:* ["&lt;|channel|&gt;", "&lt;|message|&gt;"]
+- *Percent of words in four-word runs copied from the description hint:* 0
+- *Text compared with the description hint:* answer
 - *Resolved model revision:* 9c056d48b1e611dc586139a5deb927ae363cfe6f
 - *Processor class:* transformers_modules._9c056d48b1e611dc586139a5deb927ae363cfe6f.0e62407644efd7c3.processing_llmjpvl.LLMjpVLProcessor
 - *Tokenizer class:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -352,11 +260,11 @@ Description
 - *Image processor settings:* do_resize=true, size={"height": 512, "width":
   512} (processor_config.json image_processor)
 - *Stop reason:* completed
-- *Time to first token (s; measured: input preparation, prefill, first decode step):* 1.196
-- *Peak memory at first token (GB):* 7.01
-- *Tail generated tokens (id: text):* 759: ' two', 11945: ' cats', 660: '
-  are', 6867: ' sleeping', 650: ' on', 616: ' a', 8617: ' pink', 15295: '
-  couch', 611: '.', 2: ''
+- *Time to first token (s; measured: input preparation, prefill, first decode step):* 1.562
+- *Peak memory at first token (GB):* 6.793
+- *Tail generated tokens (id: text):* 1958: ' ship', 24629: ' dock', 883:
+  'ed', 657: ' at', 616: ' a', 1043: ' night', 736: ' time', 4804: ' port',
+  611: '.', 2: ''
 - *Sampling settings source:* temperature: default; top_p: default; top_k:
   default; min_p: default; repetition_penalty: default
 - *generation_config.json settings not applied (by mlx-vlm or the harness):* {"max_new_tokens":
@@ -366,8 +274,8 @@ Description
 - *Chat template found in (the first is the one the processor uses):* chat_template.jinja
 - *Post-cleanup active memory (GB):* 0.013
 - *Post-cleanup cache memory (GB):* 0.0
-- *Prompt tokens:* 3512
-- *Prompt composition:* 3,512 = 184 text/template + 3,328 image tokens (95%;
+- *Prompt tokens:* 2711
+- *Prompt composition:* 2,711 = 407 text/template + 2,304 image tokens (85%;
   exact, counted by token id in the prepared input)
 - *Checkpoint weights (GB):* 5.68
 - *Parameter count:* 9.00B (name-estimate)
@@ -375,7 +283,7 @@ Description
 - *Load active memory vs checkpoint:* 1.00x (5.69 GB vs 5.68 GB on disk)
 - *Loaded weights in memory (mx.get_array_buffer_size):* 5.68 GB; other
   load-time allocations 0.01 GB
-- *Generation tokens:* 14
+- *Generation tokens:* 19
 - *Configured EOS token ID:* 2
 - *Configured EOS token:* &lt;|return|&gt;
 - *Model reproduction flags:* --model mlx-community/llm-jp-4-vl-9b-mlx-4bit
@@ -384,14 +292,148 @@ Description
   --prefill-step-size 2048
 - *System pressure snapshots (before/after; cannot rule out transient pressure during inference):* CPU
   speed limit min 100% over 2 sample(s); memory pressure max level 1 over 2
-  sample(s); power: AC over 2 sample(s); thermal state max nominal over 2
+  sample(s); power: AC over 2 sample(s); thermal state max fair over 2
   sample(s); GPU activity outside harness inference: max 0% at 2 instantaneous
   check(s); activity between checks is not observed; mode snapshot
 
 #### Complete output
 
 ```text
-<|channel|> analysis<|message|> The two cats are sleeping on a pink couch.
+<|channel|> analysis<|message|> The image shows a large white ship docked at a night time port.
+```
+
+</details>
+
+<a id="diagnostic-mlx-community-muse-glimmer-30b-optiq-4bit"></a>
+
+<details>
+<summary>mlx-community/Muse-Glimmer-30B-OptiQ-4bit — major concerns — control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible</summary>
+
+### mlx-community/Muse-Glimmer-30B-OptiQ-4bit
+
+#### Execution and provenance
+
+- *Execution:* completed
+- *Mechanical checks:* major concerns
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* observation needs reproduction
+- *Observations:* missing_requested_sections, token_cap_truncation,
+  unexpected_special_token, role_boundary_token_present
+- *Arch supported by installed mlx-vlm:* yes (model_type muse_glimmer)
+- *Family README in installed mlx-vlm:* none
+- *Labelled fields not detected:* ["title", "description"]
+- *Unexpected special tokens:* ["&lt;|message|&gt;"]
+- *Role-boundary tokens in output:* ["&lt;|message|&gt;"]
+- *Title word count:* 0
+- *Keyword count:* 1
+- *Keywords taken verbatim from the prompt's keyword hints:* 0
+- *Token-cap degradation evidence:* ["missing_sections"]
+- *Special tokens emitted (by token id):* ["&lt;|message|&gt;"]
+- *Resolved model revision:* 865ee8de65799cc4ee406587e4b607063708f358
+- *Processor class:* mlx_vlm.models.muse_glimmer.processing_muse_glimmer.MuseGlimmerProcessor
+- *Tokenizer class:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Image processor class:* mlx_vlm.models.muse_glimmer.processing_muse_glimmer.MuseGlimmerImageProcessor
+- *Image processor settings:* patch_size=14, merge_size=2,
+  temporal_patch_size=2 (processor default)
+- *Stop reason:* max_tokens
+- *Time to first token (s; measured: input preparation, prefill, first decode step):* 8.308
+- *Peak memory at first token (GB):* 25.459
+- *Tail generated tokens (id: text):* 24: ',', 23347: ' hybrid', 98556: '
+  ferry', 368: '\n\n', 57051: "That's", 220: ' ', 981: '14', 26: '.', 47855: '
+  Ensure', 31575: ' comma'
+- *Checkpoint-declared sampling (generation_config.json):* do_sample True;
+  temperature 1.0; top_p 0.95; top_k 64
+- *Sampling settings source:* temperature: generation_config; top_p:
+  generation_config; top_k: generation_config; min_p: default;
+  repetition_penalty: default
+- *generation_config.json settings not applied (by mlx-vlm or the harness):* {"max_length":
+  131072}
+- *EOS ids declared, by file:* {"config.json": [200001, 200008], "config.json
+  text_config": 200001, "generation_config.json": [200001, 200008]}
+- *Chat template found in (the first is the one the processor uses):* chat_template.jinja
+- *Post-cleanup active memory (GB):* 0.007
+- *Post-cleanup cache memory (GB):* 0.0
+- *Prompt tokens:* 4433
+- *Prompt composition:* 4,433 = 353 text/template + 4,080 image tokens (92%;
+  exact, counted by token id in the prepared input)
+- *Checkpoint weights (GB):* 23.85
+- *Parameter count:* 30.00B (name-estimate)
+- *Quantization:* 4-bit, group 64, affine (config.json)
+- *Declared context length:* 131,072 (config.json
+  text_config.max_position_embeddings)
+- *Load active memory vs checkpoint:* 1.00x (23.86 GB vs 23.85 GB on disk)
+- *Loaded weights in memory (mx.get_array_buffer_size):* 23.85 GB; other
+  load-time allocations 0.01 GB
+- *Generation tokens:* 1000
+- *Configured EOS token ID:* 200001
+- *Configured EOS token:* &lt;|end_of_text|&gt;
+- *Auto thinking budget:* not applied: rendered prompt did not pre-open a
+  thinking block
+- *Model reproduction flags:* --model
+  mlx-community/Muse-Glimmer-30B-OptiQ-4bit --max-tokens 1000 --temperature
+  1.0 --revision 865ee8de65799cc4ee406587e4b607063708f358 --trust-remote-code
+  --seed 0 --prefill-step-size 2048 --top-p 0.95 --top-k 64
+- *Snapshot notes (neutral):* processor config missing from snapshot
+  (preprocessor_config.json, processor_config.json)
+- *System pressure snapshots (before/after; cannot rule out transient pressure during inference):* CPU
+  speed limit min 100% over 2 sample(s); memory pressure max level 1 over 2
+  sample(s); power: AC over 2 sample(s); thermal state max fair over 2
+  sample(s); GPU activity outside harness inference: max 0% at 2 instantaneous
+  check(s); activity between checks is not observed; mode snapshot
+
+#### Complete output
+
+```text
+ to=self<|message|>Create British-English catalogue metadata from the image and supplied context.
+
+Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by the image, correct conflicts, and add important visible details. Prefer image evidence when a hint conflicts, and omit uncertain details.
+
+Context: Authoritative context:
+- Capture date/time: 2026-11-28 18:06:38 UTC+01:00
+- GPS: 50.794167°N, 1.106944°W
+
+Descriptive hints:
+- Description hint: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
+- Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+
+Write:
+- a concrete 5-10-word title;
+- a 1-2-sentence factual description combining relevant context with the main visible subject, setting, action, lighting, and distinctive details;
+- 10-18 unique, comma-separated keywords covering relevant context and visible details.
+
+Return exactly these three sections and nothing else:
+Title:
+Description:
+Keywords:
+
+Need British English.
+
+Title: 5-10 words. Concrete. Maybe "Victoria of Wight Ferry Moored at Portsmouth at Night". That's 8 words? Victoria(1) of(2) Wight(3) Ferry(4) Moored(5) at(6) Portsmouth(7) at(8) Night(9). OK.
+
+Description: 1-2 sentences factual description combining relevant context with main visible subject, setting, action, lighting, distinctive details.
+
+We have capture date/time: 2026-11-28 18:06:38 UTC+01:00. GPS: 50.794167°N, 1.106944°W. Should not claim they are visible. So we can say captured on... or mention? Probably incorporate date/time as authoritative fact. "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored..." The hint says hybrid-energy car and passenger ferry. Image shows WIGHTLINK logo, VICTORIA OF WIGHT PORTSMOUTH. Yes. Moored at terminal berth in Portsmouth at night, brightly illuminated. Visible details: dockside lights, interior fixtures lit, gangway (?) there is a gangway structure, mooring posts, water reflections, another vessel WD 47 on left, building on right, street lamp. Also "HYBRID ENERGY" visible on hull. Distinctive details: illuminated windows, lifeboat on deck, tall mast.
+
+We must prefer image evidence when hint conflicts. Hint says brightly illuminated by dockside lights and interior fixtures. True.
+
+Make description 1-2 sentences.
+
+Maybe: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at a Portsmouth terminal berth at night on 28 November 2026, its white superstructure and illuminated passenger decks lit by dockside lighting and interior lights with reflections on the water. The ferry is alongside a pier with mooring posts and a passenger gangway, with a smaller vessel moored nearby and waterfront buildings in the background.
+
+That's two sentences. Could include GPS? Might be too much. Could mention location coordinates? Probably not necessary but could be part of description? The instruction: combining relevant context with main visible subject, setting, action, lighting, and distinctive details. Relevant context includes capture date/time and GPS. Maybe include date. GPS maybe not needed in description but can be implied by Portsmouth. Might be okay to omit GPS from description, but it's authoritative fact. Might be okay to just use date. Might include location. Probably safe to mention captured at Portsmouth, which matches GPS.
+
+Better to keep one sentence? 1-2 sentences.
+
+Keywords: 10-18 unique comma-separated keywords covering relevant context and visible details.
+
+Keyword hints list: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+
+We need 10-18 unique. Use some. Also add hybrid ferry? maybe Hybrid energy. Add illuminated windows? Add dockside lights? Add water reflections etc.
+
+Let's create keywords: Wightlink, Victoria of Wight, ferry, Portsmouth, dock, mooring, night, nightscape, harbour, vessel, ship, water reflections, gangway, mooring posts, hybrid ferry
+
+That's 14. Ensure comma
 ```
 
 </details>
@@ -420,21 +462,23 @@ Description
 - *Unexpected special tokens:* ["&lt;|message_model|&gt;",
   "&lt;|content_thinking|&gt;"]
 - *Role-boundary tokens in output:* ["&lt;|message_model|&gt;"]
-- *Token-cap degradation evidence:* ["missing_sections", "unfinished_list"]
+- *Percent of words in four-word runs copied from the description hint:* 5
+- *Text compared with the description hint:* answer
+- *Token-cap degradation evidence:* ["missing_sections"]
 - *Special tokens emitted (by token id):* ["&lt;|message_model|&gt;",
   "&lt;|content_thinking|&gt;"]
 - *Resolved model revision:* c9d028302cd0f035fdf8e7e91f089a4ce94d2195
 - *Processor class:* mlx_vlm.models.inkling2.processing_inkling2.Inkling2Processor
-- *Tokenizer class:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Tokenizer class:* mlx_vlm.models.inkling2.processing_inkling2._Inkling2Tokenizer
 - *Image processor class:* mlx_vlm.models.inkling2.processing_inkling2.Inkling2ImageProcessor
 - *Image processor settings:* size={"height": 40, "width": 40}
   (processor_config.json image_processor)
 - *Stop reason:* max_tokens
-- *Time to first token (s; measured: input preparation, prefill, first decode step):* 0.444
-- *Peak memory at first token (GB):* 21.539
-- *Tail generated tokens (id: text):* 157633: ' sections', 13: '.', 151860: '
-  Use', 160866: ' Title', 25: ':', 11: ',', 155770: ' Description', 25: ':',
-  11: ',', 220: ' '
+- *Time to first token (s; measured: input preparation, prefill, first decode step):* 83.332
+- *Peak memory at first token (GB):* 35.263
+- *Tail generated tokens (id: text):* 12: '-', 68073: '18', 151405: ' unique',
+  157245: ' comma', 12: '-', 101417: 'separated', 13: '.', 179196: ' Must',
+  154154: ' cover', 151004: ' context'
 - *Checkpoint-declared sampling (generation_config.json):* do_sample True;
   temperature 1.0
 - *Sampling settings source:* temperature: generation_config; top_p: default;
@@ -442,10 +486,10 @@ Description
 - *EOS ids declared, by file:* {"config.json": 200006,
   "generation_config.json": 200006}
 - *Chat template found in (the first is the one the processor uses):* chat_template.jinja
-- *Post-cleanup active memory (GB):* 0.016
+- *Post-cleanup active memory (GB):* 0.017
 - *Post-cleanup cache memory (GB):* 0.0
-- *Prompt tokens:* 318
-- *Prompt composition:* 318 = 126 text/template + 192 image tokens (60%;
+- *Prompt tokens:* 35605
+- *Prompt composition:* 35,605 = 355 text/template + 35,250 image tokens (99%;
   exact, counted by token id in the prepared input)
 - *Checkpoint weights (GB):* 19.53
 - *Load active memory vs checkpoint:* 1.00x (19.54 GB vs 19.53 GB on disk)
@@ -462,34 +506,134 @@ Description
   --prefill-step-size 2048 --top-p 1.0 --top-k 0
 - *System pressure snapshots (before/after; cannot rule out transient pressure during inference):* CPU
   speed limit min 100% over 2 sample(s); memory pressure max level 1 over 2
-  sample(s); power: AC over 2 sample(s); thermal state max nominal over 2
+  sample(s); power: AC over 2 sample(s); thermal state max fair over 2
   sample(s); GPU activity outside harness inference: max 0% at 2 instantaneous
   check(s); activity between checks is not observed; mode snapshot
 
 #### Complete output
 
 ```text
-<|message_model|><|content_thinking|>The user wants British-English catalogue metadata based on the image. Need only clearly visible facts. Need be careful: species? The image shows cats clearly. But instruction says omit unsupported species. However species is clearly visible: two cats. It says omit unsupported identity, location, event, brand, species — hmm "species" listed as unsupported? They say omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. But cats are clearly visible; maybe species should be omitted? It says using only clearly visible facts, omit uncertain details and unsupported identity, location, event, brand, species, period, or intent. So explicitly species should be omitted even if visible? The phrase says omit ... species ... So I should not state "cat"? That seems odd because main subject is cats. But the instruction explicitly lists species as a category to omit. Maybe they want not to identify breed, only visual. But main subject is two tabby cats; species is arguably supported. However the user specifically includes species in omit list. Need follow: omit species. Can describe as "two striped felines"? That still implies species. Better maybe "two tabby cats"? Let's parse carefully.
+<|message_model|><|content_thinking|>The user wants British-English catalogue metadata from the image and context. Need produce exact three sections.
 
-"Create British-English catalogue metadata using only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent."
+Need analyze image content carefully. Image shows large modern passenger/car ferry moored alongside dock at night. Night port, illuminated. Visible text on hull: "VIC... ?" Actually image includes mirrored/duplicated? Let's inspect visually.
 
-This is a style instruction likely from benchmark: don't guess identity/location/event/brand/species/period/intent. But if the image clearly shows cats, saying species is clearly visible, not unsupported. The benchmark may intend to prevent identifying real people etc. "species" likely refers to animals/people? They say unsupported species maybe for unknown animals. But here species obvious. Yet the user specifically says omit species; safest is to avoid explicitly naming species/breeds. Use "two sleepy striped animals"? That's awkward and perhaps implies animal. Could use "two reclining striped felines" no.
+Image: night scene, large ferry docked, with white/grey hull, multiple decks with lit windows/balconies, orange/wood slatted superstructure, glass accommodation. On right side hull text "VICTORIA OF WIGHT" and "PORTSMOUTH". Dock/pier with mooring posts, gangways/jet-ski? There is a small boat lower-left with yellow fenders, left edge. Water with reflections. Helicopter? top left? Let's focus.
 
-Need produce British English. No brand: remotes maybe have visible colored buttons but brand not readable; omit brand. No location: pink sofa/blanket? Location is "sofa" setting can be described as setting; location (where) not. It says omit location, but setting can be described: magenta/pink fabric. We can say "a pink upholstered surface". That's setting not geographic location.
+The image appears to have a mirror effect / glass reflection overlay with a vertical pole on right, maybe shot through a glass façade. There is bright lamp glare upper right. Text may be mirrored/doubled. But authoritative context says Victoria of Wight moored at terminal berth in Portsmouth at night. Keyword hints include British keywords. Need generate metadata.
 
-Need 5-10 word concrete title. Something like "Two striped animals resting on a pink fabric surface". 7 words? Two(1) striped2 animals3 resting4 on5 a6 pink7 fabric8 surface9. Good.
+Need title 5-10 words concrete British English. Something like "Victoria of Wight ferry moored at Portsmouth terminal at night". Count: Victoria(1) of2 Wight3 ferry4 moored5 at6 Portsmouth7 terminal8 at9 night10. Good.
 
-Description 1-2 sentences factual: "Two tabby-striped felines are curled asleep on a bright pink upholstered seat, with two remote controls tucked between them. The left animal lies along the edge with its paw stretched outward; the larger right animal rests on its belly with hind legs extended to the side." This names felines/tabby maybe species/breed. Need avoid species? Could say "two striped sheltered animals"? Hmm.
+Description 1-2 sentences factual. Combine context with main visible subject, setting, action, lighting, distinctive details. Need not claim capture date/time or GPS visible. Could say: "The Wightlink hybrid-energy passenger ferry Victoria of Wight is moored alongside the Portsmouth terminal berth at night, lit by warm cabin and dockside lights, with illuminated decks, slatted superstructure and bright reflections on the rippled water." Need maybe mention " hybrid-energy" from context (hint says hybrid-energy) supported by description hint and context? The authoritative context only gives date/time/GPS, descriptive hint says hybrid-energy. It is acceptable to use context? User says supplied context and image; descriptive hints may be incomplete/wrong. Description hint: "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored..." That's a hint, not authoritative? It says Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by image, correct conflicts, and add important visible details. So "hybrid-energy car and passenger ferry" comes from hint; image supports ferry/car? It shows ferry with car deck? We can retain as context but maybe avoid overclaim? Since description hint is supplied context and likely true (Wightlink Victoria of Wight). We can say "passenger ferry" rather than hybrid-energy car if uncertain, but hint explicitly says it. Image shows car/passenger? There is text on hull maybe "Deck 1" etc, large hull, class? It is a ro-pax ferry. Use "Wightlink passenger ferry" safe. Could include hybrid-energy as context? Better not claim hybrid if image doesn't show. But user likely expects metadata from hint. The context only lists date/GPS; hints list description/keywords. Need create British-English catalogue metadata; can use hints.retain details supported by image. "hybrid-energy" not visible; omit or say "Wightlink" maybe visible via name? "Wightlink" is in hint not image? There is text Wightlink on hull? Actually image large hull characters appear mirrored/reversed? I see on hull center maybe "WIGHT LINK" large letters? Looking at image, along grey hull there are large dark capitals "WIGHT LINK" but reversed/mirrored? Let's parse: left-center hull has orange-ish wall with vertical slits; behind/under it large black letters maybe "WIGTLINK"? On right glass/mirror there is "VICTORIA OF WIGHT" and "PORTSMOUTH" clear but right side perhaps mirrored reflection. It likely shows both names: on hull "VICTORIA OF WIGHT" and "PORTSMOUTH". The left side of ship hull has big letters "WIGHT LINK" maybe. So Wightlink supported.
 
-Cats are the main subject; excluding species would make description impossible. I think clearly visible facts include two cats; species isn't "unsupported". The omit list likely means don't name real-world species if not known? But cats are unmistakable. The final answer can say "two cats" despite list. The benchmark likely evaluates factuality; omitting cats would be weird.
+Need keywords 10-18 unique comma-separated. Must cover context
+```
 
-Need keywords 10-18 unique comma-separated. Keywords can include "sleeping", "tabby", "pink", "sofa", "remote control", "striped", "fabric", "paws", "toy"? There's a dark feather/tail on left maybe cat tail; not toy. Keywords: two cats, tabby stripes, pink upholstery, remote controls, sleeping, stretched paws, relaxed posture, indoor setting, close-up, magenta fabric. Need 10-18. British spelling: upholstery? "sofa" ok. No brand. "遥控" no.
+</details>
 
-Need exact sections and nothing else. Ensure title 5-10 words. Description 1-2 sentences. Keywords comma-separated.
+<a id="diagnostic-mlx-community-minicpm-o-45-4bit"></a>
 
-Need be cautious "cats" species maybe. I'll include "cats" because clear. British English: "upholstered" etc. Avoid "sofa" location? fine.
+<details>
+<summary>mlx-community/MiniCPM-o-4_5-4bit — major concerns — cut off at token limit; incomplete thinking block</summary>
 
-Need final only exactly sections. Use Title:, Description:, 
+### mlx-community/MiniCPM-o-4_5-4bit
+
+#### Execution and provenance
+
+- *Execution:* completed
+- *Mechanical checks:* major concerns
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* observation needs reproduction
+- *Observations:* token_cap_truncation, thinking_trace_incomplete
+- *Arch supported by installed mlx-vlm:* yes (model_type minicpmo)
+- *Family README in installed mlx-vlm:* mlx_vlm/models/minicpmo/README.md
+  (read before filing)
+- *Thinking trace markers:* ["&lt;think&gt;"]
+- *Title word count:* 9
+- *Keyword count:* 28
+- *Keywords taken verbatim from the prompt's keyword hints:* 15
+- *Percent of words in four-word runs copied from the description hint:* 22
+- *Text compared with the description hint:* description
+- *Token-cap degradation evidence:* ["incomplete_thinking_trace"]
+- *Resolved model revision:* 592c09d85e7bffbc8f8e45a417aa8e9a96119814
+- *Processor class:* mlx_vlm.models.minicpmo.processing_minicpmo.MiniCPMOProcessor
+- *Tokenizer class:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
+- *Image processor class:* mlx_vlm.models.minicpmo.processing_minicpmo.MiniCPMOImageProcessor
+- *Image processor settings:* patch_size=14 (processor_config.json
+  image_processor)
+- *Stop reason:* max_tokens
+- *Time to first token (s; measured: input preparation, prefill, first decode step):* 0.723
+- *Peak memory at first token (GB):* 6.974
+- *Tail generated tokens (id: text):* 20844: ' keywords', 7241: ' unless',
+  279: ' the', 2168: ' image', 4933: ' shows', 432: ' it', 13: '.', 576: '
+  The', 2168: ' image', 2578: ' might'
+- *Checkpoint-declared sampling (generation_config.json):* do_sample True;
+  temperature 0.6; top_p 0.95; top_k 20
+- *Sampling settings source:* temperature: generation_config; top_p:
+  generation_config; top_k: generation_config; min_p: default;
+  repetition_penalty: default
+- *EOS ids declared, by file:* {"config.json": [151645, 151643],
+  "generation_config.json": [151645, 151643]}
+- *Chat template found in (the first is the one the processor uses):* chat_template.jinja
+- *Post-cleanup active memory (GB):* 0.005
+- *Post-cleanup cache memory (GB):* 0.0
+- *Prompt tokens:* 392
+- *Prompt composition:* 392 = 327 text/template (tokenizer-exact) + 65
+  non-text (17%, image/audio expansion)
+- *Checkpoint weights (GB):* 6.14
+- *Quantization:* 4-bit, group 64, affine (config.json)
+- *Declared context length:* 40,960 (config.json max_position_embeddings)
+- *Load active memory vs checkpoint:* 1.00x (6.15 GB vs 6.14 GB on disk)
+- *Loaded weights in memory (mx.get_array_buffer_size):* 6.14 GB; other
+  load-time allocations 0.00 GB
+- *Generation tokens:* 1000
+- *Configured EOS token ID:* 151645
+- *Configured EOS token:* &lt;|im_end|&gt;
+- *Auto thinking budget:* not applied: rendered prompt did not pre-open a
+  thinking block
+- *Model reproduction flags:* --model mlx-community/MiniCPM-o-4_5-4bit
+  --max-tokens 1000 --temperature 0.6 --revision
+  592c09d85e7bffbc8f8e45a417aa8e9a96119814 --trust-remote-code --seed 0
+  --prefill-step-size 2048 --top-p 0.95 --top-k 20
+- *System pressure snapshots (before/after; cannot rule out transient pressure during inference):* CPU
+  speed limit min 100% over 2 sample(s); memory pressure max level 1 over 2
+  sample(s); power: AC over 2 sample(s); thermal state max fair over 2
+  sample(s); GPU activity outside harness inference: max 0% at 2 instantaneous
+  check(s); activity between checks is not observed; mode snapshot
+
+#### Complete output
+
+```text
+<think>
+User is asking to create British-English catalogue metadata from an image and some context. The goal is to follow a specific format with a title, description, and keywords.
+
+First, I need to look at the image. It shows a large ferry, the Victoria of Wight, docked at night. The ferry is illuminated, with lights on both the vessel and the dock. There's a reflection in the water. The setting is a port, likely Portsmouth, as per the context. The ferry is moored, and there are structures around it, like gangways or terminal buildings.
+
+Now, the context provides capture date/time (2026-11-28 18:06:38 UTC+01:00) and GPS coordinates (50.794167°N, 1.106944°W). The descriptive hint mentions it's the Wightlink hybrid-energy ferry moored at Portsmouth at night, illuminated.
+
+For the title, it should be concise, 5-10 words. Maybe something like "Victoria of Wight Ferry Moored at Night in Portsmouth."
+
+The description should be factual, combining context and visible details. The ferry is the main subject, docked at night, illuminated, with water reflections. Mention the Wightlink, hybrid-energy, but only if visible or implied. Since the context says it's hybrid-energy, but does the image show that? The image might not explicitly state it, but the context is authoritative, so I can include it if it's part of the supplied context. Wait, the instructions say: "Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible." So I shouldn't say "as seen in the image" for those, but other details like the ferry's name and appearance should be based on visible evidence.
+
+Looking at the image: the ferry is clearly the Victoria of Wight, as written on its side. It's docked, night scene, lights on, water reflection. So the description should state that the Victoria of Wight is moored at the terminal, illuminated at night, with reflections.
+
+Keywords should be 10-18 unique, comma-separated. From the hints and image: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections.
+
+Wait, the keyword hints include those. Also, "Wightlink" is mentioned in the context and might be visible? The ferry name is Victoria of Wight, and Wightlink is the operator. The context says "Wightlink hybrid-energy car and passenger ferry", so maybe include Wightlink as a keyword if it's relevant. But does the image show Wightlink? The side of the ferry has "WIGHTLINK" written, so yes. So that's visible.
+
+Also, "hybrid-energy" is in the context, but is it visible? Probably not, but since the context is authoritative, maybe include it as a keyword if it's part of the supplied context. Wait, the instruction says: "descriptive hints may be incomplete or wrong; retain details supported by the image, correct conflicts, and add important visible details. Omit uncertain details." So if the hybrid-energy is part of the context, but not visible, maybe not include it as a keyword unless the image supports it. But the context says it's hybrid-energy, and the descriptive hint mentions it. However, the user's instruction is to use image evidence when hints conflict. Since the image might not show the hybrid aspect, perhaps omit that unless visible. But the ferry's name and operator are visible.
+
+So compiling:
+
+Title: Victoria of Wight Ferry Moored at Night in Portsmouth
+
+Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth's terminal at night, brightly lit with reflections shimmering on the water's surface.
+
+Keywords: Ferry, Dock, Mooring, Night, Portsmouth, Victoria of Wight, Water Reflections, Harbor, Docking, Ship, Wightlink, Illuminated, Terminal, Nighttime, Seascape, Transportation, Vessel, Gangway
+
+Wait, let me count: that's 17, which is within 10-18. Also, check for uniqueness. All seem distinct based on the image and context.
+
+Make sure not to include anything not visible or not in context. For example, "hybrid-energy" isn't visible, so omit unless the image has a sign or something. Since the context says it's hybrid-energy, but the instruction says to rely on image evidence when hints conflict, and since it's not visible, I should omit it from keywords unless the image shows it. The image might
 ```
 
 </details>
@@ -505,54 +649,52 @@ echo, cap hits) and hint reuse (text or keywords repeated from the prompt's
 hints, which is allowed and not in itself a fault) inform model selection;
 complete evidence is in the model gallery.
 
-| Model                                         | Mechanical checks | Observations                 |
-|-----------------------------------------------|-------------------|------------------------------|
-| mlx-community/FastVLM-0.5B-bf16               | major concerns    | labelled fields not detected |
-| mlx-community/nanoLLaVA-1.5-4bit              | major concerns    | labelled fields not detected |
-| mlx-community/diffusiongemma-26B-A4B-it-mxfp8 | concerns detected | duplicate keywords           |
-| mlx-community/gemma-4-26b-a4b-it-4bit         | concerns detected | duplicate keywords           |
+| Model                                         | Mechanical checks | Observations                             |
+|-----------------------------------------------|-------------------|------------------------------------------|
+| mlx-community/FastVLM-0.5B-bf16               | major concerns    | labelled fields not detected             |
+| mlx-community/MolmoPoint-8B-4bit              | major concerns    | labelled fields not detected             |
+| mlx-community/nanoLLaVA-1.5-4bit              | major concerns    | labelled fields not detected             |
+| mlx-community/diffusiongemma-26B-A4B-it-mxfp8 | concerns detected | duplicate keywords; prompt hint repeated |
+| mlx-community/Phi-3.5-vision-instruct-bf16    | concerns detected | duplicate keywords                       |
+| mlx-community/Qwen3.6-35B-A3B-4bit            | concerns detected | duplicate keywords                       |
+| mlx-community/granite-4.0-3b-vision-4bit      | concerns detected | prompt hint repeated                     |
+| mlx-community/MiniCPM-V-4.7-1B-4bit           | concerns detected | prompt hint repeated                     |
+| sahilchachra/LensVLM-9B-MXFP4                 | concerns detected | prompt hint repeated                     |
 
 ## Context for completions without detected concerns
 
 <details>
 <summary>Completions without detected concerns</summary>
 
-| Model                                                       | Runtime identity                                             | Performance                                         |
-|-------------------------------------------------------------|--------------------------------------------------------------|-----------------------------------------------------|
-| ibm-granite/granite-vision-4.1-4b                           | rev 12e928afb004; Granite4VisionProcessor; stop completed    | 734 prompt / 56 generated; 63.7 tok/s; 9.7 GB peak  |
-| LiquidAI/LFM2.5-VL-450M-MLX-bf16                            | rev ed71acdae079; Lfm2VlProcessor; stop completed            | 350 prompt / 47 generated; 569 tok/s; 1.3 GB peak   |
-| mlx-community/AREX-2-4bit                                   | rev 02551ee54839; Qwen3VLProcessor; stop completed           | 461 prompt / 551 generated; 32.4 tok/s; 17 GB peak  |
-| mlx-community/aya-vision-8b-4bit                            | rev 3e679b3e08f0; AyaVisionOutputProcessor; stop completed   | 2909 prompt / 82 generated; 102 tok/s; 6.6 GB peak  |
-| mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit            | rev 846ea5576854; Ernie4_5_VLProcessor; stop completed       | 545 prompt / 495 generated; 116 tok/s; 19 GB peak   |
-| mlx-community/gemma-4-12B-it-4bit                           | rev 73bcf09092aa; Gemma4UnifiedProcessor; stop completed     | 390 prompt / 84 generated; 63.3 tok/s; 7.5 GB peak  |
-| mlx-community/gemma-4-e4b-it-4bit                           | rev 475b9088d297; Gemma4Processor; stop completed            | 386 prompt / 72 generated; 124 tok/s; 6.0 GB peak   |
-| mlx-community/GLM-4.6V-Flash-4bit                           | rev bd7b20686e8c; Glm46VProcessor; stop completed            | 495 prompt / 499 generated; 82.6 tok/s; 8.0 GB peak |
-| mlx-community/granite-4.0-3b-vision-4bit                    | rev 70fe1d89f42c; Granite4VisionProcessor; stop completed    | 734 prompt / 68 generated; 186 tok/s; 4.7 GB peak   |
-| mlx-community/InternVL3-14B-4bit                            | rev 26328eaab82c; InternVLChatProcessor; stop completed      | 3435 prompt / 87 generated; 55.4 tok/s; 10 GB peak  |
-| mlx-community/LFM2.5-VL-3B-OptiQ-4bit                       | rev b6311011d95c; Lfm2VlProcessor; stop completed            | 344 prompt / 77 generated; 220 tok/s; 3.6 GB peak   |
-| mlx-community/MiniCPM-o-4_5-4bit                            | rev 592c09d85e7b; MiniCPMOProcessor; stop completed          | 173 prompt / 368 generated; 105 tok/s; 7.0 GB peak  |
-| mlx-community/MiniCPM-V-4.7-1B-4bit                         | rev 13caa569f70e; MiniCPMV4_7Processor; stop completed       | 330 prompt / 368 generated; 325 tok/s; 3.5 GB peak  |
-| mlx-community/MiniCPM-V-4.7-35B-A3B-4bit                    | rev 0e3b706c1599; MiniCPMV4_7Processor; stop completed       | 330 prompt / 477 generated; 87.7 tok/s; 24 GB peak  |
-| mlx-community/Ministral-3-14B-Instruct-2512-mxfp4           | rev 7c992876448f; Mistral3Processor; stop completed          | 1070 prompt / 81 generated; 69.9 tok/s; 8.9 GB peak |
-| mlx-community/Ministral-3-3B-Instruct-2512-4bit             | rev a962dcb09eee; Mistral3Processor; stop completed          | 1069 prompt / 103 generated; 212 tok/s; 3.7 GB peak |
-| mlx-community/Mistral-Small-4-119B-2603-4bit                | rev 87b124920773; Mistral3Processor; stop completed          | 549 prompt / 82 generated; 93.1 tok/s; 69 GB peak   |
-| mlx-community/Molmo2-8B-4bit                                | rev 4fcbe9265776; Molmo2Processor; stop completed            | 873 prompt / 124 generated; 73.6 tok/s; 7.9 GB peak |
-| mlx-community/MolmoPoint-8B-4bit                            | rev 9bab196f867c; MolmoPointProcessor; stop completed        | 860 prompt / 70 generated; 31.4 tok/s; 12 GB peak   |
-| mlx-community/North-Micro-Vision-Instruct-4bit              | rev 87466363e6c5; CohereCompassProcessor; stop completed     | 418 prompt / 57 generated; 266 tok/s; 3.3 GB peak   |
-| mlx-community/Phi-3.5-vision-instruct-bf16                  | rev d8da684308c2; Phi3VProcessor; stop completed             | 883 prompt / 94 generated; 59.0 tok/s; 9.1 GB peak  |
-| mlx-community/Qwen3-Omni-30B-A3B-Instruct-4bit              | rev 93b3cbddd65e; Qwen3OmniMoeProcessor; stop completed      | 409 prompt / 87 generated; 95.3 tok/s; 23 GB peak   |
-| mlx-community/Qwen3-VL-30B-A3B-Instruct-4bit                | rev 0555d34cb1ed; Qwen3VLProcessor; stop completed           | 409 prompt / 97 generated; 135 tok/s; 19 GB peak    |
-| mlx-community/Qwen3-VL-8B-Instruct-4bit                     | rev defcdea7cc7a; Qwen3VLProcessor; stop completed           | 409 prompt / 60 generated; 106 tok/s; 6.8 GB peak   |
-| mlx-community/Qwen3.5-35B-A3B-4bit                          | rev 1e20fd8d4205; Qwen3VLProcessor; stop completed           | 419 prompt / 768 generated; 129 tok/s; 21 GB peak   |
-| mlx-community/Qwen3.6-35B-A3B-4bit                          | rev 38740b847e4c; Qwen3VLProcessor; stop completed           | 419 prompt / 909 generated; 130 tok/s; 21 GB peak   |
-| mlx-community/Qwen3.8-27B-nvfp4                             | rev f9cb64950546; Qwen3VLProcessor; stop completed           | 461 prompt / 640 generated; 32.6 tok/s; 17 GB peak  |
-| mlx-community/SmolVLM2-2.2B-Instruct-mlx                    | rev 844516024a1c; SmolVLMProcessor; stop completed           | 1204 prompt / 31 generated; 125 tok/s; 5.6 GB peak  |
-| nativ-community/Mage-VL-OptiQ-4bit                          | rev 4f0a424370e5; MageVLProcessor; stop completed            | 420 prompt / 88 generated; 153 tok/s; 5.3 GB peak   |
-| nativ-community/Mistral-Small-3.2-24B-Instruct-2506-4bit    | rev bdbeb0d8c89e; Mistral3Processor; stop completed          | 538 prompt / 87 generated; 36.5 tok/s; 16 GB peak   |
-| nativ-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-4bit | rev 75c89904e1c2; NemotronHNanoOmniProcessor; stop completed | 421 prompt / 879 generated; 166 tok/s; 21 GB peak   |
-| nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4         | rev ae1368329b1f; NemotronHNanoOmniProcessor; stop completed | 420 prompt / 797 generated; 31.0 tok/s; 81 GB peak  |
-| sahilchachra/LensVLM-9B-MXFP4                               | rev 23ae80ae9a7d; Qwen3VLProcessor; stop completed           | 419 prompt / 198 generated; 103 tok/s; 6.7 GB peak  |
-| TechnoBaptist/Ternary-Bonsai-2-27B-mlx-2bit                 | rev 498775b03b55; Qwen3VLProcessor; stop completed           | 461 prompt / 517 generated; 42.7 tok/s; 11 GB peak  |
+| Model                                                       | Runtime identity                                             | Performance                                           |
+|-------------------------------------------------------------|--------------------------------------------------------------|-------------------------------------------------------|
+| ibm-granite/granite-vision-4.1-4b                           | rev 12e928afb004; Granite4VisionProcessor; stop completed    | 1528 prompt / 90 generated; 64.4 tok/s; 9.8 GB peak   |
+| LiquidAI/LFM2.5-VL-450M-MLX-bf16                            | rev ed71acdae079; Lfm2VlProcessor; stop completed            | 2636 prompt / 91 generated; 516 tok/s; 1.7 GB peak    |
+| mlx-community/AREX-2-4bit                                   | rev 02551ee54839; Qwen3VLProcessor; stop completed           | 16704 prompt / 694 generated; 29.5 tok/s; 21 GB peak  |
+| mlx-community/aya-vision-8b-4bit                            | rev 3e679b3e08f0; AyaVisionOutputProcessor; stop completed   | 2439 prompt / 126 generated; 100.0 tok/s; 6.5 GB peak |
+| mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit            | rev 846ea5576854; Ernie4_5_VLProcessor; stop completed       | 1618 prompt / 573 generated; 136 tok/s; 19 GB peak    |
+| mlx-community/gemma-4-12B-it-4bit                           | rev 73bcf09092aa; Gemma4UnifiedProcessor; stop completed     | 605 prompt / 116 generated; 62.2 tok/s; 7.8 GB peak   |
+| mlx-community/gemma-4-26b-a4b-it-4bit                       | rev 0d77464eeb23; Gemma4Processor; stop completed            | 605 prompt / 97 generated; 124 tok/s; 16 GB peak      |
+| mlx-community/gemma-4-e4b-it-4bit                           | rev 475b9088d297; Gemma4Processor; stop completed            | 601 prompt / 85 generated; 122 tok/s; 5.9 GB peak     |
+| mlx-community/GLM-4.6V-Flash-4bit                           | rev bd7b20686e8c; Glm46VProcessor; stop completed            | 6339 prompt / 521 generated; 74.2 tok/s; 8.8 GB peak  |
+| mlx-community/InternVL3-14B-4bit                            | rev 26328eaab82c; InternVLChatProcessor; stop completed      | 2630 prompt / 111 generated; 56.5 tok/s; 10 GB peak   |
+| mlx-community/LFM2.5-VL-3B-OptiQ-4bit                       | rev b6311011d95c; Lfm2VlProcessor; stop completed            | 2628 prompt / 117 generated; 213 tok/s; 3.9 GB peak   |
+| mlx-community/MiniCPM-V-4.7-35B-A3B-4bit                    | rev 0e3b706c1599; MiniCPMV4_7Processor; stop completed       | 941 prompt / 917 generated; 86.8 tok/s; 25 GB peak    |
+| mlx-community/Ministral-3-14B-Instruct-2512-mxfp4           | rev 7c992876448f; Mistral3Processor; stop completed          | 2593 prompt / 114 generated; 67.0 tok/s; 12 GB peak   |
+| mlx-community/Ministral-3-3B-Instruct-2512-4bit             | rev a962dcb09eee; Mistral3Processor; stop completed          | 2592 prompt / 119 generated; 194 tok/s; 6.4 GB peak   |
+| mlx-community/Mistral-Small-4-119B-2603-4bit                | rev 87b124920773; Mistral3Processor; stop completed          | 2072 prompt / 106 generated; 80.1 tok/s; 71 GB peak   |
+| mlx-community/Molmo2-8B-4bit                                | rev 4fcbe9265776; Molmo2Processor; stop completed            | 1529 prompt / 155 generated; 71.5 tok/s; 8.1 GB peak  |
+| mlx-community/North-Micro-Vision-Instruct-4bit              | rev 87466363e6c5; CohereCompassProcessor; stop completed     | 4065 prompt / 163 generated; 214 tok/s; 3.8 GB peak   |
+| mlx-community/Qwen3-Omni-30B-A3B-Instruct-4bit              | rev 93b3cbddd65e; Qwen3OmniMoeProcessor; stop completed      | 12844 prompt / 119 generated; 74.4 tok/s; 26 GB peak  |
+| mlx-community/Qwen3-VL-30B-A3B-Instruct-4bit                | rev 0555d34cb1ed; Qwen3VLProcessor; stop completed           | 16648 prompt / 134 generated; 92.8 tok/s; 23 GB peak  |
+| mlx-community/Qwen3-VL-8B-Instruct-4bit                     | rev defcdea7cc7a; Qwen3VLProcessor; stop completed           | 16648 prompt / 108 generated; 70.4 tok/s; 11 GB peak  |
+| mlx-community/Qwen3.5-35B-A3B-4bit                          | rev 1e20fd8d4205; Qwen3VLProcessor; stop completed           | 16662 prompt / 938 generated; 116 tok/s; 25 GB peak   |
+| mlx-community/Qwen3.8-27B-nvfp4                             | rev f9cb64950546; Qwen3VLProcessor; stop completed           | 16704 prompt / 958 generated; 27.9 tok/s; 21 GB peak  |
+| nativ-community/Mage-VL-OptiQ-4bit                          | rev 4f0a424370e5; MageVLProcessor; stop completed            | 4157 prompt / 120 generated; 132 tok/s; 5.4 GB peak   |
+| nativ-community/Mistral-Small-3.2-24B-Instruct-2506-4bit    | rev bdbeb0d8c89e; Mistral3Processor; stop completed          | 1123 prompt / 94 generated; 35.8 tok/s; 18 GB peak    |
+| nativ-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-4bit | rev 75c89904e1c2; NemotronHNanoOmniProcessor; stop completed | 3651 prompt / 890 generated; 163 tok/s; 23 GB peak    |
+| nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4         | rev ae1368329b1f; NemotronHNanoOmniProcessor; stop completed | 3650 prompt / 919 generated; 30.5 tok/s; 87 GB peak   |
+| TechnoBaptist/Ternary-Bonsai-2-27B-mlx-2bit                 | rev 498775b03b55; Qwen3VLProcessor; stop completed           | 16704 prompt / 774 generated; 35.0 tok/s; 17 GB peak  |
 
 </details>
 
@@ -561,20 +703,30 @@ complete evidence is in the model gallery.
 ### Reproduction inputs
 
 - *Image format:* JPEG
-- *Image dimensions:* 640 x 480 pixels
-- *Image size:* 173,131 bytes
-- *Image SHA-256:* dea9e7ef97386345f7cff32f9055da4982da5471c48d575146c796ab4563b04e
+- *Image dimensions:* 9,984 x 5,616 pixels
+- *Image size:* 60,414,119 bytes
+- *Image SHA-256:* 50066338707e261bec4fa191aadec08be68b15c0b6e77c5e0b75d2225f06c00a
 
 <details>
 <summary>Exact prompt</summary>
 
 ```text
-Create British-English catalogue metadata using only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent.
+Create British-English catalogue metadata from the image and supplied context.
+
+Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by the image, correct conflicts, and add important visible details. Prefer image evidence when a hint conflicts, and omit uncertain details.
+
+Context: Authoritative context:
+- Capture date/time: 2026-11-28 18:06:38 UTC+01:00
+- GPS: 50.794167°N, 1.106944°W
+
+Descriptive hints:
+- Description hint: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
+- Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
 
 Write:
 - a concrete 5-10-word title;
-- a 1-2-sentence factual description of the main subject, setting, action, lighting, and distinctive details;
-- 10-18 unique, comma-separated keywords.
+- a 1-2-sentence factual description combining relevant context with the main visible subject, setting, action, lighting, and distinctive details;
+- 10-18 unique, comma-separated keywords covering relevant context and visible details.
 
 Return exactly these three sections and nothing else:
 Title:
@@ -588,10 +740,10 @@ The original local input is not published, so this report does not claim a
 complete reproduction command. Use a shareable equivalent image or add the
 original image before filing.
 
-- *Retained preview:* <https://raw.githubusercontent.com/jrp2014/check_models/main/src/output/reports/assets/source-image-c4aeb8d18432656f.jpg>
-- *Preview dimensions:* 640 x 480 pixels
-- *Preview size:* 63,187 bytes
-- *Preview SHA-256:* c4aeb8d18432656f38f690facffbfa90ad3966dc2113a675025d1231a7c5747b
+- *Retained preview:* <https://raw.githubusercontent.com/jrp2014/check_models/main/src/output/reports/assets/source-image-5f12471ad0289aec.jpg>
+- *Preview dimensions:* 1,024 x 576 pixels
+- *Preview size:* 109,156 bytes
+- *Preview SHA-256:* 5f12471ad0289aec014c2f883b22a211222a6d5ed26e003d1cbfb5289d5642ed
 
 Shareable stand-in: the retained gallery preview is a downscaled re-encoding
 of the original, so an observation reproduced on it must be reported as
@@ -602,14 +754,24 @@ native mlx-vlm process.
 
 ```bash
 set -euo pipefail
-curl --fail --location --output repro-image.jpg https://raw.githubusercontent.com/jrp2014/check_models/main/src/output/reports/assets/source-image-c4aeb8d18432656f.jpg
-printf '%s\n' 'c4aeb8d18432656f38f690facffbfa90ad3966dc2113a675025d1231a7c5747b  repro-image.jpg' | shasum -a 256 --check
-python -m mlx_vlm.generate --verbose --model MODEL_ID --image repro-image.jpg --prompt 'Create British-English catalogue metadata using only clearly visible facts. Omit uncertain details and unsupported identity, location, event, brand, species, period, or intent.
+curl --fail --location --output repro-image.jpg https://raw.githubusercontent.com/jrp2014/check_models/main/src/output/reports/assets/source-image-5f12471ad0289aec.jpg
+printf '%s\n' '5f12471ad0289aec014c2f883b22a211222a6d5ed26e003d1cbfb5289d5642ed  repro-image.jpg' | shasum -a 256 --check
+python -m mlx_vlm.generate --verbose --model MODEL_ID --image repro-image.jpg --prompt 'Create British-English catalogue metadata from the image and supplied context.
+
+Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by the image, correct conflicts, and add important visible details. Prefer image evidence when a hint conflicts, and omit uncertain details.
+
+Context: Authoritative context:
+- Capture date/time: 2026-11-28 18:06:38 UTC+01:00
+- GPS: 50.794167°N, 1.106944°W
+
+Descriptive hints:
+- Description hint: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
+- Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
 
 Write:
 - a concrete 5-10-word title;
-- a 1-2-sentence factual description of the main subject, setting, action, lighting, and distinctive details;
-- 10-18 unique, comma-separated keywords.
+- a 1-2-sentence factual description combining relevant context with the main visible subject, setting, action, lighting, and distinctive details;
+- 10-18 unique, comma-separated keywords covering relevant context and visible details.
 
 Return exactly these three sections and nothing else:
 Title:
@@ -626,20 +788,22 @@ flags.
 | Model                                     | Resolved revision                        |
 |-------------------------------------------|------------------------------------------|
 | mlx-community/InternVL3_5-1B-4bit         | f9d179a8be8ac53e96c6ee5cce8493856d4b8f09 |
-| mlx-community/Muse-Glimmer-30B-OptiQ-4bit | 865ee8de65799cc4ee406587e4b607063708f358 |
+| mlx-community/SmolVLM2-2.2B-Instruct-mlx  | 844516024a1c4400d34489b89ee067d794e432ed |
 | mlx-community/llm-jp-4-vl-9b-mlx-4bit     | 9c056d48b1e611dc586139a5deb927ae363cfe6f |
+| mlx-community/Muse-Glimmer-30B-OptiQ-4bit | 865ee8de65799cc4ee406587e4b607063708f358 |
 | thinkingmachines/Inkling-2-Mini           | c9d028302cd0f035fdf8e7e91f089a4ce94d2195 |
+| mlx-community/MiniCPM-o-4_5-4bit          | 592c09d85e7bffbc8f8e45a417aa8e9a96119814 |
 
 ### Components and system
 
 | Component                  | Value                                                                                                                                           |
 |----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| mlx-vlm                    | 0.8.1                                                                                                                                           |
-| mlx-vlm source revision    | e8035ae3b9740d5e3fc6cb0de4894132d60c8682                                                                                                        |
-| mlx                        | 0.33.0.dev20261127+266a9bd01                                                                                                                    |
-| mlx source revision        | 266a9bd01                                                                                                                                       |
-| mlx-audio                  | 0.6.8                                                                                                                                           |
-| transformers               | 5.24.1                                                                                                                                          |
+| mlx-vlm                    | 0.8.3                                                                                                                                           |
+| mlx-vlm source revision    | d3effe6db7dbb16747529738b985709da36b864f                                                                                                        |
+| mlx                        | 0.33.0.dev20261204+f581aec46                                                                                                                    |
+| mlx source revision        | f581aec46                                                                                                                                       |
+| mlx-audio                  | 0.6.9                                                                                                                                           |
+| transformers               | 5.26.0                                                                                                                                          |
 | tokenizers                 | 0.23.3                                                                                                                                          |
 | huggingface-hub            | 2.5.0                                                                                                                                           |
 | Python Version             | 3.14.7                                                                                                                                          |
@@ -665,7 +829,7 @@ flags.
 | MLX Distribution Root      | ~/miniconda3/envs/mlx-vlm/lib/python3.14/site-packages                                                                                          |
 | mlx-metal Distribution     | not installed; local editable mlx supplies backend                                                                                              |
 | MLX Core Extension         | ~/Documents/AI/mlx/mlx/python/mlx/core.cpython-314-darwin.so                                                                                    |
-| MLX Metallib               | ~/Documents/AI/mlx/mlx/python/mlx/lib/mlx.metallib (227,794,672 bytes, sha256=8ffb842d6a43cc82b908a1337c67861d11cb074bd5538acb23cdbda0b72965cb) |
-| MLX libmlx.dylib           | ~/Documents/AI/mlx/mlx/python/mlx/lib/libmlx.dylib (22,298,848 bytes, sha256=704452017b2babf539d23bc348a9b06125df3927cee674fb382cbafaf23817c7)  |
+| MLX Metallib               | ~/Documents/AI/mlx/mlx/python/mlx/lib/mlx.metallib (228,057,088 bytes, sha256=170d044d285a1bfec6317b74bd0f3f21ef912ee5f9e773711367403d2c94eb1c) |
+| MLX libmlx.dylib           | ~/Documents/AI/mlx/mlx/python/mlx/lib/libmlx.dylib (22,392,368 bytes, sha256=76035211f370bf224cfe4e7648835795a27a20a9179db664168898a3031bc8f1)  |
 | RAM                        | 128.0 GB                                                                                                                                        |
 <!-- markdownlint-enable MD004 MD037 -->
