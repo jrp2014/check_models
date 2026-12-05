@@ -11589,10 +11589,7 @@ def generate_diagnostics_report(
 def _html_model_link(model_name: str) -> str:
     """Return a safe internal link to one complete-evidence entry."""
     anchor = _gallery_model_anchor(model_name)
-    # Skylos 5.2.0-5.3.0 distrusts html.escape after unrelated setattr calls with a
-    # constant attribute name or a Namespace built from vars() (5.3.0 only clears
-    # literal names on Namespace()). The suppression audit fails once it is fixed.
-    return (  # skylos: ignore[SKY-D228] both values escaped, literal # fixes URL to a fragment
+    return (
         f'<a href="#{html.escape(anchor, quote=True)}">'
         f"<code>{html.escape(model_name, quote=True)}</code></a>"
     )
@@ -11856,7 +11853,7 @@ def _html_embedded_image(image_path: Path | None) -> str:
         return ""
     _suffix, mime_type, image_bytes = preview
     image_data = base64.b64encode(image_bytes).decode("utf-8")
-    return (  # skylos: ignore[SKY-D228] 5.10.0: fixed raster MIME and base64 payload, both quote-escaped
+    return (
         '<section id="test-image"><h2>Test Image</h2>'
         f'<img src="data:{html.escape(mime_type, quote=True)};base64,'
         f'{html.escape(image_data, quote=True)}" class="embedded-image" '

@@ -2043,9 +2043,10 @@ Notable changes to this project will be documented in this file.
 - The next-Python probe checks the complete conda environment list once,
   matches names literally, and stops before creating or removing an
   environment if the listing fails.
-- Suppress Skylos 5.10.0's false XSS warning only on the embedded raster
-  preview: the MIME type is allowlisted and both it and the base64 payload
-  are HTML-escaped. Remove the suppression when the audit flags it as stale.
+- Removed two obsolete `SKY-D228` suppressions: Skylos 5.10.1 no longer
+  flags the escaped model-name fragment link or the embedded raster preview
+  reported by 5.10.0 ([Skylos #1331](https://github.com/duriantaco/skylos/issues/1331)).
+  HTML escaping and the link-target scheme check are unchanged.
 - CI: the Python 3.15 lane failed on every main push from 20 November
   instead of skipping. Skylos 5.5+ caps tree-sitter below 0.27, and the
   capped range has no 3.15 wheel, so pip reported ResolutionImpossible
