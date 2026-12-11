@@ -1,11 +1,11 @@
 # Model Output Gallery
 
-Generated on: 2026-12-04 14:23:40 GMT
+Generated on: 2026-12-11 16:58:45 GMT
 
 - *Evaluation lane:* assisted
 - *Prompt hints:* the image's description and keyword hints were included in the prompt, so field content may be copied from them rather than seen
 - *Assessment:* General checks + metadata fields and duplicate keywords; length limits and factual accuracy not assessed
-- *Input image:* JPEG, 9,984 x 5,616 pixels (56.1 MP), 60.4 MB
+- *Input image:* JPEG, 9,984 x 6,656 pixels (66.5 MP), 38.9 MB
 - *Human accuracy notes:* 0 of 42 outputs reviewed by a person for this exact image, model revision and output (accuracy_notes.yaml); the others are unreviewed; 1 note for other images or models
 
 This run records model responses to one shared image and prompt (evaluation
@@ -19,7 +19,7 @@ model.
 
 ## Reference Image
 
-![Reference image](assets/source-image-5f12471ad0289aec.jpg)
+![Reference image](assets/source-image-dc3a0783412c902d.jpg)
 
 ## Current-run Chooser
 
@@ -27,57 +27,57 @@ Mechanical observations and captured resource facts for this run only. No concer
 
 <!-- markdownlint-disable MD034 MD037 MD049 -->
 
-| Model                                                                                                                               | Mechanical checks               | Total s | Gen TPS             | Prefill/first s | Peak GB | Prompt tok | Gen tok | Keywords              | Hint text     | Observations                                                                                      |
-|-------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|---------|---------------------|-----------------|---------|------------|---------|-----------------------|---------------|---------------------------------------------------------------------------------------------------|
-| [`ibm-granite/granite-vision-4.1-4b`](#model-ibm-granite-granite-vision-41-4b)                                                      | `no concerns detected`          | 5.46s   | 64.4 tok/s          | 1.39            | 9.8     | 1,528      | 90      | 15 (3 new / 12 hint)  | 45%           | none                                                                                              |
-| [`LiquidAI/LFM2.5-VL-450M-MLX-bf16`](#model-liquidai-lfm25-vl-450m-mlx-bf16)                                                        | `no concerns detected`          | 2.29s   | 516 tok/s           | 0.77            | 1.7     | 2,636      | 91      | 14 (4 new / 10 hint)  | 23%           | none                                                                                              |
-| [`mlx-community/AREX-2-4bit`](#model-mlx-community-arex-2-4bit)                                                                     | `no concerns detected`          | 72.13s  | 29.5 tok/s          | 45.35           | 21      | 16,704     | 694     | 18 (4 new / 14 hint)  | 22%           | none                                                                                              |
-| [`mlx-community/aya-vision-8b-4bit`](#model-mlx-community-aya-vision-8b-4bit)                                                       | `no concerns detected`          | 5.35s   | 100.0 tok/s         | 1.71            | 6.5     | 2,439      | 126     | 17 (3 new / 14 hint)  | 50%           | none                                                                                              |
-| [`mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit`](#model-mlx-community-ernie-45-vl-28b-a3b-thinking-4bit)                        | `no concerns detected`          | 8.36s   | 136 tok/s           | 1.62            | 19      | 1,618      | 573     | 21 (8 new / 13 hint)  | 62%           | none                                                                                              |
-| [`mlx-community/gemma-4-12B-it-4bit`](#model-mlx-community-gemma-4-12b-it-4bit)                                                     | `no concerns detected`          | 5.41s   | 62.2 tok/s          | 1.01            | 7.8     | 605        | 116     | 20 (0 new / 20 hint)  | 50%           | none                                                                                              |
-| [`mlx-community/gemma-4-26b-a4b-it-4bit`](#model-mlx-community-gemma-4-26b-a4b-it-4bit)                                             | `no concerns detected`          | 4.92s   | 124 tok/s           | 0.97            | 16      | 605        | 97      | 16 (3 new / 13 hint)  | 42%           | none                                                                                              |
-| [`mlx-community/gemma-4-e4b-it-4bit`](#model-mlx-community-gemma-4-e4b-it-4bit)                                                     | `no concerns detected`          | 3.84s   | 122 tok/s           | 0.77            | 5.9     | 601        | 85      | 16 (4 new / 12 hint)  | 48%           | none                                                                                              |
-| [`mlx-community/GLM-4.6V-Flash-4bit`](#model-mlx-community-glm-46v-flash-4bit)                                                      | `no concerns detected`          | 15.40s  | 74.2 tok/s          | 6.50            | 8.8     | 6,339      | 521     | 9 (0 new / 9 hint)    | 38%           | none                                                                                              |
-| [`mlx-community/InternVL3-14B-4bit`](#model-mlx-community-internvl3-14b-4bit)                                                       | `no concerns detected`          | 6.71s   | 56.5 tok/s          | 2.68            | 10      | 2,630      | 111     | 20 (0 new / 20 hint)  | 58%           | none                                                                                              |
-| [`mlx-community/LFM2.5-VL-3B-OptiQ-4bit`](#model-mlx-community-lfm25-vl-3b-optiq-4bit)                                              | `no concerns detected`          | 3.47s   | 213 tok/s           | 1.31            | 3.9     | 2,628      | 117     | 20 (1 new / 19 hint)  | 68%           | none                                                                                              |
-| [`mlx-community/MiniCPM-V-4.7-35B-A3B-4bit`](#model-mlx-community-minicpm-v-47-35b-a3b-4bit)                                        | `no concerns detected`          | 15.37s  | 86.8 tok/s          | 1.29            | 25      | 941        | 917     | 16 (5 new / 11 hint)  | 36%           | none                                                                                              |
-| [`mlx-community/Ministral-3-14B-Instruct-2512-mxfp4`](#model-mlx-community-ministral-3-14b-instruct-2512-mxfp4)                     | `no concerns detected`          | 6.01s   | 67.0 tok/s          | 2.20            | 12      | 2,593      | 114     | 16 (8 new / 8 hint)   | 30%           | none                                                                                              |
-| [`mlx-community/Ministral-3-3B-Instruct-2512-4bit`](#model-mlx-community-ministral-3-3b-instruct-2512-4bit)                         | `no concerns detected`          | 3.45s   | 194 tok/s           | 1.28            | 6.4     | 2,592      | 119     | 13 (12 new / 1 hint)  | 32%           | none                                                                                              |
-| [`mlx-community/Mistral-Small-4-119B-2603-4bit`](#model-mlx-community-mistral-small-4-119b-2603-4bit)                               | `no concerns detected`          | 17.75s  | 80.1 tok/s          | 6.41            | 71      | 2,072      | 106     | 18 (7 new / 11 hint)  | 59%           | none                                                                                              |
-| [`mlx-community/Molmo2-8B-4bit`](#model-mlx-community-molmo2-8b-4bit)                                                               | `no concerns detected`          | 5.65s   | 71.5 tok/s          | 1.63            | 8.1     | 1,529      | 155     | 26 (6 new / 20 hint)  | 56%           | none                                                                                              |
-| [`mlx-community/North-Micro-Vision-Instruct-4bit`](#model-mlx-community-north-micro-vision-instruct-4bit)                           | `no concerns detected`          | 5.53s   | 214 tok/s           | 2.79            | 3.8     | 4,065      | 163     | 20 (0 new / 20 hint)  | 29%           | none                                                                                              |
-| [`mlx-community/Qwen3-Omni-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-omni-30b-a3b-instruct-4bit)                           | `no concerns detected`          | 26.01s  | 74.4 tok/s          | 20.90           | 26      | 12,844     | 119     | 19 (3 new / 16 hint)  | 28%           | none                                                                                              |
-| [`mlx-community/Qwen3-VL-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-vl-30b-a3b-instruct-4bit)                               | `no concerns detected`          | 38.13s  | 92.8 tok/s          | 33.62           | 23      | 16,648     | 134     | 20 (0 new / 20 hint)  | 22%           | none                                                                                              |
-| [`mlx-community/Qwen3-VL-8B-Instruct-4bit`](#model-mlx-community-qwen3-vl-8b-instruct-4bit)                                         | `no concerns detected`          | 37.15s  | 70.4 tok/s          | 33.48           | 11      | 16,648     | 108     | 16 (1 new / 15 hint)  | 12%           | none                                                                                              |
-| [`mlx-community/Qwen3.5-35B-A3B-4bit`](#model-mlx-community-qwen35-35b-a3b-4bit)                                                    | `no concerns detected`          | 46.63s  | 116 tok/s           | 34.86           | 25      | 16,662     | 938     | 18 (8 new / 10 hint)  | 30%           | none                                                                                              |
-| [`mlx-community/Qwen3.8-27B-nvfp4`](#model-mlx-community-qwen38-27b-nvfp4)                                                          | `no concerns detected`          | 90.59s  | 27.9 tok/s          | 53.04           | 21      | 16,704     | 958     | 17 (2 new / 15 hint)  | 14%           | none                                                                                              |
-| [`nativ-community/Mage-VL-OptiQ-4bit`](#model-nativ-community-mage-vl-optiq-4bit)                                                   | `no concerns detected`          | 4.65s   | 132 tok/s           | 2.10            | 5.4     | 4,157      | 120     | 20 (0 new / 20 hint)  | 75%           | none                                                                                              |
-| [`nativ-community/Mistral-Small-3.2-24B-Instruct-2506-4bit`](#model-nativ-community-mistral-small-32-24b-instruct-2506-4bit)        | `no concerns detected`          | 6.62s   | 35.8 tok/s          | 1.58            | 18      | 1,123      | 94      | 19 (3 new / 16 hint)  | 71%           | none                                                                                              |
-| [`nativ-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-4bit`](#model-nativ-community-nemotron-3-nano-omni-30b-a3b-reasoning-4bit) | `no concerns detected`          | 11.85s  | 163 tok/s           | 3.40            | 23      | 3,651      | 890     | 18 (2 new / 16 hint)  | 55%           | none                                                                                              |
-| [`nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4`](#model-nvidia-nvidia-nemotron-35-super-vl-120b-a12b-nvfp4)                  | `no concerns detected`          | 74.52s  | 30.5 tok/s          | 25.79           | 87      | 3,650      | 919     | 15 (7 new / 8 hint)   | 69%           | none                                                                                              |
-| [`TechnoBaptist/Ternary-Bonsai-2-27B-mlx-2bit`](#model-technobaptist-ternary-bonsai-2-27b-mlx-2bit)                                 | `no concerns detected`          | 82.81s  | 35.0 tok/s          | 58.34           | 17      | 16,704     | 774     | 17 (6 new / 11 hint)  | 26%           | none                                                                                              |
-| [`mlx-community/diffusiongemma-26B-A4B-it-mxfp8`](#model-mlx-community-diffusiongemma-26b-a4b-it-mxfp8)                             | `concerns detected`             | 7.12s   | 58.1 tok/s          | 3.09            | 28      | 601        | 83      | 14 (3 new / 11 hint)  | 84%           | duplicate keywords; prompt hint repeated                                                          |
-| [`mlx-community/granite-4.0-3b-vision-4bit`](#model-mlx-community-granite-40-3b-vision-4bit)                                        | `concerns detected`             | 3.19s   | 185 tok/s           | 1.17            | 4.8     | 1,528      | 82      | 10 (2 new / 8 hint)   | 100%          | prompt hint repeated                                                                              |
-| [`mlx-community/MiniCPM-V-4.7-1B-4bit`](#model-mlx-community-minicpm-v-47-1b-4bit)                                                  | `concerns detected`             | 5.96s   | 319 tok/s           | 1.21            | 3.6     | 941        | 913     | 18 (0 new / 18 hint)  | 82%           | prompt hint repeated                                                                              |
-| [`mlx-community/Phi-3.5-vision-instruct-bf16`](#model-mlx-community-phi-35-vision-instruct-bf16)                                    | `concerns detected`             | 4.51s   | 56.7 tok/s          | 0.95            | 9.3     | 1,142      | 114     | 18 (2 new / 16 hint)  | 31%           | duplicate keywords                                                                                |
-| [`mlx-community/Qwen3.6-35B-A3B-4bit`](#model-mlx-community-qwen36-35b-a3b-4bit)                                                    | `concerns detected`             | 46.53s  | 111 tok/s           | 34.45           | 25      | 16,662     | 930     | 18 (8 new / 10 hint)  | 23%           | duplicate keywords                                                                                |
-| [`sahilchachra/LensVLM-9B-MXFP4`](#model-sahilchachra-lensvlm-9b-mxfp4)                                                             | `concerns detected`             | 6.34s   | 101 tok/s           | 1.47            | 7.4     | 1,850      | 236     | 20 (0 new / 20 hint)  | 100%          | prompt hint repeated                                                                              |
-| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                                                          | `major concerns: answer format` | 3.58s   | 381 tok/s           | 1.37            | 2.1     | 339        | 95      | -                     | 36% of answer | labelled fields not detected                                                                      |
-| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                                                      | `major concerns: generation`    | 2.86s   | 427 tok/s           | 0.92            | 2.2     | 2,633      | 250     | 40 (24 new / 16 hint) | 14%           | repeated text; stopped early: repeating; duplicate keywords                                       |
-| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)                                             | `major concerns: answer format` | 3.49s   | 103 tok/s           | 1.56            | 6.8     | 2,711      | 19      | -                     | 0% of answer  | control tokens visible; labelled fields not detected                                              |
-| [`mlx-community/MiniCPM-o-4_5-4bit`](#model-mlx-community-minicpm-o-45-4bit)                                                        | `major concerns: generation`    | 12.54s  | 99.7 tok/s          | 0.72            | 7.0     | 392        | 1,000   | 28 (13 new / 15 hint) | 22%           | cut off at token limit; incomplete thinking block                                                 |
-| [`mlx-community/MolmoPoint-8B-4bit`](#model-mlx-community-molmopoint-8b-4bit)                                                       | `major concerns: answer format` | 8.40s   | 30.0 tok/s          | 3.18            | 13      | 3,131      | 87      | -                     | 15% of answer | labelled fields not detected                                                                      |
-| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit)                                     | `major concerns: answer format` | 52.32s  | 24.7 tok/s          | 8.31            | 25      | 4,433      | 1,000   | 1 (1 new / 0 hint)    | -             | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible |
-| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                                                        | `major concerns: answer format` | 1.95s   | insufficient sample | 0.69            | 1.8     | 335        | 8       | -                     | -             | labelled fields not detected                                                                      |
-| [`mlx-community/SmolVLM2-2.2B-Instruct-mlx`](#model-mlx-community-smolvlm2-22b-instruct-mlx)                                        | `major concerns: generation`    | 4.61s   | 117 tok/s           | 1.21            | 5.6     | 1,433      | 200     | 69 (57 new / 12 hint) | 0%            | repeated text; stopped early: repeating; duplicate keywords                                       |
-| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                                                         | `major concerns: answer format` | 118.82s | 31.8 tok/s          | 83.33           | 35      | 35,605     | 1,000   | -                     | 5% of answer  | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible |
+| Model                                                                                                                               | Mechanical checks               | Total s | Gen TPS    | Prefill/first s | Peak GB | Prompt tok | Gen tok | Keywords              | Hint text     | Observations                                                                                                          |
+|-------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|---------|------------|-----------------|---------|------------|---------|-----------------------|---------------|-----------------------------------------------------------------------------------------------------------------------|
+| [`mlx-community/AREX-2-4bit`](#model-mlx-community-arex-2-4bit)                                                                     | `no concerns detected`          | 75.05s  | 30.2 tok/s | 47.02           | 21      | 16,599     | 751     | 18 (8 new / 10 hint)  | 28%           | none                                                                                                                  |
+| [`mlx-community/aya-vision-8b-4bit`](#model-mlx-community-aya-vision-8b-4bit)                                                       | `no concerns detected`          | 5.00s   | 102 tok/s  | 1.53            | 6.5     | 2,090      | 136     | 18 (8 new / 10 hint)  | 24%           | none                                                                                                                  |
+| [`mlx-community/diffusiongemma-26B-A4B-it-mxfp8`](#model-mlx-community-diffusiongemma-26b-a4b-it-mxfp8)                             | `no concerns detected`          | 7.68s   | 59.4 tok/s | 3.66            | 28      | 592        | 78      | 14 (4 new / 10 hint)  | 45%           | none                                                                                                                  |
+| [`mlx-community/gemma-4-12B-it-4bit`](#model-mlx-community-gemma-4-12b-it-4bit)                                                     | `no concerns detected`          | 5.51s   | 63.3 tok/s | 1.26            | 7.8     | 596        | 114     | 18 (9 new / 9 hint)   | 33%           | none                                                                                                                  |
+| [`mlx-community/gemma-4-26b-a4b-it-4bit`](#model-mlx-community-gemma-4-26b-a4b-it-4bit)                                             | `no concerns detected`          | 4.84s   | 132 tok/s  | 0.93            | 16      | 596        | 109     | 17 (7 new / 10 hint)  | 37%           | none                                                                                                                  |
+| [`mlx-community/gemma-4-e4b-it-4bit`](#model-mlx-community-gemma-4-e4b-it-4bit)                                                     | `no concerns detected`          | 3.88s   | 123 tok/s  | 0.93            | 6.0     | 592        | 77      | 13 (6 new / 7 hint)   | 0%            | none                                                                                                                  |
+| [`mlx-community/granite-4.0-3b-vision-4bit`](#model-mlx-community-granite-40-3b-vision-4bit)                                        | `no concerns detected`          | 3.18s   | 184 tok/s  | 1.08            | 4.7     | 1,374      | 105     | 20 (12 new / 8 hint)  | 41%           | none                                                                                                                  |
+| [`mlx-community/InternVL3-14B-4bit`](#model-mlx-community-internvl3-14b-4bit)                                                       | `no concerns detected`          | 6.05s   | 56.9 tok/s | 2.73            | 10      | 2,109      | 79      | 15 (7 new / 8 hint)   | 31%           | none                                                                                                                  |
+| [`mlx-community/MiniCPM-o-4_5-4bit`](#model-mlx-community-minicpm-o-45-4bit)                                                        | `no concerns detected`          | 12.16s  | 102 tok/s  | 0.82            | 7.0     | 383        | 982     | 18 (8 new / 10 hint)  | 25%           | none                                                                                                                  |
+| [`mlx-community/MiniCPM-V-4.7-1B-4bit`](#model-mlx-community-minicpm-v-47-1b-4bit)                                                  | `no concerns detected`          | 5.14s   | 313 tok/s  | 2.23            | 3.7     | 928        | 377     | 17 (12 new / 5 hint)  | 23%           | none                                                                                                                  |
+| [`mlx-community/MiniCPM-V-4.7-35B-A3B-4bit`](#model-mlx-community-minicpm-v-47-35b-a3b-4bit)                                        | `no concerns detected`          | 15.50s  | 86.9 tok/s | 1.39            | 25      | 928        | 925     | 18 (10 new / 8 hint)  | 35%           | none                                                                                                                  |
+| [`mlx-community/Ministral-3-14B-Instruct-2512-mxfp4`](#model-mlx-community-ministral-3-14b-instruct-2512-mxfp4)                     | `no concerns detected`          | 6.38s   | 66.1 tok/s | 2.78            | 13      | 2,924      | 112     | 17 (10 new / 7 hint)  | 0%            | none                                                                                                                  |
+| [`mlx-community/Ministral-3-3B-Instruct-2512-4bit`](#model-mlx-community-ministral-3-3b-instruct-2512-4bit)                         | `no concerns detected`          | 3.51s   | 191 tok/s  | 1.38            | 7.7     | 2,923      | 126     | 13 (13 new / 0 hint)  | 0%            | none                                                                                                                  |
+| [`mlx-community/Mistral-Small-4-119B-2603-4bit`](#model-mlx-community-mistral-small-4-119b-2603-4bit)                               | `no concerns detected`          | 21.74s  | 76.7 tok/s | 7.70            | 73      | 2,403      | 110     | 18 (8 new / 10 hint)  | 0%            | none                                                                                                                  |
+| [`mlx-community/Molmo2-8B-4bit`](#model-mlx-community-molmo2-8b-4bit)                                                               | `no concerns detected`          | 7.12s   | 71.2 tok/s | 3.12            | 8.1     | 1,520      | 152     | 22 (7 new / 15 hint)  | 21%           | none                                                                                                                  |
+| [`mlx-community/North-Micro-Vision-Instruct-4bit`](#model-mlx-community-north-micro-vision-instruct-4bit)                           | `no concerns detected`          | 5.03s   | 214 tok/s  | 2.55            | 3.8     | 4,081      | 117     | 15 (8 new / 7 hint)   | 48%           | none                                                                                                                  |
+| [`mlx-community/Phi-3.5-vision-instruct-bf16`](#model-mlx-community-phi-35-vision-instruct-bf16)                                    | `no concerns detected`          | 5.58s   | 56.0 tok/s | 1.09            | 9.3     | 1,133      | 167     | 18 (9 new / 9 hint)   | 12%           | none                                                                                                                  |
+| [`mlx-community/Qwen3-Omni-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-omni-30b-a3b-instruct-4bit)                           | `no concerns detected`          | 24.45s  | 73.1 tok/s | 19.44           | 26      | 12,786     | 117     | 19 (8 new / 11 hint)  | 15%           | none                                                                                                                  |
+| [`mlx-community/Qwen3-VL-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-vl-30b-a3b-instruct-4bit)                               | `no concerns detected`          | 42.06s  | 92.5 tok/s | 37.39           | 23      | 16,543     | 148     | 26 (12 new / 14 hint) | 23%           | none                                                                                                                  |
+| [`mlx-community/Qwen3-VL-8B-Instruct-4bit`](#model-mlx-community-qwen3-vl-8b-instruct-4bit)                                         | `no concerns detected`          | 42.58s  | 69.0 tok/s | 38.99           | 11      | 16,543     | 106     | 21 (8 new / 13 hint)  | 18%           | none                                                                                                                  |
+| [`mlx-community/Qwen3.5-35B-A3B-4bit`](#model-mlx-community-qwen35-35b-a3b-4bit)                                                    | `no concerns detected`          | 49.00s  | 112 tok/s  | 37.27           | 25      | 16,557     | 911     | 18 (12 new / 6 hint)  | 12%           | none                                                                                                                  |
+| [`mlx-community/Qwen3.6-35B-A3B-4bit`](#model-mlx-community-qwen36-35b-a3b-4bit)                                                    | `no concerns detected`          | 49.03s  | 115 tok/s  | 37.35           | 25      | 16,557     | 929     | 19 (13 new / 6 hint)  | 62%           | none                                                                                                                  |
+| [`mlx-community/Qwen3.8-27B-nvfp4`](#model-mlx-community-qwen38-27b-nvfp4)                                                          | `no concerns detected`          | 88.29s  | 28.5 tok/s | 56.04           | 21      | 16,599     | 834     | 17 (10 new / 7 hint)  | 0%            | none                                                                                                                  |
+| [`nativ-community/Mage-VL-OptiQ-4bit`](#model-nativ-community-mage-vl-optiq-4bit)                                                   | `no concerns detected`          | 4.58s   | 129 tok/s  | 2.24            | 5.4     | 4,206      | 86      | 13 (6 new / 7 hint)   | 71%           | none                                                                                                                  |
+| [`nativ-community/Mistral-Small-3.2-24B-Instruct-2506-4bit`](#model-nativ-community-mistral-small-32-24b-instruct-2506-4bit)        | `no concerns detected`          | 7.12s   | 35.6 tok/s | 1.78            | 18      | 1,270      | 108     | 19 (10 new / 9 hint)  | 59%           | none                                                                                                                  |
+| [`nativ-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-4bit`](#model-nativ-community-nemotron-3-nano-omni-30b-a3b-reasoning-4bit) | `no concerns detected`          | 12.21s  | 169 tok/s  | 3.76            | 23      | 3,625      | 923     | 14 (8 new / 6 hint)   | 0%            | none                                                                                                                  |
+| [`nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4`](#model-nvidia-nvidia-nemotron-35-super-vl-120b-a12b-nvfp4)                  | `no concerns detected`          | 79.16s  | 30.5 tok/s | 29.69           | 87      | 3,624      | 922     | 18 (8 new / 10 hint)  | 48%           | none                                                                                                                  |
+| [`TechnoBaptist/Ternary-Bonsai-2-27B-mlx-2bit`](#model-technobaptist-ternary-bonsai-2-27b-mlx-2bit)                                 | `no concerns detected`          | 91.01s  | 35.6 tok/s | 62.38           | 17      | 16,599     | 939     | 18 (8 new / 10 hint)  | 0%            | none                                                                                                                  |
+| [`ibm-granite/granite-vision-4.1-4b`](#model-ibm-granite-granite-vision-41-4b)                                                      | `concerns detected`             | 5.40s   | 63.7 tok/s | 1.96            | 9.7     | 1,374      | 96      | 16 (11 new / 5 hint)  | 100%          | prompt hint repeated                                                                                                  |
+| [`LiquidAI/LFM2.5-VL-450M-MLX-bf16`](#model-liquidai-lfm25-vl-450m-mlx-bf16)                                                        | `concerns detected`             | 2.19s   | 522 tok/s  | 0.81            | 1.6     | 2,111      | 105     | 22 (15 new / 7 hint)  | 20%           | duplicate keywords                                                                                                    |
+| [`mlx-community/GLM-4.6V-Flash-4bit`](#model-mlx-community-glm-46v-flash-4bit)                                                      | `concerns detected`             | 12.13s  | 78.1 tok/s | 6.48            | 8.8     | 6,444      | 306     | 12 (6 new / 6 hint)   | 100%          | prompt hint repeated                                                                                                  |
+| [`mlx-community/LFM2.5-VL-3B-OptiQ-4bit`](#model-mlx-community-lfm25-vl-3b-optiq-4bit)                                              | `concerns detected`             | 3.23s   | 213 tok/s  | 1.25            | 3.9     | 2,103      | 90      | 17 (1 new / 16 hint)  | 94%           | prompt hint repeated                                                                                                  |
+| [`mlx-community/SmolVLM2-2.2B-Instruct-mlx`](#model-mlx-community-smolvlm2-22b-instruct-mlx)                                        | `concerns detected`             | 3.98s   | 120 tok/s  | 1.31            | 5.6     | 1,423      | 140     | 19 (0 new / 19 hint)  | 100%          | prompt hint repeated                                                                                                  |
+| [`mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit`](#model-mlx-community-ernie-45-vl-28b-a3b-thinking-4bit)                        | `major concerns: generation`    | 7.96s   | 132 tok/s  | 1.90            | 19      | 1,632      | 475     | 41 (34 new / 7 hint)  | 28%           | repeated text; stopped early: repeating; duplicate keywords                                                           |
+| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                                                          | `major concerns: answer format` | 3.96s   | 388 tok/s  | 1.95            | 1.8     | 330        | 38      | -                     | 39% of answer | labelled fields not detected                                                                                          |
+| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                                                      | `major concerns: generation`    | 2.78s   | 449 tok/s  | 0.98            | 2.1     | 2,112      | 225     | 74 (62 new / 12 hint) | 15%           | repeated text; stopped early: repeating; duplicate keywords                                                           |
+| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)                                             | `major concerns: answer format` | 3.07s   | 109 tok/s  | 1.27            | 6.7     | 2,197      | 16      | -                     | 0% of answer  | control tokens visible; labelled fields not detected                                                                  |
+| [`mlx-community/MolmoPoint-8B-4bit`](#model-mlx-community-molmopoint-8b-4bit)                                                       | `major concerns: answer format` | 9.04s   | 30.1 tok/s | 3.77            | 13      | 3,122      | 91      | -                     | 8% of answer  | labelled fields not detected                                                                                          |
+| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit)                                     | `major concerns: answer format` | 50.82s  | 24.7 tok/s | 6.87            | 25      | 4,401      | 1,000   | 21 (21 new / 0 hint)  | -             | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible; duplicate keywords |
+| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                                                        | `major concerns: answer format` | 2.31s   | 430 tok/s  | 0.80            | 1.8     | 326        | 137     | -                     | 26%           | labelled fields not detected                                                                                          |
+| [`sahilchachra/LensVLM-9B-MXFP4`](#model-sahilchachra-lensvlm-9b-mxfp4)                                                             | `major concerns: generation`    | 7.17s   | 100 tok/s  | 1.43            | 7.4     | 1,869      | 328     | 44 (26 new / 18 hint) | 100%          | repeated text; duplicate keywords; prompt hint repeated                                                               |
+| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                                                         | `major concerns: answer format` | 160.39s | 33.2 tok/s | 126.57          | 37      | 42,092     | 1,000   | -                     | 0%            | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible                     |
 <!-- markdownlint-enable MD034 MD037 MD049 -->
 
 ## Resource Highlights
 
-Quickest completion without detected concerns (end-to-end, including model load): `LiquidAI/LFM2.5-VL-450M-MLX-bf16` at 2.29s
+Quickest completion without detected concerns (end-to-end, including model load): `mlx-community/granite-4.0-3b-vision-4bit` at 3.18s
 
-Lowest peak memory among completions without detected concerns: `LiquidAI/LFM2.5-VL-450M-MLX-bf16` at 1.7 GB
+Lowest peak memory among completions without detected concerns: `mlx-community/MiniCPM-V-4.7-1B-4bit` at 3.7 GB
 
 Decode tok/s stays per model in the chooser and is not averaged across models: tokenizers, image-token expansion and reasoning lengths differ too much for a cross-model mean to guide a choice.
 
@@ -85,17 +85,17 @@ Decode tok/s stays per model in the chooser and is not averaged across models: t
 
 <!-- markdownlint-disable MD034 MD037 MD049 -->
 
-| Model                                                                                           | Mechanical checks               | Observations                                                                                      |
-|-------------------------------------------------------------------------------------------------|---------------------------------|---------------------------------------------------------------------------------------------------|
-| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                      | `major concerns: answer format` | labelled fields not detected                                                                      |
-| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                  | `major concerns: generation`    | repeated text; stopped early: repeating; duplicate keywords                                       |
-| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)         | `major concerns: answer format` | control tokens visible; labelled fields not detected                                              |
-| [`mlx-community/MiniCPM-o-4_5-4bit`](#model-mlx-community-minicpm-o-45-4bit)                    | `major concerns: generation`    | cut off at token limit; incomplete thinking block                                                 |
-| [`mlx-community/MolmoPoint-8B-4bit`](#model-mlx-community-molmopoint-8b-4bit)                   | `major concerns: answer format` | labelled fields not detected                                                                      |
-| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit) | `major concerns: answer format` | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible |
-| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                    | `major concerns: answer format` | labelled fields not detected                                                                      |
-| [`mlx-community/SmolVLM2-2.2B-Instruct-mlx`](#model-mlx-community-smolvlm2-22b-instruct-mlx)    | `major concerns: generation`    | repeated text; stopped early: repeating; duplicate keywords                                       |
-| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                     | `major concerns: answer format` | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible |
+| Model                                                                                                        | Mechanical checks               | Observations                                                                                                          |
+|--------------------------------------------------------------------------------------------------------------|---------------------------------|-----------------------------------------------------------------------------------------------------------------------|
+| [`mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit`](#model-mlx-community-ernie-45-vl-28b-a3b-thinking-4bit) | `major concerns: generation`    | repeated text; stopped early: repeating; duplicate keywords                                                           |
+| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                                   | `major concerns: answer format` | labelled fields not detected                                                                                          |
+| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                               | `major concerns: generation`    | repeated text; stopped early: repeating; duplicate keywords                                                           |
+| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)                      | `major concerns: answer format` | control tokens visible; labelled fields not detected                                                                  |
+| [`mlx-community/MolmoPoint-8B-4bit`](#model-mlx-community-molmopoint-8b-4bit)                                | `major concerns: answer format` | labelled fields not detected                                                                                          |
+| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit)              | `major concerns: answer format` | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible; duplicate keywords |
+| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                                 | `major concerns: answer format` | labelled fields not detected                                                                                          |
+| [`sahilchachra/LensVLM-9B-MXFP4`](#model-sahilchachra-lensvlm-9b-mxfp4)                                      | `major concerns: generation`    | repeated text; duplicate keywords; prompt hint repeated                                                               |
+| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                                  | `major concerns: answer format` | control tokens visible; labelled fields not detected; cut off at token limit; role tokens visible                     |
 <!-- markdownlint-enable MD034 MD037 MD049 -->
 
 ## Output at a Glance
@@ -104,59 +104,59 @@ A compact preview of each model's final answer (or failure evidence for crashes)
 
 <!-- markdownlint-disable MD034 MD037 MD049 -->
 
-| Model                                                                                                                               | Mechanical checks      | Output preview                                                                                                                                                                                                                                                                                                                                                                        |
-|-------------------------------------------------------------------------------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [`ibm-granite/granite-vision-4.1-4b`](#model-ibm-granite-granite-vision-41-4b)                                                      | `no concerns detected` | Title: "Victoria of Wight at Portsmouth Night Port" \| Description: "The Wightlink hybrid-energy ferry Victoria of Wight is docked at Portsmouth, illuminated by l... \| Keywords (15): Ferry, Victoria of Wight, Portsmouth, Night Port, Docking, Illumination, Water Reflections, Transportation, ...                                                                               |
-| [`LiquidAI/LFM2.5-VL-450M-MLX-bf16`](#model-liquidai-lfm25-vl-450m-mlx-bf16)                                                        | `no concerns detected` | Title: Wightlink Ferry Terminal at Night \| Description: A Wightlink ferry terminal at night, illuminated by dockside lights and interior fixtures, moored at a pie... \| Keywords (14): Ferry terminal, Wightlink, night, dock, ferry, Victoria of Wight, lighting, harbor, water, transportation, ...                                                                               |
-| [`mlx-community/AREX-2-4bit`](#model-mlx-community-arex-2-4bit)                                                                     | `no concerns detected` | Title: Victoria of Wight Ferry Moored at Portsmouth at Night \| Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth t... \| Keywords (18): Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, ...[2,105 characters of reasoning omitted; complete output in the evidence block] |
-| [`mlx-community/aya-vision-8b-4bit`](#model-mlx-community-aya-vision-8b-4bit)                                                       | `no concerns detected` | Title: Victoria of Wight at Night \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmou... \| Keywords (17): Ferry, Portsmouth, Wightlink, Victoria of Wight, Harbor, Mooring, Dock, Nightscape, Water Transport, Ship, ...                                                                               |
-| [`mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit`](#model-mlx-community-ernie-45-vl-28b-a3b-thinking-4bit)                        | `no concerns detected` | Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth \| Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmout... \| Keywords (21): Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Moored, Illuminated, Harbour, Ship, Seascape, Water, ...[1,575 characters of reasoning omitted; complete output in the evidence block] |
-| [`mlx-community/gemma-4-12B-it-4bit`](#model-mlx-community-gemma-4-12b-it-4bit)                                                     | `no concerns detected` | Title: Victoria of Wight Ferry at Portsmouth Dock at Night \| Description: The Wightlink ferry Victoria of Wight is moored at a terminal berth in Portsmouth at night... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                               |
-| [`mlx-community/gemma-4-26b-a4b-it-4bit`](#model-mlx-community-gemma-4-26b-a4b-it-4bit)                                             | `no concerns detected` | Title: Victoria of Wight ferry moored at Portsmouth terminal \| Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at a brightly illuminat... \| Keywords (16): Boat, Dock, Ferry, Harbour, Night, Nightscape, Portsmouth, Ship, Transportation, Vessel, Victoria of Wight, ...                                                                               |
-| [`mlx-community/gemma-4-e4b-it-4bit`](#model-mlx-community-gemma-4-e4b-it-4bit)                                                     | `no concerns detected` | Title: Wightlink Ferry Moored at Portsmouth Docks at Night \| Description: The Wightlink ferry, Victoria of Wight, is moored at the terminal berth in Portsmouth du... \| Keywords (16): Wightlink, Victoria of Wight, ferry, ship, boat, mooring, Portsmouth, dock, harbor, night, transportation, ...                                                                               |
-| [`mlx-community/GLM-4.6V-Flash-4bit`](#model-mlx-community-glm-46v-flash-4bit)                                                      | `no concerns detected` | Title: Victoria of Wight Ferry, Portsmouth \| Description: Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtu... \| Keywords (9): Victoria of Wight, Wightlink, Portsmouth, Ferry, Harbor, Night, Dock, Mooring, Water Reflections[1,890 characters of reasoning omitted; complete output in the evidence block] |
-| [`mlx-community/InternVL3-14B-4bit`](#model-mlx-community-internvl3-14b-4bit)                                                       | `no concerns detected` | Title: Night Mooring of Victoria of Wight Ferry \| Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at Portsmouth's terminal berth at night... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                               |
-| [`mlx-community/LFM2.5-VL-3B-OptiQ-4bit`](#model-mlx-community-lfm25-vl-3b-optiq-4bit)                                              | `no concerns detected` | Title: Nighttime docking of Wightlink hybrid-energy ferry Victoria of Wight \| Description: A brightly illuminated Wightlink hybrid-energy car and passenger ferry Vi... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                               |
-| [`mlx-community/MiniCPM-V-4.7-35B-A3B-4bit`](#model-mlx-community-minicpm-v-47-35b-a3b-4bit)                                        | `no concerns detected` | Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night \| Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth ter... \| Keywords (16): Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, ...[3,104 characters of reasoning omitted; complete output in the evidence block] |
-| [`mlx-community/Ministral-3-14B-Instruct-2512-mxfp4`](#model-mlx-community-ministral-3-14b-instruct-2512-mxfp4)                     | `no concerns detected` | Title: **"Victoria of Wight Ferry Moored at Portsmouth Terminal – Night"** \| Description: The Wightlink hybrid-energy ferry *Victoria of Wight* is docked at the illumi... \| Keywords (16): Ferry, Wightlink, Victoria of Wight, Portsmouth, night scene, docked vessel, terminal berth, gangway, ...                                                                               |
-| [`mlx-community/Ministral-3-3B-Instruct-2512-4bit`](#model-mlx-community-ministral-3-3b-instruct-2512-4bit)                         | `no concerns detected` | Title: Night Mooring of Wightlink’s *Victoria of Wight* at Portsmouth \| Description: The hybrid-energy ferry *Victoria of Wight* is docked at Portsmouth’s night terminal, illu... \| Keywords (13): Wightlink hybrid ferry, Portsmouth night dock, Victoria of Wight* mooring, dockside lighting, ...                                                                               |
-| [`mlx-community/Mistral-Small-4-119B-2603-4bit`](#model-mlx-community-mistral-small-4-119b-2603-4bit)                               | `no concerns detected` | Title: Victoria of Wight ferry moored at Portsmouth night terminal \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is secured alongside... \| Keywords (18): Victoria of Wight, Wightlink, ferry, Portsmouth, night, dock, moored, hybrid-energy, car ferry, ...                                                                                |
-| [`mlx-community/Molmo2-8B-4bit`](#model-mlx-community-molmo2-8b-4bit)                                                               | `no concerns detected` | Title: Victoria of Wight Ferry Illuminated at Night, Portsmouth Harbor \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moore... \| Keywords (26): Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, ...                                                                               |
-| [`mlx-community/North-Micro-Vision-Instruct-4bit`](#model-mlx-community-north-micro-vision-instruct-4bit)                           | `no concerns detected` | Title: Wightlink Ferry at Portsmouth Dock at Night \| Description: The Victoria of Wight, a hybrid-energy car and passenger ferry operated by Wightlink, is moored at... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                               |
-| [`mlx-community/Qwen3-Omni-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-omni-30b-a3b-instruct-4bit)                           | `no concerns detected` | Title: Victoria of Wight ferry docked at night \| Description: The Wightlink ferry Victoria of Wight is moored at a dock in Portsmouth at night, its white hull an... \| Keywords (19): Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Dock, Mooring, Night, Nightscape, Water Reflections, ...                                                                               |
-| [`mlx-community/Qwen3-VL-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-vl-30b-a3b-instruct-4bit)                               | `no concerns detected` | Title: Wightlink ferry Victoria of Wight at Portsmouth dock \| Description: The Wightlink ferry Victoria of Wight is moored at a terminal in Portsmouth at night, its... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                               |
-| [`mlx-community/Qwen3-VL-8B-Instruct-4bit`](#model-mlx-community-qwen3-vl-8b-instruct-4bit)                                         | `no concerns detected` | Title: Victoria of Wight Moored at Portsmouth Night \| Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth harbor at night, its illuminated decks and... \| Keywords (16): Ferry, Victoria of Wight, Wightlink, Portsmouth, Night, Harbor, Dock, Mooring, Water Reflections, ...                                                                               |
-| [`mlx-community/Qwen3.5-35B-A3B-4bit`](#model-mlx-community-qwen35-35b-a3b-4bit)                                                    | `no concerns detected` | Title: Night view of Wightlink Victoria of Wight ferry moored at Portsmouth \| Description: The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight... \| Keywords (18): Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, ...[2,943 characters of reasoning omitted; complete output in the evidence block] |
-| [`mlx-community/Qwen3.8-27B-nvfp4`](#model-mlx-community-qwen38-27b-nvfp4)                                                          | `no concerns detected` | Title: Wightlink Victoria of Wight Moored at Portsmouth Docks at Night \| Description: On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victo... \| Keywords (17): Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Portsmouth, Ship, Terminal Building, Transportation, ...[2,790 characters of reasoning omitted; complete output in the evidence block] |
-| [`nativ-community/Mage-VL-OptiQ-4bit`](#model-nativ-community-mage-vl-optiq-4bit)                                                   | `no concerns detected` | Title: Nighttime mooring of the Wightlink ferry Victoria of Wight at Portsmouth harbor \| Description: The Wightlink hybrid-energy ferry Victoria of Wight is docked... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...                                                                                |
-| [`nativ-community/Mistral-Small-3.2-24B-Instruct-2506-4bit`](#model-nativ-community-mistral-small-32-24b-instruct-2506-4bit)        | `no concerns detected` | Title: Wightlink Ferry at Night in Portsmouth \| Description: The Wightlink ferry "Victoria of Wight" is moored at the Portsmouth terminal at night, illuminated by... \| Keywords (19): Wightlink, Victoria of Wight, Portsmouth, ferry, night, harbor, dock, mooring, gangway, water reflections, ...                                                                               |
-| [`nativ-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-4bit`](#model-nativ-community-nemotron-3-nano-omni-30b-a3b-reasoning-4bit) | `no concerns detected` | Title: Nighttime Mooring of Wightlink Ferry Victoria of Wight \| Description: At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of... \| Keywords (18): Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, ...[2,760 characters of reasoning omitted; complete output in the evidence block]  |
-| [`nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4`](#model-nvidia-nvidia-nemotron-35-super-vl-120b-a12b-nvfp4)                  | `no concerns detected` | Title: Wightlink Victoria of Wight ferry moored at Portsmouth at night \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored... \| Keywords (15): Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, ...[3,146 characters of reasoning omitted; complete output in the evidence block] |
-| [`TechnoBaptist/Ternary-Bonsai-2-27B-mlx-2bit`](#model-technobaptist-ternary-bonsai-2-27b-mlx-2bit)                                 | `no concerns detected` | Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home po... \| Keywords (17): ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, ...[2,193 characters of reasoning omitted; complete output in the evidence block] |
-| [`mlx-community/diffusiongemma-26B-A4B-it-mxfp8`](#model-mlx-community-diffusiongemma-26b-a4b-it-mxfp8)                             | `concerns detected`    | Title: Wightlink ferry Victoria of Wight moored at Portsmouth at night \| Description: The hybrid-energy car and passenger ferry Victoria of Wight is moored at the termin... \| Keywords (14): Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Harbor, Dock, Night, Vessel, Transportation, ...                                                                               |
-| [`mlx-community/granite-4.0-3b-vision-4bit`](#model-mlx-community-granite-40-3b-vision-4bit)                                        | `concerns detected`    | Title: "Nighttime Mooring of Wightlink Ferry" \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmou... \| Keywords (10): Ferry, Dock, Mooring, Wightlink, Victoria of Wight, Portsmouth, Night, Illumination, Terminal, ...                                                                               |
-| [`mlx-community/MiniCPM-V-4.7-1B-4bit`](#model-mlx-community-minicpm-v-47-1b-4bit)                                                  | `concerns detected`    | Title: Wightlink Ferry at Night in Portsmouth \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth i... \| Keywords (18): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...[2,633 characters of reasoning omitted; complete output in the evidence block] |
-| [`mlx-community/Phi-3.5-vision-instruct-bf16`](#model-mlx-community-phi-35-vision-instruct-bf16)                                    | `concerns detected`    | Title: Victoria of Wight at Portsmouth Dock \| Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth, illuminated by dock lights at night. \| Keywords (18): Victoria of Wight, Wightlink, Dock, Ferry, Portsmouth, Night, Docking, Harbor, Mooring, Seascape, ...                                                                                               |
-| [`mlx-community/Qwen3.6-35B-A3B-4bit`](#model-mlx-community-qwen36-35b-a3b-4bit)                                                    | `concerns detected`    | Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Night \| Description: The Wightlink car and passenger ferry Victoria of Wight is moored at the Port... \| Keywords (18): Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Harbour, Mooring, Water Reflections, Dock, Workboat, ...[3,020 characters of reasoning omitted; complete output in the evidence block] |
-| [`sahilchachra/LensVLM-9B-MXFP4`](#model-sahilchachra-lensvlm-9b-mxfp4)                                                             | `concerns detected`    | Title: Victoria of Wight moored at Portsmouth terminal \| Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the termina... \| Keywords (20): Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, ...[619 characters of reasoning omitted; complete output in the evidence block]   |
-| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                                                          | `major concerns`       | A night-time photograph captures the Wightlink hybrid-energy car and passenger ferry Victoria of Wight moored at the terminal berth in Portsmouth, illuminated by dockside lights and interior fixtures, with a concrete 5-10-word title, a 1-2-sentence factual description combinin...                                                                                              |
-| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                                                      | `major concerns`       | Title: Nighttime mooring of the Victoria of Wight at Portsmouth \| Description: The Victoria of Wight, a hybrid-energy ferry, is moored at Portsmouth's dock, i... \| Keywords (40): Night, Mooring, Portsmouth, Victoria of Wight, Dock, Docking, Ferry, Gangway, Harbor, Vessel, Water Transport, ...                                                                               |
-| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)                                             | `major concerns`       | <\|channel\|> analysis<\|message\|> The image shows a large white ship docked at a night time port.                                                                                                                                                                                                                                                                                   |
-| [`mlx-community/MiniCPM-o-4_5-4bit`](#model-mlx-community-minicpm-o-45-4bit)                                                        | `major concerns`       | Title: Victoria of Wight Ferry Moored at Night in Portsmouth \| Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth's terminal at night, brightly... \| Keywords (28): Ferry, Dock, Mooring, Night, Portsmouth, Victoria of Wight, Water Reflections, Harbor, Docking, Ship, ...                                                                               |
-| [`mlx-community/MolmoPoint-8B-4bit`](#model-mlx-community-molmopoint-8b-4bit)                                                       | `major concerns`       | Victoria of Wight Ferry at Portsmouth Night Berth<br><br>The Wightlink hybrid-energy ferry Victoria of Wight is docked at Portsmouth's nighttime terminal, its name clearly visible on the hull. The vessel is brightly lit against the dark sky, with reflections shimmering on the water'...                                                                                        |
-| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit)                                     | `major concerns`       | Title: (not detected) \| Description: (not detected) \| Keywords (1): Need British English.                                                                                                                                                                                                                                                                                           |
-| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                                                        | `major concerns`       | "Viking Maritime Nighttime"                                                                                                                                                                                                                                                                                                                                                           |
-| [`mlx-community/SmolVLM2-2.2B-Instruct-mlx`](#model-mlx-community-smolvlm2-22b-instruct-mlx)                                        | `major concerns`       | Title: Wightlink Victoria of Wight \| Description: A large ferry is docked at night in Portsmouth. \| Keywords (69): Wightlink, Victoria of Wight, ferry, dock, night, water, ship, harbor, mooring, mooring post, harbor scene, ...                                                                                                                                                  |
-| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                                                         | `major concerns`       | <\|message_model\|><\|content_thinking\|>The user wants British-English catalogue metadata from the image and context. Need produce exact three sections.<br><br>Need analyze image content carefully. Image shows large modern passenger/car ferry moored alongside dock at night. Night port,...                                                                                    |
+| Model                                                                                                                               | Mechanical checks      | Output preview                                                                                                                                                                                                                                                                                                                                                                         |
+|-------------------------------------------------------------------------------------------------------------------------------------|------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [`mlx-community/AREX-2-4bit`](#model-mlx-community-arex-2-4bit)                                                                     | `no concerns detected` | Title: Christmas Lights Over Beaconsfield High Street at Dusk \| Description: On 5 December 2026 at dusk, vehicles drive along a busy high street in Beaconsfiel... \| Keywords (18): Beaconsfield, Buckinghamshire, England, United Kingdom, High Street, Christmas Lights, Snowflake Decorations, ...[2,313 characters of reasoning omitted; complete output in the evidence block]  |
+| [`mlx-community/aya-vision-8b-4bit`](#model-mlx-community-aya-vision-8b-4bit)                                                       | `no concerns detected` | Title: Christmas Lights on High Street in Beaconsfield \| Description: This image captures a bustling high street in Beaconsfield, Buckinghamshire, England, ado... \| Keywords (18): Christmas lights, snowflake decorations, high street, Beaconsfield, Buckinghamshire, England, dusk, vehicles, ...                                                                                |
+| [`mlx-community/diffusiongemma-26B-A4B-it-mxfp8`](#model-mlx-community-diffusiongemma-26b-a4b-it-mxfp8)                             | `no concerns detected` | Title: Christmas lit high street in Beaconsfield at dusk \| Description: Vehicles drive along a busy British town high street decorated with festive Christmas l... \| Keywords (14): Beaconsfield, Buckinghamshire, England, High Street, Christmas lights, traffic, SUV, cars, dusk, town centre, ...                                                                                |
+| [`mlx-community/gemma-4-12B-it-4bit`](#model-mlx-community-gemma-4-12b-it-4bit)                                                     | `no concerns detected` | Title: High Street at Dusk with Festive Christmas Decorations \| Description: Vehicles drive along a high street in Beaconsfield, Buckinghamshire, illuminated wit... \| Keywords (18): Beaconsfield, Buckinghamshire, England, United Kingdom, High Street, Christmas lights, festive decorations, ...                                                                                |
+| [`mlx-community/gemma-4-26b-a4b-it-4bit`](#model-mlx-community-gemma-4-26b-a4b-it-4bit)                                             | `no concerns detected` | Title: Vehicles driving along a festive high street at dusk \| Description: Vehicles travel along a high street decorated with hanging Christmas lights and snowfla... \| Keywords (17): Beaconsfield, Buckinghamshire, England, high street, Christmas lights, dusk, twilight, cars, driving, SUV, ...                                                                                |
+| [`mlx-community/gemma-4-e4b-it-4bit`](#model-mlx-community-gemma-4-e4b-it-4bit)                                                     | `no concerns detected` | Title: High Street under twinkling lights at dusk \| Description: Vehicles navigate the high street illuminated by festive overhead lights during the early evening... \| Keywords (13): High Street, Christmas lights, dusk, town centre, driving, vehicles, architecture, street scene, England, ...                                                                                 |
+| [`mlx-community/granite-4.0-3b-vision-4bit`](#model-mlx-community-granite-40-3b-vision-4bit)                                        | `no concerns detected` | Title: "Christmas Lights on Beaconsfield High Street" \| Description: "A bustling high street in Beaconsfield, Buckinghamshire, England, adorned with Christmas... \| Keywords (20): Christmas lights, snowflake decorations, high street, vehicles, traffic, dusk, Beaconsfield, Buckinghamshire, ...                                                                                 |
+| [`mlx-community/InternVL3-14B-4bit`](#model-mlx-community-internvl3-14b-4bit)                                                       | `no concerns detected` | Title: Christmas Lights on Beaconsfield High Street \| Description: Vehicles drive along Beaconsfield's high street at dusk, illuminated by festive Christmas lights and sn... \| Keywords (15): Christmas lights, Beaconsfield, Buckinghamshire, England, vehicles, high street, dusk, snowflakes, ...                                                                                |
+| [`mlx-community/MiniCPM-o-4_5-4bit`](#model-mlx-community-minicpm-o-45-4bit)                                                        | `no concerns detected` | Title: Dusk High Street with Christmas Lights and Traffic \| Description: A high street in Beaconsfield, Buckinghamshire, England, is illuminated by festive C... \| Keywords (18): Christmas lights, dusk, high street, vehicles, cars, SUV, Beaconsfield, Buckinghamshire, England, street scene, ...[1,642 characters of reasoning omitted; complete output in the evidence block]  |
+| [`mlx-community/MiniCPM-V-4.7-1B-4bit`](#model-mlx-community-minicpm-v-47-1b-4bit)                                                  | `no concerns detected` | Title: Christmas Lights Over High Street in Beaconsfield \| Description: The high street at dusk features illuminated Christmas lights and snowflake decoratio... \| Keywords (17): Christmas, lights, high, street, dusk, Beaconsfield, UK, shops, decorations, cars, traffic, architecture, town, ...[1,157 characters of reasoning omitted; complete output in the evidence block]  |
+| [`mlx-community/MiniCPM-V-4.7-35B-A3B-4bit`](#model-mlx-community-minicpm-v-47-35b-a3b-4bit)                                        | `no concerns detected` | Title: Beaconsfield High Street Christmas Lights at Dusk \| Description: This image captures a high street in Beaconsfield, Buckinghamshire, England, illuminate... \| Keywords (18): Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, ...[3,255 characters of reasoning omitted; complete output in the evidence block]  |
+| [`mlx-community/Ministral-3-14B-Instruct-2512-mxfp4`](#model-mlx-community-ministral-3-14b-instruct-2512-mxfp4)                     | `no concerns detected` | Title: **Dusk Christmas Lights on Beaconsfield High Street** \| Description: A bustling Beaconsfield high street at dusk, where cars drive along a well-lit road adorned with... \| Keywords (17): Christmas lights, Beaconsfield, Buckinghamshire, high street, dusk, cars, traffic, street scene, ...                                                                                |
+| [`mlx-community/Ministral-3-3B-Instruct-2512-4bit`](#model-mlx-community-ministral-3-3b-instruct-2512-4bit)                         | `no concerns detected` | Title: Christmas Lights Glow Over Beaconsfield High Street \| Description: A festive evening on a UK high street in Buckinghamshire, captured at dusk with vibrant holiday lig... \| Keywords (13): Christmas decorations, dusk lighting, high street scene, holiday street, illuminated buildings, ...                                                                                |
+| [`mlx-community/Mistral-Small-4-119B-2603-4bit`](#model-mlx-community-mistral-small-4-119b-2603-4bit)                               | `no concerns detected` | Title: Beaconsfield high street aglow with Christmas lights at dusk \| Description: Vehicles travel along a decorated high street in Beaconsfield, Buckinghamshire, at twili... \| Keywords (18): Beaconsfield, Buckinghamshire, Christmas lights, dusk, England, festive decorations, high street, ...                                                                                |
+| [`mlx-community/Molmo2-8B-4bit`](#model-mlx-community-molmo2-8b-4bit)                                                               | `no concerns detected` | Title: Beaconsfield High Street at Night: Cars, Lights, and Snowflakes \| Description: A bustling high street in Beaconsfield, Buckinghamshire, England, is captured... \| Keywords (22): Beaconsfield, Buckinghamshire, England, high street, Christmas lights, snowflakes, dusk, vehicles, cars, ...                                                                                 |
+| [`mlx-community/North-Micro-Vision-Instruct-4bit`](#model-mlx-community-north-micro-vision-instruct-4bit)                           | `no concerns detected` | Title: "Dusk on the High Street: Beaconsfield, Buckinghamshire, UK" \| Description: Vehicles drive along a high street at dusk in Beaconsfield, Buckinghamshire, Engl... \| Keywords (15): Beaconsfield, Buckinghamshire, UK, high street, dusk, Christmas lights, snowflake decorations, vehicles, ...                                                                                |
+| [`mlx-community/Phi-3.5-vision-instruct-bf16`](#model-mlx-community-phi-35-vision-instruct-bf16)                                    | `no concerns detected` | Title: "Beaconsfield High Street at Dusk with Christmas Decorations" \| Description: On December 5, 2026, at 17:11:56 UTC+01:00, the town of Beaconsfield, Buckingha... \| Keywords (18): Beaconsfield, Buckinghamshire, England, Christmas lights, snowflake decorations, high street, dusk, cars, ...                                                                                |
+| [`mlx-community/Qwen3-Omni-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-omni-30b-a3b-instruct-4bit)                           | `no concerns detected` | Title: Christmas Lights on Beaconsfield High Street \| Description: At dusk, vehicles drive along Beaconsfield's high street in Buckinghamshire, England, illumin... \| Keywords (19): Beaconsfield, Buckinghamshire, Christmas lights, High Street, England, United Kingdom, town centre, festive, ...                                                                                |
+| [`mlx-community/Qwen3-VL-30B-A3B-Instruct-4bit`](#model-mlx-community-qwen3-vl-30b-a3b-instruct-4bit)                               | `no concerns detected` | Title: Christmas lights adorn a busy town centre street. \| Description: At dusk on December 5, 2026, vehicles drive along a high street in Beaconsfield, Buckingha... \| Keywords (26): Christmas lights, snowflake decorations, high street, town centre, Beaconsfield, Buckinghamshire, England, ...                                                                                |
+| [`mlx-community/Qwen3-VL-8B-Instruct-4bit`](#model-mlx-community-qwen3-vl-8b-instruct-4bit)                                         | `no concerns detected` | Title: Christmas Lights Illuminate Beaconsfield High Street \| Description: Vehicles drive along Beaconsfield’s high street at dusk, adorned with festive Christmas lights... \| Keywords (21): Beaconsfield, Christmas lights, high street, dusk, vehicles, snowflakes, England, Buckinghamshire, ...                                                                                 |
+| [`mlx-community/Qwen3.5-35B-A3B-4bit`](#model-mlx-community-qwen35-35b-a3b-4bit)                                                    | `no concerns detected` | Title: Dusk Street Scene with Christmas Lights \| Description: At dusk on a high street in Buckinghamshire, vehicles navigate beneath suspended fairy lights an... \| Keywords (18): High Wycombe, Christmas lights, Street scene, Dusk, Vehicles, Ford Ranger, Range Rover, Shop fronts, Pavement, ...[2,912 characters of reasoning omitted; complete output in the evidence block]  |
+| [`mlx-community/Qwen3.6-35B-A3B-4bit`](#model-mlx-community-qwen36-35b-a3b-4bit)                                                    | `no concerns detected` | Title: Festive Christmas lights illuminate a busy high street in Beaconsfield. \| Description: Vehicles drive along a high street illuminated with Christmas lights and sno... \| Keywords (19): Beaconsfield, Buckinghamshire, Christmas lights, snowflakes, high street, traffic, vehicles, dusk, ...[3,102 characters of reasoning omitted; complete output in the evidence block]  |
+| [`mlx-community/Qwen3.8-27B-nvfp4`](#model-mlx-community-qwen38-27b-nvfp4)                                                          | `no concerns detected` | Title: Vehicles pass under Christmas lights on Beaconsfield High Street \| Description: At dusk on 5 December 2026, cars and an SUV drive along a Beaconsfield h... \| Keywords (17): Beaconsfield, Buckinghamshire, England, United Kingdom, Christmas lights, snowflake decorations, high street, ...[2,794 characters of reasoning omitted; complete output in the evidence block]  |
+| [`nativ-community/Mage-VL-OptiQ-4bit`](#model-nativ-community-mage-vl-optiq-4bit)                                                   | `no concerns detected` | Title: Dusk High Street Illumination with Christmas Lights in Beaconsfield, UK \| Description: Vehicles drive along a high street in Beaconsfield, Buckinghamshi... \| Keywords (13): high street, christmas lights, snowflake decorations, beaconsfield, uk, dusk, vehicles, driving, town centre, ...                                                                                |
+| [`nativ-community/Mistral-Small-3.2-24B-Instruct-2506-4bit`](#model-nativ-community-mistral-small-32-24b-instruct-2506-4bit)        | `no concerns detected` | Title: Christmas Lights on Beaconsfield High Street \| Description: Vehicles drive along a high street in Beaconsfield, Buckinghamshire, illuminated with Christ... \| Keywords (19): Beaconsfield, Buckinghamshire, England, high street, Christmas lights, snowflake decorations, dusk, vehicles, ...                                                                                |
+| [`nativ-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-4bit`](#model-nativ-community-nemotron-3-nano-omni-30b-a3b-reasoning-4bit) | `no concerns detected` | Title: Evening traffic on a Christmas-decorated high street \| Description: At 17:11:56 on 5 December 2026, cars drive along Beaconsfield’s high street as festive... \| Keywords (14): high street, Christmas lights, snowflake decorations, dusk, traffic, vehicles, SUV, street lamps, pavement, ...[2,935 characters of reasoning omitted; complete output in the evidence block]  |
+| [`nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4`](#model-nvidia-nvidia-nemotron-35-super-vl-120b-a12b-nvfp4)                  | `no concerns detected` | Title: Beaconsfield high street illuminated with Christmas lights at dusk \| Description: Vehicles drive along a high street in Beaconsfield, Buckinghamshire, i... \| Keywords (18): Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, ...[3,163 characters of reasoning omitted; complete output in the evidence block]  |
+| [`TechnoBaptist/Ternary-Bonsai-2-27B-mlx-2bit`](#model-technobaptist-ternary-bonsai-2-27b-mlx-2bit)                                 | `no concerns detected` | Title: Christmas-lit high street traffic at dusk in Beaconsfield \| Description: Vehicles, including a silver pickup and a black SUV, travel along a busy high s... \| Keywords (18): Christmas lights, snowflake decorations, high street, dusk, Beaconsfield, traffic, vehicles, headlights, SUV, ...[2,951 characters of reasoning omitted; complete output in the evidence block]  |
+| [`ibm-granite/granite-vision-4.1-4b`](#model-ibm-granite-granite-vision-41-4b)                                                      | `concerns detected`    | Title: "Christmas Lights on Beaconsfield High Street" \| Description: "Vehicles drive along a high street illuminated with Christmas lights and snowflake decoratio... \| Keywords (16): Christmas lights, Beaconsfield, Buckinghamshire, England, high street, dusk, vehicles, driving, headlamps, ...                                                                                |
+| [`LiquidAI/LFM2.5-VL-450M-MLX-bf16`](#model-liquidai-lfm25-vl-450m-mlx-bf16)                                                        | `concerns detected`    | Title: High Street Christmas Lights \| Description: A bustling British town street illuminated by twinkling Christmas lights and snowflake decorations, with cars drivin... \| Keywords (22): Christmas lights, town street, holiday decorations, car, traffic, nighttime, British town, Christmas, ...                                                                                |
+| [`mlx-community/GLM-4.6V-Flash-4bit`](#model-mlx-community-glm-46v-flash-4bit)                                                      | `concerns detected`    | Title: Beaconsfield High Street at Dusk \| Description: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended... \| Keywords (12): Beaconsfield, High Street, Christmas Lights, Dusk, Vehicles, Snowflake Decorations, Buckinghamshire, England, ...[982 characters of reasoning omitted; complete output in the evidence block]    |
+| [`mlx-community/LFM2.5-VL-3B-OptiQ-4bit`](#model-mlx-community-lfm25-vl-3b-optiq-4bit)                                              | `concerns detected`    | Title: Christmas lights on high street in Beaconsfield, England \| Description: Cars drive along a high street illuminated with Christmas lights and snowflake deco... \| Keywords (17): Adobe Stock, Any Vision, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, ...                                                                                |
+| [`mlx-community/SmolVLM2-2.2B-Instruct-mlx`](#model-mlx-community-smolvlm2-22b-instruct-mlx)                                        | `concerns detected`    | Title: Beaconsfield, Buckinghamshire, England, High Street, Christmas Lights, Snowfl... \| Description: Vehicles drive along a high street illuminated with Chris... \| Keywords (19): Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, ...                                                                             |
+| [`mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit`](#model-mlx-community-ernie-45-vl-28b-a3b-thinking-4bit)                        | `major concerns`       | Title: Christmas lights in Beaconsfield High Street \| Description: A dusk scene on a high street in Beaconsfield, Buckinghamshire, England, on December 5th, 2026.... \| Keywords (41): Beaconsfield, Buckinghamshire, Christmas, high street, dusk, lights, car, headlights, UK, England, UKtown, ...[1,058 characters of reasoning omitted; complete output in the evidence block]  |
+| [`mlx-community/FastVLM-0.5B-bf16`](#model-mlx-community-fastvlm-05b-bf16)                                                          | `major concerns`       | A concrete 5-10-word title: "Dusk on a British High Street in Beaconsfield, Buckinghamshire, England, with festive Christmas lights and snowflake decorations."                                                                                                                                                                                                                        |
+| [`mlx-community/InternVL3_5-1B-4bit`](#model-mlx-community-internvl35-1b-4bit)                                                      | `major concerns`       | Title: Evening street scene with Christmas lights and snowflakes in Beaconsfield, UK \| Description: The image captures a bustling street illuminated with festive... \| Keywords (74): Christmas lights, snowflakes, evening, street scene, Beaconsfield, UK, cars, driving, traffic, high street, ...                                                                                |
+| [`mlx-community/llm-jp-4-vl-9b-mlx-4bit`](#model-mlx-community-llm-jp-4-vl-9b-mlx-4bit)                                             | `major concerns`       | <\|channel\|> analysis<\|message\|> The image shows a street with cars driving under Christmas lights.                                                                                                                                                                                                                                                                                 |
+| [`mlx-community/MolmoPoint-8B-4bit`](#model-mlx-community-molmopoint-8b-4bit)                                                       | `major concerns`       | Beaconsfield High Street Christmas Lights at Dusk<br><br>A bustling Beaconsfield high street at dusk, adorned with festive Christmas lights and snowflake decorations. Vehicles drive through the illuminated shopping area, with pedestrians visible on the pavement.<br><br>Christmas lights, s...                                                                                   |
+| [`mlx-community/Muse-Glimmer-30B-OptiQ-4bit`](#model-mlx-community-muse-glimmer-30b-optiq-4bit)                                     | `major concerns`       | Title: (not detected) \| Description: (not detected) \| Keywords (21): We need title 5-10 words. Concrete., ...                                                                                                                                                                                                                                                                        |
+| [`mlx-community/nanoLLaVA-1.5-4bit`](#model-mlx-community-nanollava-15-4bit)                                                        | `major concerns`       | Title: "Christmas Lights and Snowflake Decorations on a High Street in Beaconsfield,... \| Description: A detailed view of a Christmas street scene, featuring vehicles illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in... \| Keywords: (not detected)                                                                                |
+| [`sahilchachra/LensVLM-9B-MXFP4`](#model-sahilchachra-lensvlm-9b-mxfp4)                                                             | `major concerns`       | Title: High Street Illuminated with Christmas Lights and Snowflake Decorations Suspe... \| Description: Vehicles drive along a high street illuminated with Chris... \| Keywords (44): Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, ...[539 characters of reasoning omitted; complete output in the evidence block] |
+| [`thinkingmachines/Inkling-2-Mini`](#model-thinkingmachines-inkling-2-mini)                                                         | `major concerns`       | Title: "Christmas-lit high street traffic at dusk in Beaconsfield" count Christmas-l... \| Description: "Cars and SUVs queue and pass along a pedestrianised high street at dusk, beneath strings of warm fairy lights and illuminated snowflake and foil-foil? Actually... \| Keywords: (not detected)                                                                                |
 <!-- markdownlint-enable MD034 MD037 MD049 -->
 
 ## Run Stamps
 
-- `mlx-vlm`: `0.8.3`
-- `mlx`: `0.33.0.dev20261204+f581aec46`
-- `transformers`: `5.26.0`
+- `mlx-vlm`: `0.8.4`
+- `mlx`: `0.33.0.dev20261211+245dac147`
+- `transformers`: `5.27.1`
 - `tokenizers`: `0.23.3`
-- `huggingface-hub`: `2.5.0`
+- `huggingface-hub`: `2.7.0`
 - *Python Version:* 3.14.7
 - *OS:* Darwin 27.2.0
 - *macOS Version:* 27.2.1
@@ -169,20 +169,21 @@ A compact preview of each model's final answer (or failure evidence for crashes)
 
 ## Image Metadata
 
-- *Description:* The Wightlink hybrid-energy car and passenger ferry Victoria
-  of Wight is moored at the terminal berth in Portsmouth at night, brightly
-  illuminated by dockside lights and interior fixtures.
-- *Keywords:* Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring
-  Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation,
-  Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink,
-  arrival, berth, car ferry, coastal, commute, cruise, dark, deck, departure,
-  docked, evening, harbour, hybrid ferry, illuminated, marine, maritime,
-  nautical, night scene, night view, ocean, passenger ferry, passenger ship,
-  pier, port facility, quay, reflection, sea, seaport, street light, terminal,
-  travel, vehicle ferry, water, watercraft
-- *Date:* 2026-11-28 18:06:38 UTC+01:00
-- *Time:* 18:06:38
-- *GPS:* 50.794167°N, 1.106944°W
+- *Description:* Vehicles drive along a high street illuminated with Christmas
+  lights and snowflake decorations suspended across the road at dusk in
+  Beaconsfield, Buckinghamshire, England.
+- *Keywords:* Adobe Stock, Any Vision, Car, Cars, Driving, England,
+  Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene,
+  Town, Town Centre, Traffic, Traffic Light, United Kingdom, architecture,
+  british town, celebration, christmas decorations, christmas lights, city
+  life, commercial, community, commute, december, dusk, evening, exterior,
+  fairy lights, festive, glowing, holiday season, illuminations, motion,
+  night, night sky, pickup truck, retail, road, seasonal, shopping street,
+  shops, storefront, storefronts, street, street light, street lighting,
+  suburb, traditional, twilight, urban, vehicles, winter
+- *Date:* 2026-12-05 17:11:56 UTC+01:00
+- *Time:* 17:11:56
+- *GPS:* 51.613861°N, 0.640621°W
 
 ## Prompt
 
@@ -198,17 +199,17 @@ A compact preview of each model's final answer (or failure evidence for crashes)
 > details.
 >
 > Context: Authoritative context:
-> &#45; Capture date/time: 2026-11-28 18:06:38 UTC+01:00
-> &#45; GPS: 50.794167°N, 1.106944°W
+> &#45; Capture date/time: 2026-12-05 17:11:56 UTC+01:00
+> &#45; GPS: 51.613861°N, 0.640621°W
 >
 > &#8203;Descriptive hints:
-> &#45; Description hint: The Wightlink hybrid-energy car and passenger ferry
-> Victoria of Wight is moored at the terminal berth in Portsmouth at night,
-> brightly illuminated by dockside lights and interior fixtures.
-> &#45; Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring,
-> Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship,
-> Transportation, Vessel, Victoria of Wight, Water Reflections, Water
-> Transport, Wightlink
+> &#45; Description hint: Vehicles drive along a high street illuminated with
+> Christmas lights and snowflake decorations suspended across the road at dusk
+> in Beaconsfield, Buckinghamshire, England.
+> &#45; Keyword hints: Adobe Stock, Any Vision, Car, Cars, Driving, England,
+> Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene,
+> Town, Town Centre, Traffic, Traffic Light, United Kingdom, architecture,
+> british town
 >
 > &#8203;Write:
 > &#45; a concrete 5-10-word title;
@@ -227,123 +228,6 @@ A compact preview of each model's final answer (or failure evidence for crashes)
 
 Complete generated or crash evidence for every attempted model.
 
-<a id="model-ibm-granite-granite-vision-41-4b"></a>
-
-### ibm-granite/granite-vision-4.1-4b
-
-<details>
-<summary>Complete evidence: ibm-granite/granite-vision-4.1-4b</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* no concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type granite4_vision)
-- *Model load time:* 1.74s
-- *Generation time:* 2.79s
-- *Total time:* 5.46s
-- *Prompt preparation time:* 0.828
-- *First-token latency:* 0.593
-- *Cleanup time:* 0.0822
-- *Prompt tokens:* 1,528
-- *Generation tokens:* 90
-- *Total tokens:* 1,618
-- *Prompt throughput (raw):* 2,576 tok/s
-- *Generation throughput (raw):* 64.4 tok/s
-- *Peak memory (GB):* 9.8
-- *Active memory (GB):* 8.0
-- *Cache memory (GB):* 0.24
-- *Model-load active memory (GB):* 8
-- *Post-cleanup active memory (GB):* 0.00135
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1560
-- *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.granite4_vision.processing_granite4_vision.Granite4VisionProcessor
-- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
-- *Requested model revision:* not requested
-- *Resolved model revision:* 12e928afb004ac65a44effbf50ca3a70375fa0bd
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--ibm-granite--granite-vision-4.1-4b/snapshots/12e928afb004ac65a44effbf50ca3a70375fa0bd
-- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
-- *EOS token:* <\|end_of_text\|>
-
-*Readable output:*
-
-<pre class="model-output-readable">
-Title: "Victoria of Wight at Portsmouth Night Port"
-Description: "The Wightlink hybrid-energy ferry Victoria of Wight is docked at Portsmouth, illuminated by lights and reflecting off the water."
-Keywords: Ferry, Victoria of Wight, Portsmouth, Night Port, Docking, Illumination, Water Reflections, Transportation, Vessel, Wightlink, Seascape, Night, Mooring, Harbor, Lights.
-</pre>
-
-</details>
-
----
-
-<a id="model-liquidai-lfm25-vl-450m-mlx-bf16"></a>
-
-### LiquidAI/LFM2.5-VL-450M-MLX-bf16
-
-<details>
-<summary>Complete evidence: LiquidAI/LFM2.5-VL-450M-MLX-bf16</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* no concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type lfm2-vl via lfm2_vl)
-- *Model load time:* 0.32s
-- *Generation time:* 0.95s
-- *Total time:* 2.29s
-- *Prompt preparation time:* 0.546
-- *First-token latency:* 0.233
-- *Cleanup time:* 0.071
-- *Prompt tokens:* 2,636
-- *Generation tokens:* 91
-- *Total tokens:* 2,727
-- *Prompt throughput (raw):* 11,309 tok/s
-- *Generation throughput (raw):* 516 tok/s
-- *Peak memory (GB):* 1.7
-- *Active memory (GB):* 0.90
-- *Cache memory (GB):* 0.10
-- *Model-load active memory (GB):* 0.897
-- *Post-cleanup active memory (GB):* 0.000134
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1387
-- *Image placeholders:* 1
-- *Processor:* transformers.models.lfm2_vl.processing_lfm2_vl.Lfm2VlProcessor
-- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
-- *Requested model revision:* not requested
-- *Resolved model revision:* ed71acdae0799c98cb450787d049d1343b65cd52
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--LiquidAI--LFM2.5-VL-450M-MLX-bf16/snapshots/ed71acdae0799c98cb450787d049d1343b65cd52
-- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
-- *EOS token:* <\|im_end\|>
-
-*Readable output:*
-
-<pre class="model-output-readable">
-Title:
-Wightlink Ferry Terminal at Night
-
-Description:
-A Wightlink ferry terminal at night, illuminated by dockside lights and interior fixtures, moored at a pier with a large, modern ferry named Victoria of Wight docked at the terminal.
-
-Keywords:
-Ferry terminal, Wightlink, night, dock, ferry, Victoria of Wight, lighting, harbor, water, transportation, vessel, terminal, port, nightscape
-</pre>
-
-</details>
-
----
-
 <a id="model-mlx-community-arex-2-4bit"></a>
 
 ### mlx-community/AREX-2-4bit
@@ -358,17 +242,17 @@ Ferry terminal, Wightlink, night, dock, ferry, Victoria of Wight, lighting, harb
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5)
-- *Model load time:* 2.10s
-- *Generation time:* 68.91s
-- *Total time:* 72.13s
-- *Prompt preparation time:* 0.991
-- *First-token latency:* 44.5
-- *Cleanup time:* 0.11
-- *Prompt tokens:* 16,704
-- *Generation tokens:* 694
-- *Total tokens:* 17,398
-- *Prompt throughput (raw):* 376 tok/s
-- *Generation throughput (raw):* 29.5 tok/s
+- *Model load time:* 2.11s
+- *Generation time:* 71.89s
+- *Total time:* 75.05s
+- *Prompt preparation time:* 0.92
+- *First-token latency:* 46.2
+- *Cleanup time:* 0.116
+- *Prompt tokens:* 16,599
+- *Generation tokens:* 751
+- *Total tokens:* 17,350
+- *Prompt throughput (raw):* 359 tok/s
+- *Generation throughput (raw):* 30.2 tok/s
 - *Peak memory (GB):* 21
 - *Active memory (GB):* 16
 - *Cache memory (GB):* 1.9
@@ -377,7 +261,7 @@ Ferry terminal, Wightlink, night, dock, ferry, Victoria of Wight, lighting, harb
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1653
+- *Rendered prompt characters:* 1643
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
 - *Requested model revision:* not requested
@@ -392,72 +276,76 @@ Ferry terminal, Wightlink, night, dock, ferry, Victoria of Wight, lighting, harb
 #### Final answer
 
 ```text
-Title: Victoria of Wight Ferry Moored at Portsmouth at Night
+Title: Christmas Lights Over Beaconsfield High Street at Dusk
 
-Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth terminal berth on a dark evening, its decks, lifeboats and gangway lit by dockside floodlights that reflect on the calm harbour water, with a small blue workboat tied up nearby.
+Description: On 5 December 2026 at dusk, vehicles drive along a busy high street in Beaconsfield, Buckinghamshire, England, beneath strings of Christmas lights and snowflake decorations suspended across the road. Illuminated shop fronts, lit street lamps, an amber traffic light and a road sign line the pavement as cars, an SUV and a pickup truck move through the town centre.
 
-Keywords: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, Nightscape, Ship, Stern, Terminal, Workboat, Water Reflections, Vessel, Boat
+Keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, High Street, Christmas Lights, Snowflake Decorations, Dusk, Traffic, Vehicles, Pickup Truck, SUV, Shop Fronts, Traffic Light, Pedestrian, Pavement, Road Sign, Street Scene
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-The user wants British-English catalogue metadata. I need to look at the image carefully.
+The user wants British-English catalogue metadata. I need to look carefully at the image and reconcile with the context.
 
-Image evidence: A large ferry named "VICTORIA OF WIGHT" with "PORTSMOUTH" beneath it, and "WIGHTLINK" branding on the hull, plus "HYBRID ENERGY" text visible on the lower hull. It's moored at a terminal at night. There's a gangway/ramp structure on the right connecting to a terminal building. A small blue workboat (marked "WD 47") is moored at left. Dockside lighting illuminates the scene, with reflections on the water. Mooring posts/piles line the quay.
+Capture date/time: 2026-12-05 17:11:56 UTC+01:00 — this is a Friday evening in December, consistent with dusk and Christmas lights. GPS: 51.613861°N, 0.640621°W — this is Beaconsfield, Buckinghamshire. The description hint says Beaconsfield, which matches the GPS. Good.
 
-The context says capture date 2026-11-28 18:06:38 UTC+01:00 and GPS in Portsmouth. The hint says moored at terminal berth in Portsmouth at night. The image shows the stern of the ferry (we see the name on the stern, lifeboats, the WIGHTLINK logo). Actually the view is the stern/rear of the vessel. The gangway is on the right side.
+Now examine the image. It's a high street at dusk/twilight. Christmas lights strung across the road with snowflake decorations. Vehicles: a silver pickup truck (Ford) in the foreground moving toward camera with headlights on, a dark SUV (Range Rover) parked on left, a white Mercedes sedan parked, a black Nissan hatchback (plate YK66 XFN), a dark VW van/SUV approaching with headlights, a white car behind, a red car parked on right foreground. Shop fronts: HOWLEY bespoke kitchens, Sweaty Betty, Savills, Cancer Research UK, Whistles, M&amp;S, Country House, Bodyset, Sportscene, etc. Traffic lights showing amber. Road sign "Penn Hazlemere B474" with parking symbol. Pedestrians on right pavement. Street lamps lit. Blue twilight sky.
 
-I should write a concrete 5-10 word title. Description 1-2 sentences. Keywords 10-18.
+The description hint mentions "Beaconsfield, Buckinghamshire, England" — GPS confirms. I'll keep that.
 
-Let me draft.
+Now produce title 5-10 words, description 1-2 sentences, keywords 10-18.
 
-Title: "Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal at Night" — that's 11 words. Need 5-10. "Victoria of Wight Ferry Moored at Portsmouth at Night" = 9 words. Good.
+Title: "Christmas Lights Over Beaconsfield High Street at Dusk" — 8 words. Good.
 
-Description: combine context (date/time, location) with visible subject. "The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth terminal berth on a dark evening, its decks and gangway lit by dockside floodlights that reflect on the calm harbour water, with a small blue workboat tied up nearby." That's good, factual.
+Description: combine context (date/time, location) with visible subject. Mention vehicles, lights, snowflake decorations, dusk, shop fronts, traffic.
 
-Keywords: Boat, Dock, Ferry, Gangway, Harbour, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Ship, Stern, Terminal, Vessel, Water Reflections, Wightlink, Workboat. Count: let me list 10-18 unique. I'll include: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, Nightscape, Ship, Stern, Terminal, Workboat, Water Reflections, Vessel, Boat. That's 18. Good.
+Keywords: 10-18 unique comma-separated. Include: Beaconsfield, Buckinghamshire, England, United Kingdom, High Street, Christmas Lights, Snowflake Decorations, Dusk, Traffic, Vehicles, Pickup Truck, SUV, Shop Fronts, Traffic Light, Pedestrian, Pavement, Road Sign, Street Scene, Town Centre, Headlights, Architecture. Need 10-18. I'll pick a good set.
 
-Ensure British spelling: "Harbour" not "Harbor". The hint used "Harbor" but I should use British "Harbour". Good.
+Let me ensure British English spelling: "illumination" etc. Use "pavement" not sidewalk. Good.
+
+Final check on counts. Keywords list: Beaconsfield, Buckinghamshire, England, United Kingdom, High Street, Christmas Lights, Snowflake Decorations, Dusk, Traffic, Vehicles, Pickup Truck, SUV, Shop Fronts, Traffic Light, Pedestrian, Pavement, Road Sign, Street Scene — that's 18. Good.
 
 Return exactly three sections.
 &lt;/think&gt;
-Title: Victoria of Wight Ferry Moored at Portsmouth at Night
+Title: Christmas Lights Over Beaconsfield High Street at Dusk
 
-Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth terminal berth on a dark evening, its decks, lifeboats and gangway lit by dockside floodlights that reflect on the calm harbour water, with a small blue workboat tied up nearby.
+Description: On 5 December 2026 at dusk, vehicles drive along a busy high street in Beaconsfield, Buckinghamshire, England, beneath strings of Christmas lights and snowflake decorations suspended across the road. Illuminated shop fronts, lit street lamps, an amber traffic light and a road sign line the pavement as cars, an SUV and a pickup truck move through the town centre.
 
-Keywords: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, Nightscape, Ship, Stern, Terminal, Workboat, Water Reflections, Vessel, Boat
+Keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, High Street, Christmas Lights, Snowflake Decorations, Dusk, Traffic, Vehicles, Pickup Truck, SUV, Shop Fronts, Traffic Light, Pedestrian, Pavement, Road Sign, Street Scene
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-The user wants British-English catalogue metadata. I need to look at the image carefully.
+The user wants British-English catalogue metadata. I need to look carefully at the image and reconcile with the context.
 
-Image evidence: A large ferry named "VICTORIA OF WIGHT" with "PORTSMOUTH" beneath it, and "WIGHTLINK" branding on the hull, plus "HYBRID ENERGY" text visible on the lower hull. It's moored at a terminal at night. There's a gangway/ramp structure on the right connecting to a terminal building. A small blue workboat (marked "WD 47") is moored at left. Dockside lighting illuminates the scene, with reflections on the water. Mooring posts/piles line the quay.
+Capture date/time: 2026-12-05 17:11:56 UTC+01:00 — this is a Friday evening in December, consistent with dusk and Christmas lights. GPS: 51.613861°N, 0.640621°W — this is Beaconsfield, Buckinghamshire. The description hint says Beaconsfield, which matches the GPS. Good.
 
-The context says capture date 2026-11-28 18:06:38 UTC+01:00 and GPS in Portsmouth. The hint says moored at terminal berth in Portsmouth at night. The image shows the stern of the ferry (we see the name on the stern, lifeboats, the WIGHTLINK logo). Actually the view is the stern/rear of the vessel. The gangway is on the right side.
+Now examine the image. It's a high street at dusk/twilight. Christmas lights strung across the road with snowflake decorations. Vehicles: a silver pickup truck (Ford) in the foreground moving toward camera with headlights on, a dark SUV (Range Rover) parked on left, a white Mercedes sedan parked, a black Nissan hatchback (plate YK66 XFN), a dark VW van/SUV approaching with headlights, a white car behind, a red car parked on right foreground. Shop fronts: HOWLEY bespoke kitchens, Sweaty Betty, Savills, Cancer Research UK, Whistles, M&S, Country House, Bodyset, Sportscene, etc. Traffic lights showing amber. Road sign "Penn Hazlemere B474" with parking symbol. Pedestrians on right pavement. Street lamps lit. Blue twilight sky.
 
-I should write a concrete 5-10 word title. Description 1-2 sentences. Keywords 10-18.
+The description hint mentions "Beaconsfield, Buckinghamshire, England" — GPS confirms. I'll keep that.
 
-Let me draft.
+Now produce title 5-10 words, description 1-2 sentences, keywords 10-18.
 
-Title: "Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal at Night" — that's 11 words. Need 5-10. "Victoria of Wight Ferry Moored at Portsmouth at Night" = 9 words. Good.
+Title: "Christmas Lights Over Beaconsfield High Street at Dusk" — 8 words. Good.
 
-Description: combine context (date/time, location) with visible subject. "The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth terminal berth on a dark evening, its decks and gangway lit by dockside floodlights that reflect on the calm harbour water, with a small blue workboat tied up nearby." That's good, factual.
+Description: combine context (date/time, location) with visible subject. Mention vehicles, lights, snowflake decorations, dusk, shop fronts, traffic.
 
-Keywords: Boat, Dock, Ferry, Gangway, Harbour, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Ship, Stern, Terminal, Vessel, Water Reflections, Wightlink, Workboat. Count: let me list 10-18 unique. I'll include: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, Nightscape, Ship, Stern, Terminal, Workboat, Water Reflections, Vessel, Boat. That's 18. Good.
+Keywords: 10-18 unique comma-separated. Include: Beaconsfield, Buckinghamshire, England, United Kingdom, High Street, Christmas Lights, Snowflake Decorations, Dusk, Traffic, Vehicles, Pickup Truck, SUV, Shop Fronts, Traffic Light, Pedestrian, Pavement, Road Sign, Street Scene, Town Centre, Headlights, Architecture. Need 10-18. I'll pick a good set.
 
-Ensure British spelling: "Harbour" not "Harbor". The hint used "Harbor" but I should use British "Harbour". Good.
+Let me ensure British English spelling: "illumination" etc. Use "pavement" not sidewalk. Good.
+
+Final check on counts. Keywords list: Beaconsfield, Buckinghamshire, England, United Kingdom, High Street, Christmas Lights, Snowflake Decorations, Dusk, Traffic, Vehicles, Pickup Truck, SUV, Shop Fronts, Traffic Light, Pedestrian, Pavement, Road Sign, Street Scene — that's 18. Good.
 
 Return exactly three sections.
 </think>
-Title: Victoria of Wight Ferry Moored at Portsmouth at Night
+Title: Christmas Lights Over Beaconsfield High Street at Dusk
 
-Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored stern-on at the Portsmouth terminal berth on a dark evening, its decks, lifeboats and gangway lit by dockside floodlights that reflect on the calm harbour water, with a small blue workboat tied up nearby.
+Description: On 5 December 2026 at dusk, vehicles drive along a busy high street in Beaconsfield, Buckinghamshire, England, beneath strings of Christmas lights and snowflake decorations suspended across the road. Illuminated shop fronts, lit street lamps, an amber traffic light and a road sign line the pavement as cars, an SUV and a pickup truck move through the town centre.
 
-Keywords: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Mooring, Mooring Post, Gangway, Night, Nightscape, Ship, Stern, Terminal, Workboat, Water Reflections, Vessel, Boat
+Keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, High Street, Christmas Lights, Snowflake Decorations, Dusk, Traffic, Vehicles, Pickup Truck, SUV, Shop Fronts, Traffic Light, Pedestrian, Pavement, Road Sign, Street Scene
 ```
 
 </details>
@@ -480,26 +368,26 @@ Keywords: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Moorin
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type aya_vision)
-- *Model load time:* 1.19s
-- *Generation time:* 2.98s
-- *Total time:* 5.35s
-- *Prompt preparation time:* 1.06
-- *First-token latency:* 0.757
-- *Cleanup time:* 0.106
-- *Prompt tokens:* 2,439
-- *Generation tokens:* 126
-- *Total tokens:* 2,565
-- *Prompt throughput (raw):* 3,223 tok/s
-- *Generation throughput (raw):* 100.0 tok/s
+- *Model load time:* 1.14s
+- *Generation time:* 2.86s
+- *Total time:* 5.00s
+- *Prompt preparation time:* 0.879
+- *First-token latency:* 0.742
+- *Cleanup time:* 0.102
+- *Prompt tokens:* 2,090
+- *Generation tokens:* 136
+- *Total tokens:* 2,226
+- *Prompt throughput (raw):* 2,816 tok/s
+- *Generation throughput (raw):* 102 tok/s
 - *Peak memory (GB):* 6.5
 - *Active memory (GB):* 5.5
-- *Cache memory (GB):* 0.40
+- *Cache memory (GB):* 0.35
 - *Model-load active memory (GB):* 5.46
 - *Post-cleanup active memory (GB):* 0.0107
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 4274
+- *Rendered prompt characters:* 4264
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.aya_vision.processing_aya_vision.AyaVisionOutputProcessor
 - *Tokenizer:* transformers.models.cohere.tokenization_cohere.CohereTokenizer
@@ -513,21 +401,21 @@ Keywords: Ferry, Wightlink, Victoria of Wight, Portsmouth, Harbour, Dock, Moorin
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Victoria of Wight at Night
-Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. The ferry's distinctive white and green livery stands out against the dark waters of the harbor, with its bright lights reflecting off the water and the surrounding buildings.
-Keywords: Ferry, Portsmouth, Wightlink, Victoria of Wight, Harbor, Mooring, Dock, Nightscape, Water Transport, Ship, Gangway, Water Reflections, Transportation, Vessel, Illuminated, Dark Waters, Reflected Lights
+Title: Christmas Lights on High Street in Beaconsfield
+Description: This image captures a bustling high street in Beaconsfield, Buckinghamshire, England, adorned with festive Christmas lights and snowflake decorations suspended across the road at dusk. The scene features a variety of vehicles, including cars and an SUV, driving along the illuminated street, while pedestrians walk along the pavement. The architecture of the buildings lining the street adds to the charming atmosphere.
+Keywords: Christmas lights, snowflake decorations, high street, Beaconsfield, Buckinghamshire, England, dusk, vehicles, cars, SUV, pedestrians, pavement, architecture, British town, festive atmosphere, traffic, traffic light, United Kingdom.
 </pre>
 
 </details>
 
 ---
 
-<a id="model-mlx-community-ernie-45-vl-28b-a3b-thinking-4bit"></a>
+<a id="model-mlx-community-diffusiongemma-26b-a4b-it-mxfp8"></a>
 
-### mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit
+### mlx-community/diffusiongemma-26B-A4B-it-mxfp8
 
 <details>
-<summary>Complete evidence: mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit</summary>
+<summary>Complete evidence: mlx-community/diffusiongemma-26B-A4B-it-mxfp8</summary>
 
 - *Execution:* completed
 - *Mechanical checks:* no concerns detected
@@ -535,90 +423,44 @@ Keywords: Ferry, Portsmouth, Wightlink, Victoria of Wight, Harbor, Mooring, Dock
   length limits and factual accuracy not assessed
 - *Maintainer status:* none
 - *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type ernie4_5_moe_vl)
-- *Model load time:* 1.72s
-- *Generation time:* 5.84s
-- *Total time:* 8.36s
-- *Prompt preparation time:* 0.67
-- *First-token latency:* 0.977
-- *Cleanup time:* 0.113
-- *Prompt tokens:* 1,618
-- *Generation tokens:* 573
-- *Total tokens:* 2,191
-- *Prompt throughput (raw):* 1,656 tok/s
-- *Generation throughput (raw):* 136 tok/s
-- *Peak memory (GB):* 19
-- *Active memory (GB):* 17
-- *Cache memory (GB):* 0.15
-- *Model-load active memory (GB):* 17.4
-- *Post-cleanup active memory (GB):* 0.00207
+- *Arch supported by installed mlx-vlm:* yes (model_type diffusion_gemma)
+- *Model load time:* 3.25s
+- *Generation time:* 3.68s
+- *Total time:* 7.68s
+- *Prompt preparation time:* 0.599
+- *First-token latency:* 1.61
+- *Cleanup time:* 0.125
+- *Prompt tokens:* 592
+- *Generation tokens:* 78
+- *Total tokens:* 670
+- *Prompt throughput (raw):* 368 tok/s
+- *Generation throughput (raw):* 59.4 tok/s
+- *Peak memory (GB):* 28
+- *Active memory (GB):* 27
+- *Cache memory (GB):* 0.01
+- *Model-load active memory (GB):* 27.2
+- *Post-cleanup active memory (GB):* 0.0107
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1526
-- *Processor:* mlx_vlm.models.ernie4_5_moe_vl.processing_ernie4_5_moe_vl.Ernie4_5_VLProcessor
-- *Tokenizer:* mlx_vlm.models.ernie4_5_moe_vl.processing_ernie4_5_moe_vl.Ernie4_5_VLTokenizer
+- *Rendered prompt characters:* 1352
+- *Image placeholders:* 1
+- *Processor:* mlx_vlm.models.diffusion_gemma.processing_diffusion_gemma.DiffusionGemma4Processor
+- *Tokenizer:* transformers.models.gemma.tokenization_gemma.GemmaTokenizer
 - *Requested model revision:* not requested
-- *Resolved model revision:* 846ea5576854468f25af3767d769b0805b1b08b6
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--ERNIE-4.5-VL-28B-A3B-Thinking-4bit/snapshots/846ea5576854468f25af3767d769b0805b1b08b6
-- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
-  "prefill_step_size": 2048, "seed": 0, "temperature": 0.6, "thinking_budget":
-  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
-  "&lt;think&gt;", "top_k": 0, "top_p": 0.95}
-- *EOS token:* &lt;/s&gt;
-
-#### Final answer
-
-```text
-Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth
-Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmouth Harbour, its hull and superstructure brilliantly lit by dockside lights and interior fixtures.
-Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Moored, Illuminated, Harbour, Ship, Seascape, Water, Hybrid-energy, Vessel, Car, Transportation, Mooring, Dock, Gangway, Ferry Terminal, Harbour Bridge, Water Reflections
-```
+- *Resolved model revision:* ded389e478f86d498ad9e7f47666e83b166a28f1
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--diffusiongemma-26B-A4B-it-mxfp8/snapshots/ded389e478f86d498ad9e7f47666e83b166a28f1
+- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
+  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
+- *EOS token:* &lt;eos&gt;
 
 *Readable output:*
 
 <pre class="model-output-readable">
-Alright, let's get this done. I need to create metadata for this image, a Wightlink ferry at night. First, I'll break down the request. It's about generating a title, description, and keywords based on the image and some hints.
-
-The image is of the *Victoria of Wight* at night. I've got a good starting point: the hints. The hint about the *Victoria of Wight* is spot-on. The *Wightlink* is crucial. I'll need to make sure the keywords reflect that.
-
-Now, for the title. It needs to be short and descriptive. I'm thinking "Wightlink Victoria of Wight Ferry Moored at Portsmouth." That's good, covers the essentials.
-
-Next, the description. I'll combine the hints. The *Victoria of Wight* is moored, illuminated, and the port is dark. The *Wightlink* branding is key. The description should also mention the lights. Okay, here's the description: "The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmouth Harbour, its hull and superstructure brilliantly lit by dockside lights and interior fixtures."
-
-Finally, keywords. I need to be thorough. I'll include the ship's name, operator, port, type, lighting, and some broader terms. I'll aim for a mix of specific details and general terms. "Wightlink," "Victoria of Wight," "Portsmouth," "Ferry," "Hybrid-energy," "Night," "Illuminated," "Harbour," "Moored," "Dock," "Ship," "Seascape," "Water," "Transportation," "Vessel," "Car," "Passenger," "Gangway," "Harbour Bridge," "Ferry Terminal," "Water Reflections."
-
-Okay, all the elements are in place. I'll format it correctly and send it off.
-&lt;/think&gt;
-
-Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth
-Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmouth Harbour, its hull and superstructure brilliantly lit by dockside lights and interior fixtures.
-Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Moored, Illuminated, Harbour, Ship, Seascape, Water, Hybrid-energy, Vessel, Car, Transportation, Mooring, Dock, Gangway, Ferry Terminal, Harbour Bridge, Water Reflections
+Title: Christmas lit high street in Beaconsfield at dusk
+Description: Vehicles drive along a busy British town high street decorated with festive Christmas lights and snowflake decorations across the road.
+Keywords: Beaconsfield, Buckinghamshire, England, High Street, Christmas lights, traffic, SUV, cars, dusk, town centre, architecture, pavement, pedestrian, United Kingdom
 </pre>
-
-<details>
-<summary>Exact raw output</summary>
-
-```text
-Alright, let's get this done. I need to create metadata for this image, a Wightlink ferry at night. First, I'll break down the request. It's about generating a title, description, and keywords based on the image and some hints.
-
-The image is of the *Victoria of Wight* at night. I've got a good starting point: the hints. The hint about the *Victoria of Wight* is spot-on. The *Wightlink* is crucial. I'll need to make sure the keywords reflect that.
-
-Now, for the title. It needs to be short and descriptive. I'm thinking "Wightlink Victoria of Wight Ferry Moored at Portsmouth." That's good, covers the essentials.
-
-Next, the description. I'll combine the hints. The *Victoria of Wight* is moored, illuminated, and the port is dark. The *Wightlink* branding is key. The description should also mention the lights. Okay, here's the description: "The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmouth Harbour, its hull and superstructure brilliantly lit by dockside lights and interior fixtures."
-
-Finally, keywords. I need to be thorough. I'll include the ship's name, operator, port, type, lighting, and some broader terms. I'll aim for a mix of specific details and general terms. "Wightlink," "Victoria of Wight," "Portsmouth," "Ferry," "Hybrid-energy," "Night," "Illuminated," "Harbour," "Moored," "Dock," "Ship," "Seascape," "Water," "Transportation," "Vessel," "Car," "Passenger," "Gangway," "Harbour Bridge," "Ferry Terminal," "Water Reflections."
-
-Okay, all the elements are in place. I'll format it correctly and send it off.
-</think>
-
-Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth
-Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at night in Portsmouth Harbour, its hull and superstructure brilliantly lit by dockside lights and interior fixtures.
-Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Moored, Illuminated, Harbour, Ship, Seascape, Water, Hybrid-energy, Vessel, Car, Transportation, Mooring, Dock, Gangway, Ferry Terminal, Harbour Bridge, Water Reflections
-```
-
-</details>
 
 </details>
 
@@ -638,26 +480,26 @@ Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Moored, Illumi
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type gemma4_unified)
-- *Model load time:* 1.75s
-- *Generation time:* 2.88s
-- *Total time:* 5.41s
-- *Prompt preparation time:* 0.643
-- *First-token latency:* 0.407
+- *Model load time:* 1.72s
+- *Generation time:* 3.07s
+- *Total time:* 5.51s
+- *Prompt preparation time:* 0.581
+- *First-token latency:* 0.739
 - *Cleanup time:* 0.109
-- *Prompt tokens:* 605
-- *Generation tokens:* 116
-- *Total tokens:* 721
-- *Prompt throughput (raw):* 1,487 tok/s
-- *Generation throughput (raw):* 62.2 tok/s
+- *Prompt tokens:* 596
+- *Generation tokens:* 114
+- *Total tokens:* 710
+- *Prompt throughput (raw):* 806 tok/s
+- *Generation throughput (raw):* 63.3 tok/s
 - *Peak memory (GB):* 7.8
 - *Active memory (GB):* 6.8
-- *Cache memory (GB):* 0.33
+- *Cache memory (GB):* 0.32
 - *Model-load active memory (GB):* 6.75
 - *Post-cleanup active memory (GB):* 0.0112
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1390
+- *Rendered prompt characters:* 1380
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.gemma4_unified.processing_gemma4_unified.Gemma4UnifiedProcessor
 - *Tokenizer:* transformers.models.gemma.tokenization_gemma.GemmaTokenizer
@@ -671,11 +513,14 @@ Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Moored, Illumi
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Victoria of Wight Ferry at Portsmouth Dock at Night
+Title:
+High Street at Dusk with Festive Christmas Decorations
 
-Description: The Wightlink ferry Victoria of Wight is moored at a terminal berth in Portsmouth at night, illuminated by dockside lights and interior fixtures. The ship's hull displays its name and branding as it sits in the water beside a pier.
+Description:
+Vehicles drive along a high street in Beaconsfield, Buckinghamshire, illuminated with festive Christmas lights and snowflake decorations at dusk. The scene captures shopfronts and architecture decorated with strings of light across the road.
 
-Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+Keywords:
+Beaconsfield, Buckinghamshire, England, United Kingdom, High Street, Christmas lights, festive decorations, dusk, street scene, traffic, car, SUV, shopfronts, architecture, night photography, town centre, city life, winter_festivities
 </pre>
 
 </details>
@@ -696,17 +541,17 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type gemma4)
-- *Model load time:* 2.39s
-- *Generation time:* 1.75s
-- *Total time:* 4.92s
-- *Prompt preparation time:* 0.618
-- *First-token latency:* 0.366
-- *Cleanup time:* 0.125
-- *Prompt tokens:* 605
-- *Generation tokens:* 97
-- *Total tokens:* 702
-- *Prompt throughput (raw):* 1,654 tok/s
-- *Generation throughput (raw):* 124 tok/s
+- *Model load time:* 2.37s
+- *Generation time:* 1.76s
+- *Total time:* 4.84s
+- *Prompt preparation time:* 0.56
+- *First-token latency:* 0.392
+- *Cleanup time:* 0.121
+- *Prompt tokens:* 596
+- *Generation tokens:* 109
+- *Total tokens:* 705
+- *Prompt throughput (raw):* 1,522 tok/s
+- *Generation throughput (raw):* 132 tok/s
 - *Peak memory (GB):* 16
 - *Active memory (GB):* 15
 - *Cache memory (GB):* 0.22
@@ -715,7 +560,7 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1390
+- *Rendered prompt characters:* 1380
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.gemma4.processing_gemma4.Gemma4Processor
 - *Tokenizer:* transformers.models.gemma.tokenization_gemma.GemmaTokenizer
@@ -729,9 +574,14 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Victoria of Wight ferry moored at Portsmouth terminal
-Description: The Wightlink hybrid-energy ferry Victoria of Wight is moored at a brightly illuminated dockside terminal in Portsmouth at night. The vessel's interior lights and dockside lamps create vibrant reflections on the dark water surface.
-Keywords: Boat, Dock, Ferry, Harbour, Night, Nightscape, Portsmouth, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Wightlink, Maritime, Seascape, Pier
+Title:
+Vehicles driving along a festive high street at dusk
+
+Description:
+Vehicles travel along a high street decorated with hanging Christmas lights and snowflake decorations at dusk in Beaconsfield, Buckinghamshire. The scene captures a bustling town centre atmosphere with illuminated storefronts and street lighting under a twilight sky.
+
+Keywords:
+Beaconsfield, Buckinghamshire, England, high street, Christmas lights, dusk, twilight, cars, driving, SUV, street scene, town centre, architecture, United Kingdom, festive, traffic, street lighting
 </pre>
 
 </details>
@@ -753,17 +603,17 @@ Keywords: Boat, Dock, Ferry, Harbour, Night, Nightscape, Portsmouth, Ship, Trans
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type gemma4)
 - *Model load time:* 1.62s
-- *Generation time:* 1.47s
-- *Total time:* 3.84s
-- *Prompt preparation time:* 0.617
-- *First-token latency:* 0.173
-- *Cleanup time:* 0.105
-- *Prompt tokens:* 601
-- *Generation tokens:* 85
-- *Total tokens:* 686
-- *Prompt throughput (raw):* 3,467 tok/s
-- *Generation throughput (raw):* 122 tok/s
-- *Peak memory (GB):* 5.9
+- *Generation time:* 1.56s
+- *Total time:* 3.88s
+- *Prompt preparation time:* 0.565
+- *First-token latency:* 0.398
+- *Cleanup time:* 0.104
+- *Prompt tokens:* 592
+- *Generation tokens:* 77
+- *Total tokens:* 669
+- *Prompt throughput (raw):* 1,488 tok/s
+- *Generation throughput (raw):* 123 tok/s
+- *Peak memory (GB):* 6.0
 - *Active memory (GB):* 5.2
 - *Cache memory (GB):* 0.08
 - *Model-load active memory (GB):* 5.16
@@ -771,7 +621,7 @@ Keywords: Boat, Dock, Ferry, Harbour, Night, Nightscape, Portsmouth, Ship, Trans
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1362
+- *Rendered prompt characters:* 1352
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.gemma4.processing_gemma4.Gemma4Processor
 - *Tokenizer:* transformers.models.gemma.tokenization_gemma.GemmaTokenizer
@@ -785,21 +635,21 @@ Keywords: Boat, Dock, Ferry, Harbour, Night, Nightscape, Portsmouth, Ship, Trans
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Wightlink Ferry Moored at Portsmouth Docks at Night
-Description: The Wightlink ferry, Victoria of Wight, is moored at the terminal berth in Portsmouth during the evening, illuminated by dockside lighting against the dark water.
-Keywords: Wightlink, Victoria of Wight, ferry, ship, boat, mooring, Portsmouth, dock, harbor, night, transportation, vessel, water, sea, arrival, voyage
+Title: High Street under twinkling lights at dusk
+Description: Vehicles navigate the high street illuminated by festive overhead lights during the early evening in a British town. The scene captures the atmosphere of approaching winter holidays.
+Keywords: High Street, Christmas lights, dusk, town centre, driving, vehicles, architecture, street scene, England, United Kingdom, approaching winter, festive, overhead lights
 </pre>
 
 </details>
 
 ---
 
-<a id="model-mlx-community-glm-46v-flash-4bit"></a>
+<a id="model-mlx-community-granite-40-3b-vision-4bit"></a>
 
-### mlx-community/GLM-4.6V-Flash-4bit
+### mlx-community/granite-4.0-3b-vision-4bit
 
 <details>
-<summary>Complete evidence: mlx-community/GLM-4.6V-Flash-4bit</summary>
+<summary>Complete evidence: mlx-community/granite-4.0-3b-vision-4bit</summary>
 
 - *Execution:* completed
 - *Mechanical checks:* no concerns detected
@@ -807,139 +657,44 @@ Keywords: Wightlink, Victoria of Wight, ferry, ship, boat, mooring, Portsmouth, 
   length limits and factual accuracy not assessed
 - *Maintainer status:* none
 - *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type glm4v)
-- *Model load time:* 1.17s
-- *Generation time:* 13.53s
-- *Total time:* 15.40s
-- *Prompt preparation time:* 0.593
-- *First-token latency:* 5.97
-- *Cleanup time:* 0.0921
-- *Prompt tokens:* 6,339
-- *Generation tokens:* 521
-- *Total tokens:* 6,860
-- *Prompt throughput (raw):* 1,062 tok/s
-- *Generation throughput (raw):* 74.2 tok/s
-- *Peak memory (GB):* 8.8
-- *Active memory (GB):* 7.1
-- *Cache memory (GB):* 0.48
-- *Model-load active memory (GB):* 7.08
-- *Post-cleanup active memory (GB):* 0.00269
+- *Arch supported by installed mlx-vlm:* yes (model_type granite4_vision)
+- *Model load time:* 0.61s
+- *Generation time:* 1.66s
+- *Total time:* 3.18s
+- *Prompt preparation time:* 0.796
+- *First-token latency:* 0.343
+- *Cleanup time:* 0.0919
+- *Prompt tokens:* 1,374
+- *Generation tokens:* 105
+- *Total tokens:* 1,479
+- *Prompt throughput (raw):* 4,006 tok/s
+- *Generation throughput (raw):* 184 tok/s
+- *Peak memory (GB):* 4.7
+- *Active memory (GB):* 3.0
+- *Cache memory (GB):* 0.22
+- *Model-load active memory (GB):* 3.03
+- *Post-cleanup active memory (GB):* 0.0125
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1393
+- *Rendered prompt characters:* 1550
 - *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.glm4v.processing.Glm46VProcessor
-- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Processor:* mlx_vlm.models.granite4_vision.processing_granite4_vision.Granite4VisionProcessor
+- *Tokenizer:* transformers.models.gpt2.tokenization_gpt2.GPT2Tokenizer
 - *Requested model revision:* not requested
-- *Resolved model revision:* bd7b20686e8cbf22ad221a3de8399cdc5a2a7e0e
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--GLM-4.6V-Flash-4bit/snapshots/bd7b20686e8cbf22ad221a3de8399cdc5a2a7e0e
+- *Resolved model revision:* 70fe1d89f42c71b5635cd945ed304bed438fa1e3
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--granite-4.0-3b-vision-4bit/snapshots/70fe1d89f42c71b5635cd945ed304bed438fa1e3
 - *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.8, "top_k": 2, "top_p": 0.6}
-- *EOS token:* <\|endoftext\|>
-
-#### Final answer
-
-```text
-Title: Victoria of Wight Ferry, Portsmouth
-Description: Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtures.
-Keywords: Victoria of Wight, Wightlink, Portsmouth, Ferry, Harbor, Night, Dock, Mooring, Water Reflections
-```
+  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
+- *EOS token:* <\|end_of_text\|>
 
 *Readable output:*
 
 <pre class="model-output-readable">
-&lt;think&gt;Got it, let's tackle this. First, the title needs to be 5-10 words. Looking at the image, the main subject is the Victoria of Wight ferry. So a title like "Victoria of Wight Ferry at Portsmouth" could work, but need to keep it concise. Maybe "Victoria of Wight Ferry, Portsmouth" — that's 6 words, good.
-
-Next, the description. Need to combine context (capture date/time, location) with main visible subject, setting, action, lighting, distinctive details. Let's see: The Victoria of Wight ferry is moored at Portsmouth terminal at night, illuminated by dockside lights and interior fixtures. Wait, but need to include the capture date/time? The context says "authoritative context" with capture date/time and GPS. So the description should mention the location (Portsmouth) and the time (night), and the main subject (Victoria of Wight ferry) and its state (moored at terminal berth). Also, lighting: dockside lights, interior fixtures. Let's craft that:
-
-"Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtures."
-
-That's two sentences? Wait, no, it's one sentence. The user said "1-2-sentence factual description". So that's okay.
-
-Now keywords. Need 10-18 unique, comma-separated keywords. Let's list from the hints and image:
-
-- Boat
-- Dock
-- Ferry
-- Harbor
-- Mooring
-- Night
-- Portsmouth
-- Ship
-- Victoria of Wight
-- Wightlink
-- Water Reflections
-- Water Transport
-
-Let's pick the most relevant ones. The main subject is Victoria of Wight, which is a Wightlink ferry. Location is Portsmouth, harbor, dock, mooring. Time is night, illuminated. So keywords should include:
-
-- Victoria of Wight
-- Wightlink
-- Portsmouth
-- Ferry
-- Harbor
-- Night
-- Dock
-- Mooring
-- Water Reflections
-
-That's 11 keywords, which is within 10-18. Let's check if all are unique and relevant. Yes.
-
-Now, putting it all together.&lt;/think&gt;
-Title: Victoria of Wight Ferry, Portsmouth
-Description: Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtures.
-Keywords: Victoria of Wight, Wightlink, Portsmouth, Ferry, Harbor, Night, Dock, Mooring, Water Reflections
+Title: "Christmas Lights on Beaconsfield High Street"
+Description: "A bustling high street in Beaconsfield, Buckinghamshire, England, adorned with Christmas lights and snowflake decorations, captures the essence of festive urban life during dusk."
+Keywords: Christmas lights, snowflake decorations, high street, vehicles, traffic, dusk, Beaconsfield, Buckinghamshire, England, festive atmosphere, urban scene, lights, decorations, architecture, town center, traffic light, pedestrian, storefronts, car, SUV.
 </pre>
-
-<details>
-<summary>Exact raw output</summary>
-
-```text
-<think>Got it, let's tackle this. First, the title needs to be 5-10 words. Looking at the image, the main subject is the Victoria of Wight ferry. So a title like "Victoria of Wight Ferry at Portsmouth" could work, but need to keep it concise. Maybe "Victoria of Wight Ferry, Portsmouth" — that's 6 words, good.
-
-Next, the description. Need to combine context (capture date/time, location) with main visible subject, setting, action, lighting, distinctive details. Let's see: The Victoria of Wight ferry is moored at Portsmouth terminal at night, illuminated by dockside lights and interior fixtures. Wait, but need to include the capture date/time? The context says "authoritative context" with capture date/time and GPS. So the description should mention the location (Portsmouth) and the time (night), and the main subject (Victoria of Wight ferry) and its state (moored at terminal berth). Also, lighting: dockside lights, interior fixtures. Let's craft that:
-
-"Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtures."
-
-That's two sentences? Wait, no, it's one sentence. The user said "1-2-sentence factual description". So that's okay.
-
-Now keywords. Need 10-18 unique, comma-separated keywords. Let's list from the hints and image:
-
-- Boat
-- Dock
-- Ferry
-- Harbor
-- Mooring
-- Night
-- Portsmouth
-- Ship
-- Victoria of Wight
-- Wightlink
-- Water Reflections
-- Water Transport
-
-Let's pick the most relevant ones. The main subject is Victoria of Wight, which is a Wightlink ferry. Location is Portsmouth, harbor, dock, mooring. Time is night, illuminated. So keywords should include:
-
-- Victoria of Wight
-- Wightlink
-- Portsmouth
-- Ferry
-- Harbor
-- Night
-- Dock
-- Mooring
-- Water Reflections
-
-That's 11 keywords, which is within 10-18. Let's check if all are unique and relevant. Yes.
-
-Now, putting it all together.</think>
-Title: Victoria of Wight Ferry, Portsmouth
-Description: Victoria of Wight ferry moored at Portsmouth terminal berth at night, illuminated by dockside lights and interior fixtures.
-Keywords: Victoria of Wight, Wightlink, Portsmouth, Ferry, Harbor, Night, Dock, Mooring, Water Reflections
-```
-
-</details>
 
 </details>
 
@@ -959,26 +714,26 @@ Keywords: Victoria of Wight, Wightlink, Portsmouth, Ferry, Harbor, Night, Dock, 
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type internvl_chat)
-- *Model load time:* 1.26s
-- *Generation time:* 4.65s
-- *Total time:* 6.71s
-- *Prompt preparation time:* 0.68
-- *First-token latency:* 2.03
-- *Cleanup time:* 0.104
-- *Prompt tokens:* 2,630
-- *Generation tokens:* 111
-- *Total tokens:* 2,741
-- *Prompt throughput (raw):* 1,298 tok/s
-- *Generation throughput (raw):* 56.5 tok/s
+- *Model load time:* 1.21s
+- *Generation time:* 4.12s
+- *Total time:* 6.05s
+- *Prompt preparation time:* 0.604
+- *First-token latency:* 2.15
+- *Cleanup time:* 0.106
+- *Prompt tokens:* 2,109
+- *Generation tokens:* 79
+- *Total tokens:* 2,188
+- *Prompt throughput (raw):* 981 tok/s
+- *Generation throughput (raw):* 56.9 tok/s
 - *Peak memory (GB):* 10
 - *Active memory (GB):* 8.9
-- *Cache memory (GB):* 0.62
+- *Cache memory (GB):* 0.51
 - *Model-load active memory (GB):* 8.94
 - *Post-cleanup active memory (GB):* 0.003
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1341
+- *Rendered prompt characters:* 1331
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.internvl_chat.processor.InternVLChatProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
@@ -992,25 +747,26 @@ Keywords: Victoria of Wight, Wightlink, Portsmouth, Ferry, Harbor, Night, Dock, 
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Night Mooring of Victoria of Wight Ferry
+Title:
+Christmas Lights on Beaconsfield High Street
 
 Description:
-The Wightlink hybrid-energy ferry Victoria of Wight is moored at Portsmouth's terminal berth at night, illuminated by dockside lights and interior lighting, with reflections visible on the water.
+Vehicles drive along Beaconsfield's high street at dusk, illuminated by festive Christmas lights and snowflake decorations.
 
 Keywords:
-Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+Christmas lights, Beaconsfield, Buckinghamshire, England, vehicles, high street, dusk, snowflakes, architecture, traffic, headlights, town centre, United Kingdom, festive decorations, street scene
 </pre>
 
 </details>
 
 ---
 
-<a id="model-mlx-community-lfm25-vl-3b-optiq-4bit"></a>
+<a id="model-mlx-community-minicpm-o-45-4bit"></a>
 
-### mlx-community/LFM2.5-VL-3B-OptiQ-4bit
+### mlx-community/MiniCPM-o-4_5-4bit
 
 <details>
-<summary>Complete evidence: mlx-community/LFM2.5-VL-3B-OptiQ-4bit</summary>
+<summary>Complete evidence: mlx-community/MiniCPM-o-4_5-4bit</summary>
 
 - *Execution:* completed
 - *Mechanical checks:* no concerns detected
@@ -1018,44 +774,231 @@ Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Night
   length limits and factual accuracy not assessed
 - *Maintainer status:* none
 - *Observations:* none
-- *Arch supported by installed mlx-vlm:* yes (model_type lfm2_vl)
-- *Model load time:* 0.78s
-- *Generation time:* 1.86s
-- *Total time:* 3.47s
-- *Prompt preparation time:* 0.732
-- *First-token latency:* 0.605
-- *Cleanup time:* 0.0837
-- *Prompt tokens:* 2,628
-- *Generation tokens:* 117
-- *Total tokens:* 2,745
-- *Prompt throughput (raw):* 4,347 tok/s
-- *Generation throughput (raw):* 213 tok/s
-- *Peak memory (GB):* 3.9
-- *Active memory (GB):* 2.8
-- *Cache memory (GB):* 0.10
-- *Model-load active memory (GB):* 2.82
-- *Post-cleanup active memory (GB):* 0.00357
+- *Arch supported by installed mlx-vlm:* yes (model_type minicpmo)
+- *Model load time:* 1.11s
+- *Generation time:* 10.46s
+- *Total time:* 12.16s
+- *Prompt preparation time:* 0.479
+- *First-token latency:* 0.365
+- *Cleanup time:* 0.0986
+- *Prompt tokens:* 383
+- *Generation tokens:* 982
+- *Total tokens:* 1,365
+- *Prompt throughput (raw):* 1,051 tok/s
+- *Generation throughput (raw):* 102 tok/s
+- *Peak memory (GB):* 7.0
+- *Active memory (GB):* 6.1
+- *Cache memory (GB):* 0.25
+- *Model-load active memory (GB):* 6.15
+- *Post-cleanup active memory (GB):* 0.0049
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1387
+- *Rendered prompt characters:* 1362
 - *Image placeholders:* 1
-- *Processor:* transformers.models.lfm2_vl.processing_lfm2_vl.Lfm2VlProcessor
-- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Processor:* mlx_vlm.models.minicpmo.processing_minicpmo.MiniCPMOProcessor
+- *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
-- *Resolved model revision:* b6311011d95c8894a57289bba8b916e6fbae9a61
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--LFM2.5-VL-3B-OptiQ-4bit/snapshots/b6311011d95c8894a57289bba8b916e6fbae9a61
+- *Resolved model revision:* 592c09d85e7bffbc8f8e45a417aa8e9a96119814
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--MiniCPM-o-4_5-4bit/snapshots/592c09d85e7bffbc8f8e45a417aa8e9a96119814
 - *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
+  "seed": 0, "temperature": 0.6, "top_k": 20, "top_p": 0.95}
 - *EOS token:* <\|im_end\|>
+
+#### Final answer
+
+```text
+Okay, let me process this image and the given context to create the proper British-English catalogue metadata. The user wants a title, a description, and keywords. I need to make sure everything is fact-based, using the image details and the provided context.
+
+First, the title should be concise, 5-10 words. Looking at the scene: a high street at dusk with Christmas lights and cars. Maybe "Dusk High Street with Christmas Lights and Traffic".
+
+For the description, I need to combine context and visible elements. The capture time is 2026-12-05 17:11:56 UTC+01:00, GPS is 51.613861°N, 0.640621°W. The setting is a British high street (Beaconsfield, Buckinghamshire) with vehicles, illuminated by Christmas lights and snowflake decorations at dusk. Visible details: cars with headlights, buildings lining the street, streetlights, bollards, shops. The description should mention the high street, the time of day (dusk), the decorations, the vehicles, and the location context.
+
+Keywords need to be 10-18 unique, comma-separated. From the hints and image: England, Christmas lights, snowflake decorations, dusk, vehicles, cars, SUV (since there's a silver SUV), driving, high street, pavement (sidewalk), pedestrian (though not clear if many, but shops suggest), road, traffic, traffic light (visible?), architecture (brick buildings), British town, town centre, street scene, winter (implied by Christmas), outdoor lights, commercial, Beaconsfield, Buckinghamshire, United Kingdom.
+
+Wait, I should check if all these are visible or just inferred. The image shows cars driving, Christmas lights strung across the road with snowflake ornaments, dusk sky, buildings with shops, streetlights, bollards along the curb. The context specifies Beaconsfield, so that's a key keyword. Also, "architecture" might apply to the brick buildings. "Headlights" are visible on the cars. "Traffic" is present with multiple vehicles. "Street scene" is a good fit. Need to make sure they're unique and relevant.
+
+Let me draft each part step by step, ensuring no contradictions and using only visible or contextually authoritative details.
+</think>
+
+Title:
+Dusk High Street with Christmas Lights and Traffic
+
+Description:
+A high street in Beaconsfield, Buckinghamshire, England, is illuminated by festive Christmas lights and snowflake decorations at dusk, with vehicles including an SUV driving along the road, storefronts lit, and street activity visible under evening skies.
+
+Keywords:  
+Christmas lights, dusk, high street, vehicles, cars, SUV, Beaconsfield, Buckinghamshire, England, street scene, traffic, headlights, architecture, pavement, commercial street, outdoor lights, United Kingdom, winter
+```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Nighttime docking of Wightlink hybrid-energy ferry Victoria of Wight
-Description: A brightly illuminated Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, dockside lights reflecting on the water.
-Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Wightlink, Hybrid Energy
+&lt;think&gt;
+User is asking me to create British-English catalogue metadata from an image, using the provided context and image details. I need to follow the instructions carefully.
+
+First, I'll extract the concrete 5-10 word title. Looking at the image, it's a high street at dusk with Christmas lights and cars. The setting is a British town, likely Beaconsfield. So a good title might be something like "High Street Christmas Lights at Dusk".
+
+Next, the factual description. I must combine context and visible elements. The context gives the date/time (2026-12-05 17:11:56 UTC+01:00) and GPS (51.613861°N, 0.640621°W). The image shows vehicles driving, Christmas lights, snowflake decorations, dusk lighting, buildings, and a street scene in what's likely Beaconsfield, Buckinghamshire. I should mention the high street, illuminated with Christmas lights, cars with headlights on, dusk setting, and the British town context.
+
+Then keywords: I need 10-18 unique, comma-separated ones. From the hints and image: England, Christmas lights, snowflake decorations, dusk, vehicles, cars, SUV, high street, street scene, traffic, architecture, British town, pavement, traffic light, headlights, Beaconsfield, Buckinghamshire, United Kingdom. Also, maybe "commercial street", "winter", "outdoor lights".
+
+I must ensure that any details from the image take precedence over conflicting hints. For example, the hint says "snowflake decorations suspended across the road", which matches the image. The context specifies the location as Beaconsfield, Buckinghamshire, England, which is correct.
+
+Now, assembling the required sections as instructed.
+&lt;/think&gt;Okay, let me process this image and the given context to create the proper British-English catalogue metadata. The user wants a title, a description, and keywords. I need to make sure everything is fact-based, using the image details and the provided context.
+
+First, the title should be concise, 5-10 words. Looking at the scene: a high street at dusk with Christmas lights and cars. Maybe "Dusk High Street with Christmas Lights and Traffic".
+
+For the description, I need to combine context and visible elements. The capture time is 2026-12-05 17:11:56 UTC+01:00, GPS is 51.613861°N, 0.640621°W. The setting is a British high street (Beaconsfield, Buckinghamshire) with vehicles, illuminated by Christmas lights and snowflake decorations at dusk. Visible details: cars with headlights, buildings lining the street, streetlights, bollards, shops. The description should mention the high street, the time of day (dusk), the decorations, the vehicles, and the location context.
+
+Keywords need to be 10-18 unique, comma-separated. From the hints and image: England, Christmas lights, snowflake decorations, dusk, vehicles, cars, SUV (since there's a silver SUV), driving, high street, pavement (sidewalk), pedestrian (though not clear if many, but shops suggest), road, traffic, traffic light (visible?), architecture (brick buildings), British town, town centre, street scene, winter (implied by Christmas), outdoor lights, commercial, Beaconsfield, Buckinghamshire, United Kingdom.
+
+Wait, I should check if all these are visible or just inferred. The image shows cars driving, Christmas lights strung across the road with snowflake ornaments, dusk sky, buildings with shops, streetlights, bollards along the curb. The context specifies Beaconsfield, so that's a key keyword. Also, "architecture" might apply to the brick buildings. "Headlights" are visible on the cars. "Traffic" is present with multiple vehicles. "Street scene" is a good fit. Need to make sure they're unique and relevant.
+
+Let me draft each part step by step, ensuring no contradictions and using only visible or contextually authoritative details.
+&lt;/think&gt;
+
+Title:
+Dusk High Street with Christmas Lights and Traffic
+
+Description:
+A high street in Beaconsfield, Buckinghamshire, England, is illuminated by festive Christmas lights and snowflake decorations at dusk, with vehicles including an SUV driving along the road, storefronts lit, and street activity visible under evening skies.
+
+Keywords:
+Christmas lights, dusk, high street, vehicles, cars, SUV, Beaconsfield, Buckinghamshire, England, street scene, traffic, headlights, architecture, pavement, commercial street, outdoor lights, United Kingdom, winter
 </pre>
+
+<details>
+<summary>Exact raw output</summary>
+
+```text
+<think>
+User is asking me to create British-English catalogue metadata from an image, using the provided context and image details. I need to follow the instructions carefully.
+
+First, I'll extract the concrete 5-10 word title. Looking at the image, it's a high street at dusk with Christmas lights and cars. The setting is a British town, likely Beaconsfield. So a good title might be something like "High Street Christmas Lights at Dusk".
+
+Next, the factual description. I must combine context and visible elements. The context gives the date/time (2026-12-05 17:11:56 UTC+01:00) and GPS (51.613861°N, 0.640621°W). The image shows vehicles driving, Christmas lights, snowflake decorations, dusk lighting, buildings, and a street scene in what's likely Beaconsfield, Buckinghamshire. I should mention the high street, illuminated with Christmas lights, cars with headlights on, dusk setting, and the British town context.
+
+Then keywords: I need 10-18 unique, comma-separated ones. From the hints and image: England, Christmas lights, snowflake decorations, dusk, vehicles, cars, SUV, high street, street scene, traffic, architecture, British town, pavement, traffic light, headlights, Beaconsfield, Buckinghamshire, United Kingdom. Also, maybe "commercial street", "winter", "outdoor lights".
+
+I must ensure that any details from the image take precedence over conflicting hints. For example, the hint says "snowflake decorations suspended across the road", which matches the image. The context specifies the location as Beaconsfield, Buckinghamshire, England, which is correct.
+
+Now, assembling the required sections as instructed.
+</think>Okay, let me process this image and the given context to create the proper British-English catalogue metadata. The user wants a title, a description, and keywords. I need to make sure everything is fact-based, using the image details and the provided context.
+
+First, the title should be concise, 5-10 words. Looking at the scene: a high street at dusk with Christmas lights and cars. Maybe "Dusk High Street with Christmas Lights and Traffic".
+
+For the description, I need to combine context and visible elements. The capture time is 2026-12-05 17:11:56 UTC+01:00, GPS is 51.613861°N, 0.640621°W. The setting is a British high street (Beaconsfield, Buckinghamshire) with vehicles, illuminated by Christmas lights and snowflake decorations at dusk. Visible details: cars with headlights, buildings lining the street, streetlights, bollards, shops. The description should mention the high street, the time of day (dusk), the decorations, the vehicles, and the location context.
+
+Keywords need to be 10-18 unique, comma-separated. From the hints and image: England, Christmas lights, snowflake decorations, dusk, vehicles, cars, SUV (since there's a silver SUV), driving, high street, pavement (sidewalk), pedestrian (though not clear if many, but shops suggest), road, traffic, traffic light (visible?), architecture (brick buildings), British town, town centre, street scene, winter (implied by Christmas), outdoor lights, commercial, Beaconsfield, Buckinghamshire, United Kingdom.
+
+Wait, I should check if all these are visible or just inferred. The image shows cars driving, Christmas lights strung across the road with snowflake ornaments, dusk sky, buildings with shops, streetlights, bollards along the curb. The context specifies Beaconsfield, so that's a key keyword. Also, "architecture" might apply to the brick buildings. "Headlights" are visible on the cars. "Traffic" is present with multiple vehicles. "Street scene" is a good fit. Need to make sure they're unique and relevant.
+
+Let me draft each part step by step, ensuring no contradictions and using only visible or contextually authoritative details.
+</think>
+
+Title:
+Dusk High Street with Christmas Lights and Traffic
+
+Description:
+A high street in Beaconsfield, Buckinghamshire, England, is illuminated by festive Christmas lights and snowflake decorations at dusk, with vehicles including an SUV driving along the road, storefronts lit, and street activity visible under evening skies.
+
+Keywords:  
+Christmas lights, dusk, high street, vehicles, cars, SUV, Beaconsfield, Buckinghamshire, England, street scene, traffic, headlights, architecture, pavement, commercial street, outdoor lights, United Kingdom, winter
+```
+
+</details>
+
+</details>
+
+---
+
+<a id="model-mlx-community-minicpm-v-47-1b-4bit"></a>
+
+### mlx-community/MiniCPM-V-4.7-1B-4bit
+
+<details>
+<summary>Complete evidence: mlx-community/MiniCPM-V-4.7-1B-4bit</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* no concerns detected
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* none
+- *Observations:* none
+- *Arch supported by installed mlx-vlm:* yes (model_type minicpmv4_7)
+- *Model load time:* 0.94s
+- *Generation time:* 3.44s
+- *Total time:* 5.14s
+- *Prompt preparation time:* 0.651
+- *First-token latency:* 1.61
+- *Cleanup time:* 0.0924
+- *Prompt tokens:* 928
+- *Generation tokens:* 377
+- *Total tokens:* 1,305
+- *Prompt throughput (raw):* 576 tok/s
+- *Generation throughput (raw):* 313 tok/s
+- *Peak memory (GB):* 3.7
+- *Active memory (GB):* 2.7
+- *Cache memory (GB):* 0.06
+- *Model-load active memory (GB):* 2.67
+- *Post-cleanup active memory (GB):* 0.00408
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* completed
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1377
+- *Processor:* mlx_vlm.models.minicpmv4_7.processing_minicpmv4_7.MiniCPMV4_7Processor
+- *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
+- *Requested model revision:* not requested
+- *Resolved model revision:* 13caa569f70e4b68b0ad7dd9574f15a241b34a7d
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--MiniCPM-V-4.7-1B-4bit/snapshots/13caa569f70e4b68b0ad7dd9574f15a241b34a7d
+- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
+  "prefill_step_size": 2048, "seed": 0, "temperature": 0.0, "thinking_budget":
+  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
+  "&lt;think&gt;", "top_k": 0, "top_p": 1.0}
+- *EOS token:* <\|im_end\|>
+
+#### Final answer
+
+```text
+Title: Christmas Lights Over High Street in Beaconsfield  
+Description: The high street at dusk features illuminated Christmas lights and snowflake decorations, with vehicles driving along the road under twilight skies.  
+Keywords: Christmas, lights, high, street, dusk, Beaconsfield, UK, shops, decorations, cars, traffic, architecture, town, illuminated, festive, road, pedestrian
+```
+
+*Readable output:*
+
+<pre class="model-output-readable">
+Okay, let me tackle this. First, the title needs to be 5-10 words. The image shows a town at dusk with Christmas lights. So, maybe "Christmas Lights Over High Street in Beaconsfield." That’s 8 words, fits.
+
+Next, description. The setting is Beaconsfield, UK, dusk with illuminated shops and decorations. Main subject is cars driving along the high street, decorated with icings and snowflakes. Details: vehicles, streetlights, storefronts.
+
+Keywords should be unique. Let’s list: Christmas, lights, high, street, dusk, Beaconsfield, UK, shops, decorations, cars, traffic, architecture, town, center, illuminated, festive, road, pedestrian, SUV, red, white, black, silver, yellow, blue, green. Wait, need 10-18. Let’s count: Christmas, lights, high, street, dusk, Beaconsfield, UK, shops, decorations, cars, traffic, architecture, town, center, illuminated, festive, road, pedestrian, SUV, red, white, black, silver, yellow, blue. That’s 24, but maybe select 10-18. Let’s pick: Christmas, lights, high, street, dusk, Beaconsfield, UK, shops, decorations, cars, traffic, architecture, town, illuminated, festive, road, pedestrian. That’s 15 keywords.
+&lt;/think&gt;
+
+Title: Christmas Lights Over High Street in Beaconsfield
+Description: The high street at dusk features illuminated Christmas lights and snowflake decorations, with vehicles driving along the road under twilight skies.
+Keywords: Christmas, lights, high, street, dusk, Beaconsfield, UK, shops, decorations, cars, traffic, architecture, town, illuminated, festive, road, pedestrian
+</pre>
+
+<details>
+<summary>Exact raw output</summary>
+
+```text
+Okay, let me tackle this. First, the title needs to be 5-10 words. The image shows a town at dusk with Christmas lights. So, maybe "Christmas Lights Over High Street in Beaconsfield." That’s 8 words, fits.
+
+Next, description. The setting is Beaconsfield, UK, dusk with illuminated shops and decorations. Main subject is cars driving along the high street, decorated with icings and snowflakes. Details: vehicles, streetlights, storefronts.
+
+Keywords should be unique. Let’s list: Christmas, lights, high, street, dusk, Beaconsfield, UK, shops, decorations, cars, traffic, architecture, town, center, illuminated, festive, road, pedestrian, SUV, red, white, black, silver, yellow, blue, green. Wait, need 10-18. Let’s count: Christmas, lights, high, street, dusk, Beaconsfield, UK, shops, decorations, cars, traffic, architecture, town, center, illuminated, festive, road, pedestrian, SUV, red, white, black, silver, yellow, blue. That’s 24, but maybe select 10-18. Let’s pick: Christmas, lights, high, street, dusk, Beaconsfield, UK, shops, decorations, cars, traffic, architecture, town, illuminated, festive, road, pedestrian. That’s 15 keywords.
+</think>
+
+Title: Christmas Lights Over High Street in Beaconsfield  
+Description: The high street at dusk features illuminated Christmas lights and snowflake decorations, with vehicles driving along the road under twilight skies.  
+Keywords: Christmas, lights, high, street, dusk, Beaconsfield, UK, shops, decorations, cars, traffic, architecture, town, illuminated, festive, road, pedestrian
+```
+
+</details>
 
 </details>
 
@@ -1076,25 +1019,25 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type minicpmv4_7)
 - *Model load time:* 2.67s
-- *Generation time:* 11.85s
-- *Total time:* 15.37s
-- *Prompt preparation time:* 0.695
-- *First-token latency:* 0.606
-- *Cleanup time:* 0.126
-- *Prompt tokens:* 941
-- *Generation tokens:* 917
-- *Total tokens:* 1,858
-- *Prompt throughput (raw):* 1,553 tok/s
-- *Generation throughput (raw):* 86.8 tok/s
+- *Generation time:* 12.05s
+- *Total time:* 15.50s
+- *Prompt preparation time:* 0.642
+- *First-token latency:* 0.777
+- *Cleanup time:* 0.125
+- *Prompt tokens:* 928
+- *Generation tokens:* 925
+- *Total tokens:* 1,853
+- *Prompt throughput (raw):* 1,194 tok/s
+- *Generation throughput (raw):* 86.9 tok/s
 - *Peak memory (GB):* 25
 - *Active memory (GB):* 24
-- *Cache memory (GB):* 0.14
+- *Cache memory (GB):* 0.13
 - *Model-load active memory (GB):* 23.5
 - *Post-cleanup active memory (GB):* 0.00459
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1387
+- *Rendered prompt characters:* 1377
 - *Processor:* mlx_vlm.models.minicpmv4_7.processing_minicpmv4_7.MiniCPMV4_7Processor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -1109,148 +1052,102 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 #### Final answer
 
 ```text
-Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night
+Title: Beaconsfield High Street Christmas Lights at Dusk
 
-Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights. The large white vessel reflects onto the dark water alongside the modern port infrastructure.
+Description: This image captures a high street in Beaconsfield, Buckinghamshire, England, illuminated with festive Christmas lights and snowflake decorations suspended across the road at dusk. Vehicles drive along the street, with lit shopfronts and streetlights enhancing the evening ambiance of the town centre.
 
-Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights
+Keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, dusk, evening, vehicles, cars, SUV, driving, shopfronts, streetlights, festive, town centre, architecture
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-I need to create British-English catalogue metadata based on the image and the provided context.
+I need to create metadata for this image. Let's start by analyzing the image and the provided context.
 
-First, I'll analyze the image:
-- It's a night scene.
-- A large ferry is docked at a pier.
-- The ferry has "WIGHTLINK" written on the side.
-- The name of the ferry is "VICTORIA OF WIGHT".
-- The text "PORTSOUTH" is visible near the name (likely Portsmouth).
-- There's a smaller blue boat in the bottom left corner.
-- The water reflects the lights.
-- There's a modern building/terminal on the right.
-- The ferry is illuminated by dockside lights and interior lights.
-- The context says it's a hybrid-energy ferry.
+First, the capture date/time is 2026-12-05 17:11:56 UTC+01:00, and the GPS is 51.613861°N, 0.640621°W. The location is Beaconsfield, Buckinghamshire, England, as per the descriptive hint.
 
-Next, I'll look at the context:
-- Capture date/time: 2026-11-28 18:06:38 UTC+01:00
-- GPS: 50.794167°N, 1.106944°W (This is Portsmouth)
-- Description hint: Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night.
+Looking at the image: it's a high street at dusk, with Christmas lights and snowflake decorations hanging across the road. There are cars driving, buildings with shops (like "Sally Beauty", "Cancer Research UK", "Howley"), streetlights, and festive lighting. The lighting is from the street lamps and the Christmas decorations, creating a warm glow. The sky is dark blue, indicating evening.
 
-Now, I need to construct the metadata:
+Now, for the title: it should be 5-10 words. Something like "Beaconsfield High Street Christmas Lights at Dusk" or "Festive High Street Scene with Christmas Decorations". Let's go with "Beaconsfield High Street Christmas Lights at Dusk".
 
-Title: Needs to be 5-10 words.
-- "Wightlink Ferry Victoria of Wight Moored at Portsmouth Night" (9 words)
-- "Victoria of Wight Ferry Docked at Portsmouth Terminal at Night" (9 words)
-- "Wightlink Victoria of Wight Ferry Illuminated at Portsmouth Dock" (8 words)
+Description: Need to combine context with visible details. The image shows a high street in Beaconsfield, Buckinghamshire, illuminated with festive Christmas lights and snowflake decorations suspended across the road. Vehicles drive along the street at dusk, with shopfronts lit up on either side, capturing the evening ambiance of a British town centre.
 
-Let's go with: "Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night"
+Keywords: Need 10-18 unique keywords. Let's list them: Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, dusk, evening, vehicles, cars, SUV, driving, shopfronts, streetlights, festive, town centre, architecture, British town.
 
-Description: 1-2 sentences. Combine context with visible subject, setting, action, lighting, distinctive details.
-- The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights.
-- The large white vessel reflects onto the dark water alongside the modern port infrastructure.
+Let me check the constraints. The title should be 5-10 words. "Beaconsfield High Street Christmas Lights at Dusk" is 6 words. Good.
 
-Keywords: 10-18 unique, comma-separated.
-- Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Moored, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid, Lights, Seascape.
+Description: 1-2 sentences. Combine context (date, location) with main subject (high street, Christmas lights, vehicles), setting (dusk, shops), action (driving), lighting (streetlights, decorations), distinctive details (snowflakes, shop signs).
 
-Let's refine the keywords to ensure they are unique and relevant.
-- Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights.
+Keywords: 10-18 unique, comma-separated. Make sure they cover context and visible details.
 
-Check constraints:
-- British-English spelling (Harbour, Mooring, etc. - though 'Harbor' is also used in UK sometimes, 'Harbour' is more traditional British).
-- No claim of GPS/Date being visible.
-- Treat date/GPS as facts.
+Let's draft:
 
-Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night
-Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights. The large white vessel reflects onto the dark water alongside the modern port infrastructure.
-Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights
+Title: Beaconsfield High Street Christmas Lights at Dusk
 
-Wait, I need to check the word count for the title.
-"Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night" -&gt; 9 words. Good.
+Description: This image captures a high street in Beaconsfield, Buckinghamshire, England, illuminated with festive Christmas lights and snowflake decorations suspended across the road at dusk. Vehicles drive along the street, with lit shopfronts and streetlights enhancing the evening ambiance of the town centre.
 
-Description looks good.
+Keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, dusk, evening, vehicles, cars, SUV, driving, shopfronts, streetlights, festive, town centre, architecture
 
-Keywords: 16 keywords. Good.
+Wait, let's check the keyword count. That's 18 keywords. Good.
 
-Let's double check the image details.
+Make sure the description uses the authoritative context (date/time, GPS) but doesn't claim they're visible. The context says capture date/time is 2026-12-05, but the description doesn't need to include the exact time, just the setting (dusk/evening).
 
+Also, check if any hints conflict. The hint says "Beaconsfield, Buckinghamshire, England" which matches the GPS (51.613861°N, 0.640621°W is indeed Beaconsfield). So that's consistent.
+
+Final check: Title is 5-10 words. Description is 1-2 sentences. Keywords are 10-18 unique
 &lt;/think&gt;
 
-Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night
+Title: Beaconsfield High Street Christmas Lights at Dusk
 
-Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights. The large white vessel reflects onto the dark water alongside the modern port infrastructure.
+Description: This image captures a high street in Beaconsfield, Buckinghamshire, England, illuminated with festive Christmas lights and snowflake decorations suspended across the road at dusk. Vehicles drive along the street, with lit shopfronts and streetlights enhancing the evening ambiance of the town centre.
 
-Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights
+Keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, dusk, evening, vehicles, cars, SUV, driving, shopfronts, streetlights, festive, town centre, architecture
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-I need to create British-English catalogue metadata based on the image and the provided context.
+I need to create metadata for this image. Let's start by analyzing the image and the provided context.
 
-First, I'll analyze the image:
-- It's a night scene.
-- A large ferry is docked at a pier.
-- The ferry has "WIGHTLINK" written on the side.
-- The name of the ferry is "VICTORIA OF WIGHT".
-- The text "PORTSOUTH" is visible near the name (likely Portsmouth).
-- There's a smaller blue boat in the bottom left corner.
-- The water reflects the lights.
-- There's a modern building/terminal on the right.
-- The ferry is illuminated by dockside lights and interior lights.
-- The context says it's a hybrid-energy ferry.
+First, the capture date/time is 2026-12-05 17:11:56 UTC+01:00, and the GPS is 51.613861°N, 0.640621°W. The location is Beaconsfield, Buckinghamshire, England, as per the descriptive hint.
 
-Next, I'll look at the context:
-- Capture date/time: 2026-11-28 18:06:38 UTC+01:00
-- GPS: 50.794167°N, 1.106944°W (This is Portsmouth)
-- Description hint: Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night.
+Looking at the image: it's a high street at dusk, with Christmas lights and snowflake decorations hanging across the road. There are cars driving, buildings with shops (like "Sally Beauty", "Cancer Research UK", "Howley"), streetlights, and festive lighting. The lighting is from the street lamps and the Christmas decorations, creating a warm glow. The sky is dark blue, indicating evening.
 
-Now, I need to construct the metadata:
+Now, for the title: it should be 5-10 words. Something like "Beaconsfield High Street Christmas Lights at Dusk" or "Festive High Street Scene with Christmas Decorations". Let's go with "Beaconsfield High Street Christmas Lights at Dusk".
 
-Title: Needs to be 5-10 words.
-- "Wightlink Ferry Victoria of Wight Moored at Portsmouth Night" (9 words)
-- "Victoria of Wight Ferry Docked at Portsmouth Terminal at Night" (9 words)
-- "Wightlink Victoria of Wight Ferry Illuminated at Portsmouth Dock" (8 words)
+Description: Need to combine context with visible details. The image shows a high street in Beaconsfield, Buckinghamshire, illuminated with festive Christmas lights and snowflake decorations suspended across the road. Vehicles drive along the street at dusk, with shopfronts lit up on either side, capturing the evening ambiance of a British town centre.
 
-Let's go with: "Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night"
+Keywords: Need 10-18 unique keywords. Let's list them: Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, dusk, evening, vehicles, cars, SUV, driving, shopfronts, streetlights, festive, town centre, architecture, British town.
 
-Description: 1-2 sentences. Combine context with visible subject, setting, action, lighting, distinctive details.
-- The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights.
-- The large white vessel reflects onto the dark water alongside the modern port infrastructure.
+Let me check the constraints. The title should be 5-10 words. "Beaconsfield High Street Christmas Lights at Dusk" is 6 words. Good.
 
-Keywords: 10-18 unique, comma-separated.
-- Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Moored, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid, Lights, Seascape.
+Description: 1-2 sentences. Combine context (date, location) with main subject (high street, Christmas lights, vehicles), setting (dusk, shops), action (driving), lighting (streetlights, decorations), distinctive details (snowflakes, shop signs).
 
-Let's refine the keywords to ensure they are unique and relevant.
-- Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights.
+Keywords: 10-18 unique, comma-separated. Make sure they cover context and visible details.
 
-Check constraints:
-- British-English spelling (Harbour, Mooring, etc. - though 'Harbor' is also used in UK sometimes, 'Harbour' is more traditional British).
-- No claim of GPS/Date being visible.
-- Treat date/GPS as facts.
+Let's draft:
 
-Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night
-Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights. The large white vessel reflects onto the dark water alongside the modern port infrastructure.
-Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights
+Title: Beaconsfield High Street Christmas Lights at Dusk
 
-Wait, I need to check the word count for the title.
-"Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night" -> 9 words. Good.
+Description: This image captures a high street in Beaconsfield, Buckinghamshire, England, illuminated with festive Christmas lights and snowflake decorations suspended across the road at dusk. Vehicles drive along the street, with lit shopfronts and streetlights enhancing the evening ambiance of the town centre.
 
-Description looks good.
+Keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, dusk, evening, vehicles, cars, SUV, driving, shopfronts, streetlights, festive, town centre, architecture
 
-Keywords: 16 keywords. Good.
+Wait, let's check the keyword count. That's 18 keywords. Good.
 
-Let's double check the image details.
+Make sure the description uses the authoritative context (date/time, GPS) but doesn't claim they're visible. The context says capture date/time is 2026-12-05, but the description doesn't need to include the exact time, just the setting (dusk/evening).
 
+Also, check if any hints conflict. The hint says "Beaconsfield, Buckinghamshire, England" which matches the GPS (51.613861°N, 0.640621°W is indeed Beaconsfield). So that's consistent.
+
+Final check: Title is 5-10 words. Description is 1-2 sentences. Keywords are 10-18 unique
 </think>
 
-Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Terminal Night
+Title: Beaconsfield High Street Christmas Lights at Dusk
 
-Description: The Wightlink ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, brightly illuminated by dockside floodlights and interior cabin lights. The large white vessel reflects onto the dark water alongside the modern port infrastructure.
+Description: This image captures a high street in Beaconsfield, Buckinghamshire, England, illuminated with festive Christmas lights and snowflake decorations suspended across the road at dusk. Vehicles drive along the street, with lit shopfronts and streetlights enhancing the evening ambiance of the town centre.
 
-Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring, Terminal, Water Reflections, Ship, Vessel, Transportation, Harbour, Pier, Hybrid Energy, Lights
+Keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, dusk, evening, vehicles, cars, SUV, driving, shopfronts, streetlights, festive, town centre, architecture
 ```
 
 </details>
@@ -1273,26 +1170,26 @@ Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring,
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type mistral3)
-- *Model load time:* 1.41s
-- *Generation time:* 3.91s
-- *Total time:* 6.01s
-- *Prompt preparation time:* 0.584
-- *First-token latency:* 1.64
-- *Cleanup time:* 0.092
-- *Prompt tokens:* 2,593
-- *Generation tokens:* 114
-- *Total tokens:* 2,707
-- *Prompt throughput (raw):* 1,576 tok/s
-- *Generation throughput (raw):* 67.0 tok/s
-- *Peak memory (GB):* 12
+- *Model load time:* 1.27s
+- *Generation time:* 4.48s
+- *Total time:* 6.38s
+- *Prompt preparation time:* 0.523
+- *First-token latency:* 2.29
+- *Cleanup time:* 0.0926
+- *Prompt tokens:* 2,924
+- *Generation tokens:* 112
+- *Total tokens:* 3,036
+- *Prompt throughput (raw):* 1,279 tok/s
+- *Generation throughput (raw):* 66.1 tok/s
+- *Peak memory (GB):* 13
 - *Active memory (GB):* 8.0
-- *Cache memory (GB):* 0.51
+- *Cache memory (GB):* 0.56
 - *Model-load active memory (GB):* 8.01
 - *Post-cleanup active memory (GB):* 0.00516
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 3774
+- *Rendered prompt characters:* 3764
 - *Processor:* mlx_vlm.models.mistral3.processing_mistral3.Mistral3Processor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
@@ -1306,13 +1203,13 @@ Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Dock, Mooring,
 
 <pre class="model-output-readable">
 Title:
-**"Victoria of Wight Ferry Moored at Portsmouth Terminal – Night"**
+**Dusk Christmas Lights on Beaconsfield High Street**
 
 Description:
-The Wightlink hybrid-energy ferry *Victoria of Wight* is docked at the illuminated Portsmouth terminal at night, with its gangway extended and interior lights visible, reflecting on the calm water.
+A bustling Beaconsfield high street at dusk, where cars drive along a well-lit road adorned with festive Christmas lights and suspended snowflake decorations, creating a vibrant holiday atmosphere.
 
 Keywords:
-Ferry, Wightlink, Victoria of Wight, Portsmouth, night scene, docked vessel, terminal berth, gangway, illuminated ship, water reflections, harbor lights, maritime transport, hybrid-energy ferry, mooring post, seascape, transportation infrastructure
+Christmas lights, Beaconsfield, Buckinghamshire, high street, dusk, cars, traffic, street scene, snowflake decorations, UK town centre, headlights, pedestrian pavement, road sign, British architecture, holiday atmosphere, town traffic, United Kingdom
 </pre>
 
 </details>
@@ -1333,26 +1230,26 @@ Ferry, Wightlink, Victoria of Wight, Portsmouth, night scene, docked vessel, ter
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type mistral3)
-- *Model load time:* 0.87s
-- *Generation time:* 1.90s
-- *Total time:* 3.45s
-- *Prompt preparation time:* 0.585
-- *First-token latency:* 0.719
-- *Cleanup time:* 0.0843
-- *Prompt tokens:* 2,592
-- *Generation tokens:* 119
-- *Total tokens:* 2,711
-- *Prompt throughput (raw):* 3,607 tok/s
-- *Generation throughput (raw):* 194 tok/s
-- *Peak memory (GB):* 6.4
+- *Model load time:* 0.83s
+- *Generation time:* 2.05s
+- *Total time:* 3.51s
+- *Prompt preparation time:* 0.521
+- *First-token latency:* 0.892
+- *Cleanup time:* 0.0892
+- *Prompt tokens:* 2,923
+- *Generation tokens:* 126
+- *Total tokens:* 3,049
+- *Prompt throughput (raw):* 3,277 tok/s
+- *Generation throughput (raw):* 191 tok/s
+- *Peak memory (GB):* 7.7
 - *Active memory (GB):* 2.8
-- *Cache memory (GB):* 0.35
+- *Cache memory (GB):* 0.38
 - *Model-load active memory (GB):* 2.75
 - *Post-cleanup active memory (GB):* 0.00543
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 3773
+- *Rendered prompt characters:* 3763
 - *Processor:* mlx_vlm.models.mistral3.processing_mistral3.Mistral3Processor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
@@ -1366,13 +1263,13 @@ Ferry, Wightlink, Victoria of Wight, Portsmouth, night scene, docked vessel, ter
 
 <pre class="model-output-readable">
 Title:
-Night Mooring of Wightlink’s *Victoria of Wight* at Portsmouth
+Christmas Lights Glow Over Beaconsfield High Street
 
 Description:
-The hybrid-energy ferry *Victoria of Wight* is docked at Portsmouth’s night terminal, illuminated by dockside lights and internal lighting, reflecting on calm waters while a small tugboat waits nearby.
+A festive evening on a UK high street in Buckinghamshire, captured at dusk with vibrant holiday lighting—stringed garlands, snowflake decorations, and illuminated storefronts—while cars drive along the busy road, accentuated by street lamps and headlights.
 
 Keywords:
-Wightlink hybrid ferry, Portsmouth night dock, *Victoria of Wight* mooring, dockside lighting, water reflections, hybrid energy vessel, night seascape, Wightlink terminal, hybrid propulsion, small tugboat, illuminated vessel, Portsmouth harbor, water transport scene
+Christmas decorations, dusk lighting, high street scene, holiday street, illuminated buildings, snowflake garlands, UK town centre, traffic flow, festive atmosphere, street-side storefronts, headlight glow, roadside illumination, urban Christmas vibe.
 </pre>
 
 </details>
@@ -1393,26 +1290,26 @@ Wightlink hybrid ferry, Portsmouth night dock, *Victoria of Wight* mooring, dock
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type mistral3)
-- *Model load time:* 9.13s
-- *Generation time:* 7.74s
-- *Total time:* 17.75s
-- *Prompt preparation time:* 0.595
-- *First-token latency:* 4.63
-- *Cleanup time:* 0.269
-- *Prompt tokens:* 2,072
-- *Generation tokens:* 106
-- *Total tokens:* 2,178
-- *Prompt throughput (raw):* 447 tok/s
-- *Generation throughput (raw):* 80.1 tok/s
-- *Peak memory (GB):* 71
+- *Model load time:* 11.78s
+- *Generation time:* 9.14s
+- *Total time:* 21.74s
+- *Prompt preparation time:* 0.53
+- *First-token latency:* 6.17
+- *Cleanup time:* 0.273
+- *Prompt tokens:* 2,403
+- *Generation tokens:* 110
+- *Total tokens:* 2,513
+- *Prompt throughput (raw):* 390 tok/s
+- *Generation throughput (raw):* 76.7 tok/s
+- *Peak memory (GB):* 73
 - *Active memory (GB):* 68
-- *Cache memory (GB):* 1.4
+- *Cache memory (GB):* 1.6
 - *Model-load active memory (GB):* 67.8
 - *Post-cleanup active memory (GB):* 0.00569
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1397
+- *Rendered prompt characters:* 1387
 - *Processor:* mlx_vlm.models.mistral3.processing_mistral3.Mistral3Processor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
@@ -1426,13 +1323,13 @@ Wightlink hybrid ferry, Portsmouth night dock, *Victoria of Wight* mooring, dock
 
 <pre class="model-output-readable">
 Title:
-Victoria of Wight ferry moored at Portsmouth night terminal
+Beaconsfield high street aglow with Christmas lights at dusk
 
 Description:
-The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is secured alongside the terminal berth in Portsmouth at night, illuminated by dockside and interior lights with reflections on calm water.
+Vehicles travel along a decorated high street in Beaconsfield, Buckinghamshire, at twilight, with strings of snowflake lights and festive illuminations spanning the road.
 
 Keywords:
-Victoria of Wight, Wightlink, ferry, Portsmouth, night, dock, moored, hybrid-energy, car ferry, passenger ferry, terminal berth, dockside lights, interior lights, water reflections, port, ship, vessel, transportation
+Beaconsfield, Buckinghamshire, Christmas lights, dusk, England, festive decorations, high street, snowflake lights, street scene, traffic, twilight, United Kingdom, cars, headlights, pedestrians, road sign, SUV, town centre
 </pre>
 
 </details>
@@ -1453,17 +1350,17 @@ Victoria of Wight, Wightlink, ferry, Portsmouth, night, dock, moored, hybrid-ene
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type molmo2)
-- *Model load time:* 1.04s
-- *Generation time:* 3.81s
-- *Total time:* 5.65s
-- *Prompt preparation time:* 0.695
-- *First-token latency:* 0.98
-- *Cleanup time:* 0.0915
-- *Prompt tokens:* 1,529
-- *Generation tokens:* 155
-- *Total tokens:* 1,684
-- *Prompt throughput (raw):* 1,561 tok/s
-- *Generation throughput (raw):* 71.5 tok/s
+- *Model load time:* 1.08s
+- *Generation time:* 5.26s
+- *Total time:* 7.12s
+- *Prompt preparation time:* 0.668
+- *First-token latency:* 2.51
+- *Cleanup time:* 0.0976
+- *Prompt tokens:* 1,520
+- *Generation tokens:* 152
+- *Total tokens:* 1,672
+- *Prompt throughput (raw):* 607 tok/s
+- *Generation throughput (raw):* 71.2 tok/s
 - *Peak memory (GB):* 8.1
 - *Active memory (GB):* 6.5
 - *Cache memory (GB):* 0.31
@@ -1472,7 +1369,7 @@ Victoria of Wight, Wightlink, ferry, Portsmouth, night, dock, moored, hybrid-ene
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1374
+- *Rendered prompt characters:* 1364
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.molmo2.processing.Molmo2Processor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -1486,11 +1383,11 @@ Victoria of Wight, Wightlink, ferry, Portsmouth, night, dock, moored, hybrid-ene
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Victoria of Wight Ferry Illuminated at Night, Portsmouth Harbor
+Title: Beaconsfield High Street at Night: Cars, Lights, and Snowflakes
 
-Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. The vessel's name is clearly visible on its side, and the scene captures the vibrant nightscape of the harbor with water reflections.
+Description: A bustling high street in Beaconsfield, Buckinghamshire, England, is captured at dusk with vehicles driving along the road. The scene is illuminated by Christmas lights and snowflake decorations suspended across the street, creating a festive atmosphere. The image shows a mix of parked and moving cars, with the headlights of the vehicles visible against the darkening sky.
 
-Keywords: Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink, Docking, Gangway, Mooring Post, Illumination, Harbor Lights, Ferry Lights, Night Harbor, Maritime Scene, Coastal Transportation
+Keywords: Beaconsfield, Buckinghamshire, England, high street, Christmas lights, snowflakes, dusk, vehicles, cars, driving, street scene, town centre, traffic, road sign, SUV, pavements, headlights, United Kingdom, architecture, British town, Adobe Stock, Any Vision
 </pre>
 
 </details>
@@ -1511,16 +1408,16 @@ Keywords: Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Port, Portsmout
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type cohere_compass)
-- *Model load time:* 1.09s
-- *Generation time:* 3.55s
-- *Total time:* 5.53s
-- *Prompt preparation time:* 0.784
-- *First-token latency:* 2.05
-- *Cleanup time:* 0.0916
-- *Prompt tokens:* 4,065
-- *Generation tokens:* 163
-- *Total tokens:* 4,228
-- *Prompt throughput (raw):* 1,986 tok/s
+- *Model load time:* 1.06s
+- *Generation time:* 3.10s
+- *Total time:* 5.03s
+- *Prompt preparation time:* 0.764
+- *First-token latency:* 1.85
+- *Cleanup time:* 0.0929
+- *Prompt tokens:* 4,081
+- *Generation tokens:* 117
+- *Total tokens:* 4,198
+- *Prompt throughput (raw):* 2,210 tok/s
 - *Generation throughput (raw):* 214 tok/s
 - *Peak memory (GB):* 3.8
 - *Active memory (GB):* 2.2
@@ -1530,7 +1427,7 @@ Keywords: Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Port, Portsmout
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1467
+- *Rendered prompt characters:* 1457
 - *Processor:* mlx_vlm.models.cohere_compass.processing_cohere_compass.CohereCompassProcessor
 - *Tokenizer:* transformers.models.cohere.tokenization_cohere.CohereTokenizer
 - *Requested model revision:* not requested
@@ -1543,11 +1440,69 @@ Keywords: Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Port, Portsmout
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Wightlink Ferry at Portsmouth Dock at Night
+Title: "Dusk on the High Street: Beaconsfield, Buckinghamshire, UK"
 
-Description: The Victoria of Wight, a hybrid-energy car and passenger ferry operated by Wightlink, is moored at the terminal berth in Portsmouth at night. The scene is brightly illuminated by dockside lights and the ferry's interior fixtures, creating a vivid nightscape. The ferry's name and "WIGHTLINK" branding are prominently displayed, along with the distinctive gangway and mooring post visible in the image. The calm waters reflect the ferry's lights, enhancing the serene port atmosphere.
+Description: Vehicles drive along a high street at dusk in Beaconsfield, Buckinghamshire, England. The street is illuminated with Christmas lights and snowflake decorations suspended across the road, creating a festive atmosphere. The town is characterized by its architecture and British charm, with shops and buildings lining the street.
 
-Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+Keywords: Beaconsfield, Buckinghamshire, UK, high street, dusk, Christmas lights, snowflake decorations, vehicles, driving, architecture, British town, shops, street scene, traffic, United Kingdom.
+</pre>
+
+</details>
+
+---
+
+<a id="model-mlx-community-phi-35-vision-instruct-bf16"></a>
+
+### mlx-community/Phi-3.5-vision-instruct-bf16
+
+<details>
+<summary>Complete evidence: mlx-community/Phi-3.5-vision-instruct-bf16</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* no concerns detected
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* none
+- *Observations:* none
+- *Arch supported by installed mlx-vlm:* yes (model_type phi3_v)
+- *Model load time:* 0.90s
+- *Generation time:* 4.07s
+- *Total time:* 5.58s
+- *Prompt preparation time:* 0.498
+- *First-token latency:* 0.623
+- *Cleanup time:* 0.1
+- *Prompt tokens:* 1,133
+- *Generation tokens:* 167
+- *Total tokens:* 1,300
+- *Prompt throughput (raw):* 1,818 tok/s
+- *Generation throughput (raw):* 56.0 tok/s
+- *Peak memory (GB):* 9.3
+- *Active memory (GB):* 8.3
+- *Cache memory (GB):* 0.62
+- *Model-load active memory (GB):* 8.3
+- *Post-cleanup active memory (GB):* 0.00762
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* completed
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1347
+- *Image placeholders:* 1
+- *Processor:* mlx_vlm.models.phi3_v.processing_phi3_v.Phi3VProcessor
+- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Requested model revision:* not requested
+- *Resolved model revision:* d8da684308c275a86659e2b36a9189b2f4aec8ea
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--Phi-3.5-vision-instruct-bf16/snapshots/d8da684308c275a86659e2b36a9189b2f4aec8ea
+- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
+  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
+- *EOS token:* <\|endoftext\|>
+
+*Readable output:*
+
+<pre class="model-output-readable">
+Title: "Beaconsfield High Street at Dusk with Christmas Decorations"
+
+Description: On December 5, 2026, at 17:11:56 UTC+01:00, the town of Beaconsfield, Buckinghamshire, England, is captured in a festive mood with cars driving along its high street, illuminated by Christmas lights and snowflake decorations at dusk.
+
+Keywords: Beaconsfield, Buckinghamshire, England, Christmas lights, snowflake decorations, high street, dusk, cars, driving, town centre, pedestrians, architecture, british town, traffic, United Kingdom, decorations, festive mood, illuminated street.
 </pre>
 
 </details>
@@ -1568,17 +1523,17 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_omni_moe)
-- *Model load time:* 2.41s
-- *Generation time:* 22.50s
-- *Total time:* 26.01s
-- *Prompt preparation time:* 0.94
-- *First-token latency:* 20.1
-- *Cleanup time:* 0.138
-- *Prompt tokens:* 12,844
-- *Generation tokens:* 119
-- *Total tokens:* 12,963
-- *Prompt throughput (raw):* 640 tok/s
-- *Generation throughput (raw):* 74.4 tok/s
+- *Model load time:* 2.34s
+- *Generation time:* 21.05s
+- *Total time:* 24.45s
+- *Prompt preparation time:* 0.895
+- *First-token latency:* 18.7
+- *Cleanup time:* 0.152
+- *Prompt tokens:* 12,786
+- *Generation tokens:* 117
+- *Total tokens:* 12,903
+- *Prompt throughput (raw):* 685 tok/s
+- *Generation throughput (raw):* 73.1 tok/s
 - *Peak memory (GB):* 26
 - *Active memory (GB):* 22
 - *Cache memory (GB):* 1.8
@@ -1587,7 +1542,7 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1408
+- *Rendered prompt characters:* 1398
 - *Processor:* mlx_vlm.models.qwen3_omni_moe.processing_qwen3_omni_moe.Qwen3OmniMoeProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -1601,13 +1556,13 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 
 <pre class="model-output-readable">
 Title:
-Victoria of Wight ferry docked at night
+Christmas Lights on Beaconsfield High Street
 
 Description:
-The Wightlink ferry Victoria of Wight is moored at a dock in Portsmouth at night, its white hull and multiple decks brightly lit by both interior lights and a large overhead streetlamp, with the dark water reflecting the illumination.
+At dusk, vehicles drive along Beaconsfield's high street in Buckinghamshire, England, illuminated by festive Christmas lights and large snowflake decorations suspended across the road. The scene captures the town centre's architecture, traffic, and pedestrians under a darkening sky.
 
 Keywords:
-Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Dock, Mooring, Night, Nightscape, Water Reflections, Harbor, Transportation, Vessel, Car Ferry, Passenger Ferry, Hybrid Energy, Mooring Post, Gangway, Water Transport
+Beaconsfield, Buckinghamshire, Christmas lights, High Street, England, United Kingdom, town centre, festive, traffic, vehicles, SUV, cars, street scene, architecture, dusk, decorations, snowflakes, road sign, traffic light
 </pre>
 
 </details>
@@ -1629,25 +1584,25 @@ Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Dock, Mooring, Night, Nig
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_vl_moe)
 - *Model load time:* 1.93s
-- *Generation time:* 35.06s
-- *Total time:* 38.13s
-- *Prompt preparation time:* 0.992
-- *First-token latency:* 32.7
-- *Cleanup time:* 0.131
-- *Prompt tokens:* 16,648
-- *Generation tokens:* 134
-- *Total tokens:* 16,782
-- *Prompt throughput (raw):* 509 tok/s
-- *Generation throughput (raw):* 92.8 tok/s
+- *Generation time:* 39.00s
+- *Total time:* 42.06s
+- *Prompt preparation time:* 0.981
+- *First-token latency:* 36.5
+- *Cleanup time:* 0.137
+- *Prompt tokens:* 16,543
+- *Generation tokens:* 148
+- *Total tokens:* 16,691
+- *Prompt throughput (raw):* 453 tok/s
+- *Generation throughput (raw):* 92.5 tok/s
 - *Peak memory (GB):* 23
 - *Active memory (GB):* 18
-- *Cache memory (GB):* 2.4
+- *Cache memory (GB):* 2.3
 - *Model-load active memory (GB):* 18.3
 - *Post-cleanup active memory (GB):* 0.00824
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1408
+- *Rendered prompt characters:* 1398
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -1660,9 +1615,11 @@ Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Dock, Mooring, Night, Nig
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Wightlink ferry Victoria of Wight at Portsmouth dock
-Description: The Wightlink ferry Victoria of Wight is moored at a terminal in Portsmouth at night, its white hull illuminated by bright dockside lights that reflect on the water. The large vessel, featuring a green and blue stripe and visible hybrid energy branding, is docked alongside a modern terminal building.
-Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+Title: Christmas lights adorn a busy town centre street.
+
+Description: At dusk on December 5, 2026, vehicles drive along a high street in Beaconsfield, Buckinghamshire, England, illuminated by festive hanging lights and large snowflake decorations. The scene captures a lively town centre with active traffic, lit shopfronts, and streetlights under a darkening sky.
+
+Keywords: Christmas lights, snowflake decorations, high street, town centre, Beaconsfield, Buckinghamshire, England, United Kingdom, traffic, vehicles, cars, SUV, street scene, dusk, night, illuminated, festive, architecture, road sign, traffic light, headlights, pedestrian, pavement, shopfronts, streetlights, motion blur
 </pre>
 
 </details>
@@ -1683,17 +1640,17 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_vl)
-- *Model load time:* 1.02s
-- *Generation time:* 35.02s
-- *Total time:* 37.15s
-- *Prompt preparation time:* 0.977
-- *First-token latency:* 32.6
-- *Cleanup time:* 0.118
-- *Prompt tokens:* 16,648
-- *Generation tokens:* 108
-- *Total tokens:* 16,756
-- *Prompt throughput (raw):* 511 tok/s
-- *Generation throughput (raw):* 70.4 tok/s
+- *Model load time:* 0.97s
+- *Generation time:* 40.53s
+- *Total time:* 42.58s
+- *Prompt preparation time:* 0.968
+- *First-token latency:* 38.1
+- *Cleanup time:* 0.108
+- *Prompt tokens:* 16,543
+- *Generation tokens:* 106
+- *Total tokens:* 16,649
+- *Prompt throughput (raw):* 434 tok/s
+- *Generation throughput (raw):* 69.0 tok/s
 - *Peak memory (GB):* 11
 - *Active memory (GB):* 5.8
 - *Cache memory (GB):* 3.4
@@ -1702,7 +1659,7 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1408
+- *Rendered prompt characters:* 1398
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -1715,11 +1672,11 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Victoria of Wight Moored at Portsmouth Night
+Title: Christmas Lights Illuminate Beaconsfield High Street
 
-Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth harbor at night, its illuminated decks and hybrid-energy branding visible against the dark water reflecting dock lights. The vessel rests securely alongside concrete mooring posts under artificial lighting.
+Description: Vehicles drive along Beaconsfield’s high street at dusk, adorned with festive Christmas lights and snowflake decorations. Streetlights and shopfronts glow warmly against the deepening twilight sky.
 
-Keywords: Ferry, Victoria of Wight, Wightlink, Portsmouth, Night, Harbor, Dock, Mooring, Water Reflections, Hybrid Energy, Gangway, Docking, Port, Seascape, Vessel, Transportation
+Keywords: Beaconsfield, Christmas lights, high street, dusk, vehicles, snowflakes, England, Buckinghamshire, street scene, traffic, SUV, headlights, road sign, pedestrian, town centre, United Kingdom, architecture, festive, winter, car, traffic light
 </pre>
 
 </details>
@@ -1740,17 +1697,17 @@ Keywords: Ferry, Victoria of Wight, Wightlink, Portsmouth, Night, Harbor, Dock, 
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5_moe)
-- *Model load time:* 2.50s
-- *Generation time:* 42.95s
-- *Total time:* 46.63s
-- *Prompt preparation time:* 1.04
-- *First-token latency:* 34
-- *Cleanup time:* 0.127
-- *Prompt tokens:* 16,662
-- *Generation tokens:* 938
-- *Total tokens:* 17,600
-- *Prompt throughput (raw):* 491 tok/s
-- *Generation throughput (raw):* 116 tok/s
+- *Model load time:* 2.47s
+- *Generation time:* 45.43s
+- *Total time:* 49.00s
+- *Prompt preparation time:* 0.949
+- *First-token latency:* 36.4
+- *Cleanup time:* 0.13
+- *Prompt tokens:* 16,557
+- *Generation tokens:* 911
+- *Total tokens:* 17,468
+- *Prompt throughput (raw):* 454 tok/s
+- *Generation throughput (raw):* 112 tok/s
 - *Peak memory (GB):* 25
 - *Active memory (GB):* 20
 - *Cache memory (GB):* 0.92
@@ -1759,7 +1716,7 @@ Keywords: Ferry, Victoria of Wight, Wightlink, Portsmouth, Night, Harbor, Dock, 
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1416
+- *Rendered prompt characters:* 1406
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
 - *Requested model revision:* not requested
@@ -1774,106 +1731,192 @@ Keywords: Ferry, Victoria of Wight, Wightlink, Portsmouth, Night, Harbor, Dock, 
 #### Final answer
 
 ```text
-Title: Night view of Wightlink Victoria of Wight ferry moored at Portsmouth
-
-Description: The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, illuminated by bright interior and dockside lights. The vessel's hull reflects strongly in the dark water, while a smaller blue boat is visible in the foreground to the left.
-
-Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, Vessel, Hybrid Energy, Lights, Dockside, Gangway, Boat, WD 47
+Title: Dusk Street Scene with Christmas Lights
+Description: At dusk on a high street in Buckinghamshire, vehicles navigate beneath suspended fairy lights and snowflake decorations, with shop fronts like Sweaty Betty and Savills glowing warmly against the twilight sky.
+Keywords: High Wycombe, Christmas lights, Street scene, Dusk, Vehicles, Ford Ranger, Range Rover, Shop fronts, Pavement, Traffic, England, United Kingdom, Snowflakes, Road signs, Pedestrians, Architecture, Deterrents, Police
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-The user wants metadata for an image of a ferry.
+The user wants metadata for an image of a street scene at dusk.
 
 **1. Analyze the Image:**
-*   **Subject:** A large white and blue ferry named "VICTORIA OF WIGHT" with "WIGHTLINK" branding.
-*   **Location:** Moored at a dock. The text "PORTSMOUTH" is visible on the hull.
-*   **Time/Setting:** Nighttime. The sky is dark. The scene is lit by strong artificial lights (streetlamps, interior cabin lights, deck lights).
-*   **Details:**
-    *   The ferry is a "HYBRID ENERGY" vessel (text visible on the hull, though partially obscured by water stains/reflection).
-    *   There is a smaller blue boat ("WD 47") to the left foreground.
-    *   The water is dark but reflects the bright lights from the ferry and the dock.
-    *   There are wooden pilings/posts along the dock.
-    *   A modern building (customer building) is visible on the right.
-    *   The ship has multiple decks with illuminated windows.
-    *   There is a gangway connecting the ship to the dock.
-
-**2. Analyze the Context:**
-*   **Date/Time:** 2026-11-28 18:06:38 UTC+01:00 (Winter evening/night).
-*   **GPS:** 50.794167°N, 1.106944°W (This corresponds to Portsmouth Harbour).
-*   **Hints:** "Wightlink hybrid-energy car and passenger ferry", "moored at the terminal berth in Portsmouth", "night". These align perfectly with the visual evidence.
-
-**3. Draft the Content:**
-
-*   **Title:** Needs to be 5-10 words.
-    *   *Draft 1:* Wightlink Victoria of Wight ferry moored at night. (8 words) - Good.
-    *   *Draft 2:* Night view of Wightlink Victoria of Wight ferry in Portsmouth. (9 words) - Good.
-    *   *Draft 3:* Wightlink Hybrid Energy Victoria of Wight moored at Portsmouth dock. (9 words) - Good.
-    *   *Selection:* Night view of Wightlink Victoria of Wight ferry moored at Portsmouth. (9 words) - captures the main elements well. Or perhaps simpler: Wightlink Hybrid Energy Victoria of Wight moored at Portsmouth at night. (9 words). Let's go with a clear, descriptive one.
-
-*   **Description:** Needs to be 1-2 sentences. Combine context (date/time/location implied by context, though not strictly visible as numbers) and visual facts.
-    *   *Draft 1:* The Wightlink hybrid-energy ferry Victoria of Wight is moored at the Portsmouth terminal at night. It is brightly lit from within and by dockside lights, reflecting off the water.
-    *   *Refining:* The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night. Strong artificial lighting illuminates the vessel's decks and hull, casting bright reflections on the water while a smaller blue boat sits nearby.
-
-*   **Keywords:** 10-18 unique, comma-separated.
-    *   *List:* Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, Vessel, Hybrid Energy, Lights, Dockside, Gangway, Boat, WD 47.
-    *   *Refining for quantity/quality:* Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Mo
+*   **Subject:** A high street scene in the UK (indicated by license plates, architecture, and store names like "Sweaty Betty", "Cancer Research UK", "Savills").
+*   **Time:** Dusk/Twilight. The sky is a deep blue. Streetlights and shop lights are on.
+*   **Decorations:** Christmas lights are strung across the road. There are "curtains" of fairy lights and large illuminated snowflakes.
+*   **Vehicles:** Several cars are visible.
+    *   Foreground left: Dark SUV (Range Rover style).
+    *   Mid-ground left: White sedan (Mercedes CLA), Black hatchback (Nissan Qashqai?).
+    *   Foreground center: White pickup truck (Ford Ranger) moving towards the camera.
+    *   Oncoming traffic: A dark SUV/van, a white car.
+*   **Pedestrians:** People walking on the sidewalk, some looking at shops.
+*   **Storefronts:** "Howley Bespoke Kitchens", "Sweaty Betty", "Savills", "Cancer Research UK", "Country House", "Sports Scene".
+*   **Signage:** A road sign indicates "Penn" and "Hazlemere" (B474). This confirms the location near High Wycombe/Buckinghamshire area. The provided GPS coordinates (51.613861°N, 0.640621°W) place this right in Beaconsfield or High Wycombe (checking coordinates: Beaconsfield is roughly 51.5N, 0.66W. This is very close to High Wycombe town centre). Wait, let me check the GPS provided: 51.613861, -0.640621. This is actually High Wycombe. Beaconsfield is further south. The prompt says "Beaconsfield, Buckinghamshire, England" in the hint, but the GPS and "Penn/Hazlemere" sign strongly suggest High Wycombe. I need to be careful. The prompt asks to treat context as authoritative but correct conflicts. The GPS is likely authoritative for location. 51.613861, -0.640621 is High Wycombe, specifically the "High Street" area. However, the prompt explicitly says "Description hint: ... in Beaconsfield, Buckinghamshire, England." This is a conflict. Let's look at the store names. "Sweaty Betty" is in High Wycombe (the High Street). "Savills" is there. "Howley" is there. The sign says "Penn" and "Hazlemere". Penn is just north of High Wycombe. So the location is High Wycombe, not Beaconsfield. I should probably correct the location to High Wycombe or just say "Buckinghamshire" if I want to be safe, but accuracy is key. Actually, looking at the GPS again: 51.613861, -0.640621. That is definitely High Wycombe. The prompt hint says Beaconsfield. I will use the visible evidence (signs) and the GPS to correct the location to High Wycombe, or just describe the scene without naming the town if unsure, but the "Penn/Hazlemere" sign is a dead giveaway for High Wycombe. Wait, let me re-read the prompt instructions. "Treat any capture date/time and GPS as authoritative facts... Descriptive hints may be incomplete or wrong... correct conflicts". Okay, so I will correct "Beaconsfield
 &lt;/think&gt;
 
-Title: Night view of Wightlink Victoria of Wight ferry moored at Portsmouth
-
-Description: The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, illuminated by bright interior and dockside lights. The vessel's hull reflects strongly in the dark water, while a smaller blue boat is visible in the foreground to the left.
-
-Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, Vessel, Hybrid Energy, Lights, Dockside, Gangway, Boat, WD 47
+Title: Dusk Street Scene with Christmas Lights
+Description: At dusk on a high street in Buckinghamshire, vehicles navigate beneath suspended fairy lights and snowflake decorations, with shop fronts like Sweaty Betty and Savills glowing warmly against the twilight sky.
+Keywords: High Wycombe, Christmas lights, Street scene, Dusk, Vehicles, Ford Ranger, Range Rover, Shop fronts, Pavement, Traffic, England, United Kingdom, Snowflakes, Road signs, Pedestrians, Architecture, Deterrents, Police
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-The user wants metadata for an image of a ferry.
+The user wants metadata for an image of a street scene at dusk.
 
 **1. Analyze the Image:**
-*   **Subject:** A large white and blue ferry named "VICTORIA OF WIGHT" with "WIGHTLINK" branding.
-*   **Location:** Moored at a dock. The text "PORTSMOUTH" is visible on the hull.
-*   **Time/Setting:** Nighttime. The sky is dark. The scene is lit by strong artificial lights (streetlamps, interior cabin lights, deck lights).
-*   **Details:**
-    *   The ferry is a "HYBRID ENERGY" vessel (text visible on the hull, though partially obscured by water stains/reflection).
-    *   There is a smaller blue boat ("WD 47") to the left foreground.
-    *   The water is dark but reflects the bright lights from the ferry and the dock.
-    *   There are wooden pilings/posts along the dock.
-    *   A modern building (customer building) is visible on the right.
-    *   The ship has multiple decks with illuminated windows.
-    *   There is a gangway connecting the ship to the dock.
-
-**2. Analyze the Context:**
-*   **Date/Time:** 2026-11-28 18:06:38 UTC+01:00 (Winter evening/night).
-*   **GPS:** 50.794167°N, 1.106944°W (This corresponds to Portsmouth Harbour).
-*   **Hints:** "Wightlink hybrid-energy car and passenger ferry", "moored at the terminal berth in Portsmouth", "night". These align perfectly with the visual evidence.
-
-**3. Draft the Content:**
-
-*   **Title:** Needs to be 5-10 words.
-    *   *Draft 1:* Wightlink Victoria of Wight ferry moored at night. (8 words) - Good.
-    *   *Draft 2:* Night view of Wightlink Victoria of Wight ferry in Portsmouth. (9 words) - Good.
-    *   *Draft 3:* Wightlink Hybrid Energy Victoria of Wight moored at Portsmouth dock. (9 words) - Good.
-    *   *Selection:* Night view of Wightlink Victoria of Wight ferry moored at Portsmouth. (9 words) - captures the main elements well. Or perhaps simpler: Wightlink Hybrid Energy Victoria of Wight moored at Portsmouth at night. (9 words). Let's go with a clear, descriptive one.
-
-*   **Description:** Needs to be 1-2 sentences. Combine context (date/time/location implied by context, though not strictly visible as numbers) and visual facts.
-    *   *Draft 1:* The Wightlink hybrid-energy ferry Victoria of Wight is moored at the Portsmouth terminal at night. It is brightly lit from within and by dockside lights, reflecting off the water.
-    *   *Refining:* The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night. Strong artificial lighting illuminates the vessel's decks and hull, casting bright reflections on the water while a smaller blue boat sits nearby.
-
-*   **Keywords:** 10-18 unique, comma-separated.
-    *   *List:* Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, Vessel, Hybrid Energy, Lights, Dockside, Gangway, Boat, WD 47.
-    *   *Refining for quantity/quality:* Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Mo
+*   **Subject:** A high street scene in the UK (indicated by license plates, architecture, and store names like "Sweaty Betty", "Cancer Research UK", "Savills").
+*   **Time:** Dusk/Twilight. The sky is a deep blue. Streetlights and shop lights are on.
+*   **Decorations:** Christmas lights are strung across the road. There are "curtains" of fairy lights and large illuminated snowflakes.
+*   **Vehicles:** Several cars are visible.
+    *   Foreground left: Dark SUV (Range Rover style).
+    *   Mid-ground left: White sedan (Mercedes CLA), Black hatchback (Nissan Qashqai?).
+    *   Foreground center: White pickup truck (Ford Ranger) moving towards the camera.
+    *   Oncoming traffic: A dark SUV/van, a white car.
+*   **Pedestrians:** People walking on the sidewalk, some looking at shops.
+*   **Storefronts:** "Howley Bespoke Kitchens", "Sweaty Betty", "Savills", "Cancer Research UK", "Country House", "Sports Scene".
+*   **Signage:** A road sign indicates "Penn" and "Hazlemere" (B474). This confirms the location near High Wycombe/Buckinghamshire area. The provided GPS coordinates (51.613861°N, 0.640621°W) place this right in Beaconsfield or High Wycombe (checking coordinates: Beaconsfield is roughly 51.5N, 0.66W. This is very close to High Wycombe town centre). Wait, let me check the GPS provided: 51.613861, -0.640621. This is actually High Wycombe. Beaconsfield is further south. The prompt says "Beaconsfield, Buckinghamshire, England" in the hint, but the GPS and "Penn/Hazlemere" sign strongly suggest High Wycombe. I need to be careful. The prompt asks to treat context as authoritative but correct conflicts. The GPS is likely authoritative for location. 51.613861, -0.640621 is High Wycombe, specifically the "High Street" area. However, the prompt explicitly says "Description hint: ... in Beaconsfield, Buckinghamshire, England." This is a conflict. Let's look at the store names. "Sweaty Betty" is in High Wycombe (the High Street). "Savills" is there. "Howley" is there. The sign says "Penn" and "Hazlemere". Penn is just north of High Wycombe. So the location is High Wycombe, not Beaconsfield. I should probably correct the location to High Wycombe or just say "Buckinghamshire" if I want to be safe, but accuracy is key. Actually, looking at the GPS again: 51.613861, -0.640621. That is definitely High Wycombe. The prompt hint says Beaconsfield. I will use the visible evidence (signs) and the GPS to correct the location to High Wycombe, or just describe the scene without naming the town if unsure, but the "Penn/Hazlemere" sign is a dead giveaway for High Wycombe. Wait, let me re-read the prompt instructions. "Treat any capture date/time and GPS as authoritative facts... Descriptive hints may be incomplete or wrong... correct conflicts". Okay, so I will correct "Beaconsfield
 </think>
 
-Title: Night view of Wightlink Victoria of Wight ferry moored at Portsmouth
+Title: Dusk Street Scene with Christmas Lights
+Description: At dusk on a high street in Buckinghamshire, vehicles navigate beneath suspended fairy lights and snowflake decorations, with shop fronts like Sweaty Betty and Savills glowing warmly against the twilight sky.
+Keywords: High Wycombe, Christmas lights, Street scene, Dusk, Vehicles, Ford Ranger, Range Rover, Shop fronts, Pavement, Traffic, England, United Kingdom, Snowflakes, Road signs, Pedestrians, Architecture, Deterrents, Police
+```
 
-Description: The Wightlink hybrid-energy car and passenger ferry *Victoria of Wight* is moored at the Portsmouth terminal berth at night, illuminated by bright interior and dockside lights. The vessel's hull reflects strongly in the dark water, while a smaller blue boat is visible in the foreground to the left.
+</details>
 
-Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, Harbor, Water, Reflections, Shipping, Vessel, Hybrid Energy, Lights, Dockside, Gangway, Boat, WD 47
+</details>
+
+---
+
+<a id="model-mlx-community-qwen36-35b-a3b-4bit"></a>
+
+### mlx-community/Qwen3.6-35B-A3B-4bit
+
+<details>
+<summary>Complete evidence: mlx-community/Qwen3.6-35B-A3B-4bit</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* no concerns detected
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* none
+- *Observations:* none
+- *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5_moe)
+- *Model load time:* 2.49s
+- *Generation time:* 45.44s
+- *Total time:* 49.03s
+- *Prompt preparation time:* 0.946
+- *First-token latency:* 36.5
+- *Cleanup time:* 0.139
+- *Prompt tokens:* 16,557
+- *Generation tokens:* 929
+- *Total tokens:* 17,486
+- *Prompt throughput (raw):* 453 tok/s
+- *Generation throughput (raw):* 115 tok/s
+- *Peak memory (GB):* 25
+- *Active memory (GB):* 20
+- *Cache memory (GB):* 0.92
+- *Model-load active memory (GB):* 20.4
+- *Post-cleanup active memory (GB):* 0.00957
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* completed
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1406
+- *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
+- *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
+- *Requested model revision:* not requested
+- *Resolved model revision:* 38740b847e4cb78f352aba30aa41c76e08e6eb46
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--Qwen3.6-35B-A3B-4bit/snapshots/38740b847e4cb78f352aba30aa41c76e08e6eb46
+- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
+  "prefill_step_size": 2048, "seed": 0, "temperature": 1.0, "thinking_budget":
+  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
+  "&lt;think&gt;", "top_k": 20, "top_p": 0.95}
+- *EOS token:* <\|im_end\|>
+
+#### Final answer
+
+```text
+Title: Festive Christmas lights illuminate a busy high street in Beaconsfield.
+Description: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England. Captured on December 5, 2026, the scene shows traffic moving under festive street lighting.
+Keywords: Beaconsfield, Buckinghamshire, Christmas lights, snowflakes, high street, traffic, vehicles, dusk, streetlights, shops, storefronts, headlamps, pedestrians, UK, town centre, architecture, England, driving, evening
+```
+
+*Readable output:*
+
+<pre class="model-output-readable">
+The user wants metadata based on the provided image and context.
+
+**1. Analyze the Image:**
+- **Scene:** A street scene at dusk/evening.
+- **Lighting:** Streetlights are on. Christmas lights (warm white fairy lights) and snowflake decorations hang across the street. Shop windows are lit. Car headlights are on.
+- **Vehicles:** Several cars. A white pickup truck (Ford Ranger perhaps?) is prominent in the foreground, moving towards the viewer. A black SUV is parked on the left. A white sedan (Mercedes) is parked. A red car is partially visible on the right. Other cars are further back.
+- **Buildings:** Brick buildings, typical British high street architecture. Shops on the ground floor: "Howley Bespoke Kitchens", "Sweaty Betty", "Savills", "Cancer Research UK", "Whistles".
+- **Signage:** "Penn Hazlemere B474" road sign. "M&amp;S Food" sign visible further down. "Country House Menswear". "Sportscene".
+- **Atmosphere:** Busy, festive, urban/suburban high street.
+- **Time:** The context says 2026-12-05 17:11:56. This matches the "twilight" look.
+
+**2. Evaluate Context vs. Image:**
+- **Context:** "Beaconsfield, Buckinghamshire, England". The GPS coordinates (51.61, 0.64) confirm this is indeed Beaconsfield (specifically near the Town Centre).
+- **Descriptive Hint:** "Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England." This is accurate.
+
+**3. Draft the Metadata:**
+
+*   **Title:** Needs to be concrete, 5-10 words.
+    *   *Draft 1:* Christmas lights hang over a busy high street in Beaconsfield at dusk. (12 words - too long)
+    *   *Draft 2:* Festive Christmas lights illuminate a busy high street in Beaconsfield at dusk. (12 words - too long)
+    *   *Draft 3:* Busy high street illuminated by festive Christmas lights in Beaconsfield. (10 words - perfect)
+    *   *Draft 4:* Festive Christmas lights illuminate a high street in Beaconsfield at dusk. (11 words - close)
+    *   *Refinement:* Festive Christmas lights illuminate a busy high street in Beaconsfield. (10 words) -&gt; "Busy" is good. Let's try: "Festive Christmas lights illuminate a busy high street in Beaconsfield." (10 words). Wait, let's count carefully. "Festive (1) Christmas (2) lights (3) illuminate (4) a (5) busy (6) high (7) street (8) in (9) Beaconsfield (10)." Perfect.
+
+*   **Description:** 1-2 sentences. Combine context (date/location) with visible subject (cars, lights).
+    *   *Draft:* Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England. Captured on December 5, 2026, the scene shows traffic moving under festive street lighting.
+    *   *Refinement:* Merge the specific date/time and location with the visual description. "Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England. Captured on December 5, 2026, the scene shows traffic moving
+&lt;/think&gt;
+
+Title: Festive Christmas lights illuminate a busy high street in Beaconsfield.
+Description: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England. Captured on December 5, 2026, the scene shows traffic moving under festive street lighting.
+Keywords: Beaconsfield, Buckinghamshire, Christmas lights, snowflakes, high street, traffic, vehicles, dusk, streetlights, shops, storefronts, headlamps, pedestrians, UK, town centre, architecture, England, driving, evening
+</pre>
+
+<details>
+<summary>Exact raw output</summary>
+
+```text
+The user wants metadata based on the provided image and context.
+
+**1. Analyze the Image:**
+- **Scene:** A street scene at dusk/evening.
+- **Lighting:** Streetlights are on. Christmas lights (warm white fairy lights) and snowflake decorations hang across the street. Shop windows are lit. Car headlights are on.
+- **Vehicles:** Several cars. A white pickup truck (Ford Ranger perhaps?) is prominent in the foreground, moving towards the viewer. A black SUV is parked on the left. A white sedan (Mercedes) is parked. A red car is partially visible on the right. Other cars are further back.
+- **Buildings:** Brick buildings, typical British high street architecture. Shops on the ground floor: "Howley Bespoke Kitchens", "Sweaty Betty", "Savills", "Cancer Research UK", "Whistles".
+- **Signage:** "Penn Hazlemere B474" road sign. "M&S Food" sign visible further down. "Country House Menswear". "Sportscene".
+- **Atmosphere:** Busy, festive, urban/suburban high street.
+- **Time:** The context says 2026-12-05 17:11:56. This matches the "twilight" look.
+
+**2. Evaluate Context vs. Image:**
+- **Context:** "Beaconsfield, Buckinghamshire, England". The GPS coordinates (51.61, 0.64) confirm this is indeed Beaconsfield (specifically near the Town Centre).
+- **Descriptive Hint:** "Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England." This is accurate.
+
+**3. Draft the Metadata:**
+
+*   **Title:** Needs to be concrete, 5-10 words.
+    *   *Draft 1:* Christmas lights hang over a busy high street in Beaconsfield at dusk. (12 words - too long)
+    *   *Draft 2:* Festive Christmas lights illuminate a busy high street in Beaconsfield at dusk. (12 words - too long)
+    *   *Draft 3:* Busy high street illuminated by festive Christmas lights in Beaconsfield. (10 words - perfect)
+    *   *Draft 4:* Festive Christmas lights illuminate a high street in Beaconsfield at dusk. (11 words - close)
+    *   *Refinement:* Festive Christmas lights illuminate a busy high street in Beaconsfield. (10 words) -> "Busy" is good. Let's try: "Festive Christmas lights illuminate a busy high street in Beaconsfield." (10 words). Wait, let's count carefully. "Festive (1) Christmas (2) lights (3) illuminate (4) a (5) busy (6) high (7) street (8) in (9) Beaconsfield (10)." Perfect.
+
+*   **Description:** 1-2 sentences. Combine context (date/location) with visible subject (cars, lights).
+    *   *Draft:* Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England. Captured on December 5, 2026, the scene shows traffic moving under festive street lighting.
+    *   *Refinement:* Merge the specific date/time and location with the visual description. "Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England. Captured on December 5, 2026, the scene shows traffic moving
+</think>
+
+Title: Festive Christmas lights illuminate a busy high street in Beaconsfield.
+Description: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England. Captured on December 5, 2026, the scene shows traffic moving under festive street lighting.
+Keywords: Beaconsfield, Buckinghamshire, Christmas lights, snowflakes, high street, traffic, vehicles, dusk, streetlights, shops, storefronts, headlamps, pedestrians, UK, town centre, architecture, England, driving, evening
 ```
 
 </details>
@@ -1896,17 +1939,17 @@ Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, 
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5)
-- *Model load time:* 2.01s
-- *Generation time:* 87.32s
-- *Total time:* 90.59s
-- *Prompt preparation time:* 1.03
-- *First-token latency:* 52.1
-- *Cleanup time:* 0.203
-- *Prompt tokens:* 16,704
-- *Generation tokens:* 958
-- *Total tokens:* 17,662
-- *Prompt throughput (raw):* 320 tok/s
-- *Generation throughput (raw):* 27.9 tok/s
+- *Model load time:* 1.95s
+- *Generation time:* 85.27s
+- *Total time:* 88.29s
+- *Prompt preparation time:* 0.928
+- *First-token latency:* 55.2
+- *Cleanup time:* 0.128
+- *Prompt tokens:* 16,599
+- *Generation tokens:* 834
+- *Total tokens:* 17,433
+- *Prompt throughput (raw):* 301 tok/s
+- *Generation throughput (raw):* 28.5 tok/s
 - *Peak memory (GB):* 21
 - *Active memory (GB):* 16
 - *Cache memory (GB):* 1.9
@@ -1915,7 +1958,7 @@ Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, 
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1653
+- *Rendered prompt characters:* 1643
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
 - *Requested model revision:* not requested
@@ -1930,85 +1973,82 @@ Keywords: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Moored, Dock, 
 #### Final answer
 
 ```text
-Title:
-Wightlink Victoria of Wight Moored at Portsmouth Docks at Night
+Title: Vehicles pass under Christmas lights on Beaconsfield High Street
 
-Description:
-On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victoria of Wight, registered to Portsmouth, lies moored alongside a terminal berth in darkness. A tall dockside floodlight and glowing cabin windows illuminate the grey hull, while a small workboat marked WD 47 sits moored nearby and bright lights reflect across the rippling harbour water.
+Description: At dusk on 5 December 2026, cars and an SUV drive along a Beaconsfield high street dressed for Christmas with cascading warm-white lights and illuminated snowflake ornaments strung across the road. Lit shopfronts line both sides, traffic signals glow amber, and pedestrians gather on the pavement beside white bollards beneath a deep blue twilight sky.
 
-Keywords:
-Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Portsmouth, Ship, Terminal Building, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink, Workboat
+Keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, Christmas lights, snowflake decorations, high street, dusk, twilight, traffic, vehicles, headlights, shopfronts, traffic light, pedestrians, road sign, bollards
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-The user wants British-English catalogue metadata. Let me examine the image carefully.
+The user wants British-English catalogue metadata. Let me analyze the image carefully.
 
-The image shows a large ferry at night. The hull clearly reads "WIGHTLINK" and the stern name reads "VICTORIA OF WIGHT" with "PORTSMOUTH" beneath it. There's also "HYBRID EN..." visible (hybrid energy). The vessel is moored at a berth/dock. On the right there's a terminal building with a "CUSTOMER BUILDING" sign. A tall floodlight illuminates the scene. The water reflects the lights. On the left, a small workboat marked "WD 47" is moored. There are mooring posts/piles along the dock edge on the right.
+The image shows a high street at dusk/dark blue sky. Christmas lights are strung across the road in cascades, with illuminated snowflake decorations. There are traffic lights showing amber. Cars are driving: a silver pickup truck in the foreground moving towards the camera with headlights on, a dark SUV with headlights, parked cars on the left (black SUV, white Mercedes coupe, black hatchback with yellow plate YK66 XFN). Shops line both sides: "HOWLEY", "Sweaty Betty", "CANCER RESEARCH UK", "saviills", "WHISTLES", "sport scene" on the right, "COUNTRY HOUSE", "BODYSET". Pedestrians on the right pavement. White bollards on the right. A road sign showing "Penn Hazlemere B474" with a P symbol. The sky is deep blue twilight.
 
-Capture date/time: 2026-11-28 18:06:38 UTC+01:00. This is evening/night in late November, consistent with dark sky.
+Capture date is 2026-12-05, which is mid-December, consistent with Christmas lights. GPS 51.613861N, 0.640621W is in Beaconsfield, Buckinghamshire, England. Good.
 
-GPS: 50.794167°N, 1.106944°W — this is near Portsmouth, England. Consistent.
+Now construct metadata.
 
-Now I need to write:
-- Title: 5-10 words, concrete.
-- Description: 1-2 sentences factual, combining context with visible subject, setting, action, lighting, distinctive details.
-- Keywords: 10-18 unique, comma-separated.
+Title: 5-10 words, concrete. "Christmas lights over Beaconsfield high street at dusk" - that's 9 words. Good. Or "Vehicles pass under Christmas lights on Beaconsfield High Street" - 9 words. Let me count: Vehicles(1) pass(2) under(3) Christmas(4) lights(5) on(6) Beaconsfield(7) High(8) Street(9). Good.
 
-Let me draft the title. "Wightlink Ferry Victoria of Wight Moored at Portsmouth Docks at Night" — count words: Wightlink(1) Ferry(2) Victoria(3) of(4) Wight(5) Moored(6) at(7) Portsmouth(8) Docks(9) at(10) Night(11) — too many. Let me trim. "Victoria of Wight Ferry Moored at Portsmouth Docks at Night" = Victoria(1) of(2) Wight(3) Ferry(4) Moored(5) at(6) Portsmouth(7) Docks(8) at(9) Night(10) = 10 words. Good. Or include Wightlink. "Wightlink Victoria of Wight Moored at Portsmouth Docks at Night" = Wightlink(1) Victoria(2) of(3) Wight(4) Moored(5) at(6) Portsmouth(7) Docks(8) at(9) Night(10) = 10 words. Good.
+Description: 1-2 sentences factual. Combine context with visible subject. Mention dusk/twilight, Christmas lights and snowflake decorations suspended across road, vehicles driving, shops, traffic lights amber, pedestrians.
 
-Description: combine. "The Wightlink hybrid-energy ferry Victoria of Wight, named for its Portsmouth home port, is moored alongside a terminal berth at night. Bright dockside floodlights and lit cabin windows illuminate the vessel's hull, with reflections shimmering on the dark water and a small workboat moored nearby." That's two sentences. Good. Mention capture date? The instruction says treat date as authoritative but don't claim visible. I can mention "on the evening of 28 November 2026" perhaps. The hint says combine relevant context. Let me include date subtly. Actually it's optional. I'll add it to be safe but phrased as time. "Moored at night on 28 November 2026." Let me incorporate.
+Keywords: 10-18 unique, comma-separated. Cover context and visible details.
 
-Let me write: "On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victoria of Wight, registered to Portsmouth, lies moored alongside a terminal berth in darkness. A tall dockside floodlight and glowing cabin windows illuminate the grey hull, while the small workboat WD 47 sits moored nearby and lights reflect across the rippling harbour water." Two sentences. Good.
+Let me draft keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, Christmas lights, snowflake decorations, high street, dusk, twilight, traffic, vehicles, headlights, shopfronts, traffic light, pedestrians, road sign, bollards, town centre.
 
-Keywords: need 10-18 unique. From hints plus visible. Let me
+Count and ensure unique. Let me list: Beaconsfield, Buckinghamshire, England, United Kingdom, Christmas lights, snowflake decorations, high street, dusk, twilight, traffic, vehicles, headlights, shopfronts, traffic light, pedestrians, road sign. That's 16. Good. Maybe add "town centre" making 17.
+
+Let me ensure British English spelling: "pedestrians" fine, "shopfronts" British. Good.
+
+Now write description. "At dusk on 5 December 2026, vehicles drive along a Beaconsfield high street decorated for Christmas with cascading lights and illuminated snowflake ornaments strung across the road. Shopfronts line both sides, traffic signals glow amber, and pedestrians stand on the pavement edged by white bollards under a deep blue sky." That's two sentences. Good. Mention capture date? The instruction says treat date as authoritative but don't claim visible. I can include it as context. Yes fine.
+
+Let me finalize.
 &lt;/think&gt;
 
-Title:
-Wightlink Victoria of Wight Moored at Portsmouth Docks at Night
+Title: Vehicles pass under Christmas lights on Beaconsfield High Street
 
-Description:
-On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victoria of Wight, registered to Portsmouth, lies moored alongside a terminal berth in darkness. A tall dockside floodlight and glowing cabin windows illuminate the grey hull, while a small workboat marked WD 47 sits moored nearby and bright lights reflect across the rippling harbour water.
+Description: At dusk on 5 December 2026, cars and an SUV drive along a Beaconsfield high street dressed for Christmas with cascading warm-white lights and illuminated snowflake ornaments strung across the road. Lit shopfronts line both sides, traffic signals glow amber, and pedestrians gather on the pavement beside white bollards beneath a deep blue twilight sky.
 
-Keywords:
-Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Portsmouth, Ship, Terminal Building, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink, Workboat
+Keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, Christmas lights, snowflake decorations, high street, dusk, twilight, traffic, vehicles, headlights, shopfronts, traffic light, pedestrians, road sign, bollards
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-The user wants British-English catalogue metadata. Let me examine the image carefully.
+The user wants British-English catalogue metadata. Let me analyze the image carefully.
 
-The image shows a large ferry at night. The hull clearly reads "WIGHTLINK" and the stern name reads "VICTORIA OF WIGHT" with "PORTSMOUTH" beneath it. There's also "HYBRID EN..." visible (hybrid energy). The vessel is moored at a berth/dock. On the right there's a terminal building with a "CUSTOMER BUILDING" sign. A tall floodlight illuminates the scene. The water reflects the lights. On the left, a small workboat marked "WD 47" is moored. There are mooring posts/piles along the dock edge on the right.
+The image shows a high street at dusk/dark blue sky. Christmas lights are strung across the road in cascades, with illuminated snowflake decorations. There are traffic lights showing amber. Cars are driving: a silver pickup truck in the foreground moving towards the camera with headlights on, a dark SUV with headlights, parked cars on the left (black SUV, white Mercedes coupe, black hatchback with yellow plate YK66 XFN). Shops line both sides: "HOWLEY", "Sweaty Betty", "CANCER RESEARCH UK", "saviills", "WHISTLES", "sport scene" on the right, "COUNTRY HOUSE", "BODYSET". Pedestrians on the right pavement. White bollards on the right. A road sign showing "Penn Hazlemere B474" with a P symbol. The sky is deep blue twilight.
 
-Capture date/time: 2026-11-28 18:06:38 UTC+01:00. This is evening/night in late November, consistent with dark sky.
+Capture date is 2026-12-05, which is mid-December, consistent with Christmas lights. GPS 51.613861N, 0.640621W is in Beaconsfield, Buckinghamshire, England. Good.
 
-GPS: 50.794167°N, 1.106944°W — this is near Portsmouth, England. Consistent.
+Now construct metadata.
 
-Now I need to write:
-- Title: 5-10 words, concrete.
-- Description: 1-2 sentences factual, combining context with visible subject, setting, action, lighting, distinctive details.
-- Keywords: 10-18 unique, comma-separated.
+Title: 5-10 words, concrete. "Christmas lights over Beaconsfield high street at dusk" - that's 9 words. Good. Or "Vehicles pass under Christmas lights on Beaconsfield High Street" - 9 words. Let me count: Vehicles(1) pass(2) under(3) Christmas(4) lights(5) on(6) Beaconsfield(7) High(8) Street(9). Good.
 
-Let me draft the title. "Wightlink Ferry Victoria of Wight Moored at Portsmouth Docks at Night" — count words: Wightlink(1) Ferry(2) Victoria(3) of(4) Wight(5) Moored(6) at(7) Portsmouth(8) Docks(9) at(10) Night(11) — too many. Let me trim. "Victoria of Wight Ferry Moored at Portsmouth Docks at Night" = Victoria(1) of(2) Wight(3) Ferry(4) Moored(5) at(6) Portsmouth(7) Docks(8) at(9) Night(10) = 10 words. Good. Or include Wightlink. "Wightlink Victoria of Wight Moored at Portsmouth Docks at Night" = Wightlink(1) Victoria(2) of(3) Wight(4) Moored(5) at(6) Portsmouth(7) Docks(8) at(9) Night(10) = 10 words. Good.
+Description: 1-2 sentences factual. Combine context with visible subject. Mention dusk/twilight, Christmas lights and snowflake decorations suspended across road, vehicles driving, shops, traffic lights amber, pedestrians.
 
-Description: combine. "The Wightlink hybrid-energy ferry Victoria of Wight, named for its Portsmouth home port, is moored alongside a terminal berth at night. Bright dockside floodlights and lit cabin windows illuminate the vessel's hull, with reflections shimmering on the dark water and a small workboat moored nearby." That's two sentences. Good. Mention capture date? The instruction says treat date as authoritative but don't claim visible. I can mention "on the evening of 28 November 2026" perhaps. The hint says combine relevant context. Let me include date subtly. Actually it's optional. I'll add it to be safe but phrased as time. "Moored at night on 28 November 2026." Let me incorporate.
+Keywords: 10-18 unique, comma-separated. Cover context and visible details.
 
-Let me write: "On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victoria of Wight, registered to Portsmouth, lies moored alongside a terminal berth in darkness. A tall dockside floodlight and glowing cabin windows illuminate the grey hull, while the small workboat WD 47 sits moored nearby and lights reflect across the rippling harbour water." Two sentences. Good.
+Let me draft keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, Christmas lights, snowflake decorations, high street, dusk, twilight, traffic, vehicles, headlights, shopfronts, traffic light, pedestrians, road sign, bollards, town centre.
 
-Keywords: need 10-18 unique. From hints plus visible. Let me
+Count and ensure unique. Let me list: Beaconsfield, Buckinghamshire, England, United Kingdom, Christmas lights, snowflake decorations, high street, dusk, twilight, traffic, vehicles, headlights, shopfronts, traffic light, pedestrians, road sign. That's 16. Good. Maybe add "town centre" making 17.
+
+Let me ensure British English spelling: "pedestrians" fine, "shopfronts" British. Good.
+
+Now write description. "At dusk on 5 December 2026, vehicles drive along a Beaconsfield high street decorated for Christmas with cascading lights and illuminated snowflake ornaments strung across the road. Shopfronts line both sides, traffic signals glow amber, and pedestrians stand on the pavement edged by white bollards under a deep blue sky." That's two sentences. Good. Mention capture date? The instruction says treat date as authoritative but don't claim visible. I can include it as context. Yes fine.
+
+Let me finalize.
 </think>
 
-Title:
-Wightlink Victoria of Wight Moored at Portsmouth Docks at Night
+Title: Vehicles pass under Christmas lights on Beaconsfield High Street
 
-Description:
-On the evening of 28 November 2026, the Wightlink hybrid-energy ferry Victoria of Wight, registered to Portsmouth, lies moored alongside a terminal berth in darkness. A tall dockside floodlight and glowing cabin windows illuminate the grey hull, while a small workboat marked WD 47 sits moored nearby and bright lights reflect across the rippling harbour water.
+Description: At dusk on 5 December 2026, cars and an SUV drive along a Beaconsfield high street dressed for Christmas with cascading warm-white lights and illuminated snowflake ornaments strung across the road. Lit shopfronts line both sides, traffic signals glow amber, and pedestrians gather on the pavement beside white bollards beneath a deep blue twilight sky.
 
-Keywords:
-Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Portsmouth, Ship, Terminal Building, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink, Workboat
+Keywords: Beaconsfield, Buckinghamshire, England, United Kingdom, Christmas lights, snowflake decorations, high street, dusk, twilight, traffic, vehicles, headlights, shopfronts, traffic light, pedestrians, road sign, bollards
 ```
 
 </details>
@@ -2031,26 +2071,26 @@ Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Portsmouth, Ship, Termina
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type mage_vl)
-- *Model load time:* 0.81s
-- *Generation time:* 3.01s
-- *Total time:* 4.65s
-- *Prompt preparation time:* 0.709
-- *First-token latency:* 1.38
-- *Cleanup time:* 0.1
-- *Prompt tokens:* 4,157
-- *Generation tokens:* 120
-- *Total tokens:* 4,277
-- *Prompt throughput (raw):* 3,002 tok/s
-- *Generation throughput (raw):* 132 tok/s
+- *Model load time:* 0.89s
+- *Generation time:* 2.91s
+- *Total time:* 4.58s
+- *Prompt preparation time:* 0.664
+- *First-token latency:* 1.62
+- *Cleanup time:* 0.103
+- *Prompt tokens:* 4,206
+- *Generation tokens:* 86
+- *Total tokens:* 4,292
+- *Prompt throughput (raw):* 2,600 tok/s
+- *Generation throughput (raw):* 129 tok/s
 - *Peak memory (GB):* 5.4
 - *Active memory (GB):* 3.9
 - *Cache memory (GB):* 0.72
 - *Model-load active memory (GB):* 3.93
-- *Post-cleanup active memory (GB):* 0.0138
+- *Post-cleanup active memory (GB):* 0.0139
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1466
+- *Rendered prompt characters:* 1456
 - *Processor:* mlx_vlm.models.mage_vl.processing_mage_vl.MageVLProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -2063,9 +2103,9 @@ Boat, Dock, Ferry, Harbor, Mooring, Night, Nightscape, Portsmouth, Ship, Termina
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Nighttime mooring of the Wightlink ferry Victoria of Wight at Portsmouth harbor
-Description: The Wightlink hybrid-energy ferry Victoria of Wight is docked at the terminal berth in Portsmouth at night, illuminated by dockside lights and interior fixtures, with water reflections visible on the surface.
-Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+Title: Dusk High Street Illumination with Christmas Lights in Beaconsfield, UK
+Description: Vehicles drive along a high street in Beaconsfield, Buckinghamshire, England, as Christmas lights and snowflake decorations illuminate the area at dusk.
+Keywords: high street, christmas lights, snowflake decorations, beaconsfield, uk, dusk, vehicles, driving, town centre, street scene, town, architecture, british town
 </pre>
 
 </details>
@@ -2086,26 +2126,26 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 - *Maintainer status:* none
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type mistral3)
-- *Model load time:* 1.73s
-- *Generation time:* 4.21s
-- *Total time:* 6.62s
-- *Prompt preparation time:* 0.559
-- *First-token latency:* 1.04
-- *Cleanup time:* 0.11
-- *Prompt tokens:* 1,123
-- *Generation tokens:* 94
-- *Total tokens:* 1,217
-- *Prompt throughput (raw):* 1,085 tok/s
-- *Generation throughput (raw):* 35.8 tok/s
+- *Model load time:* 1.69s
+- *Generation time:* 4.82s
+- *Total time:* 7.12s
+- *Prompt preparation time:* 0.493
+- *First-token latency:* 1.3
+- *Cleanup time:* 0.109
+- *Prompt tokens:* 1,270
+- *Generation tokens:* 108
+- *Total tokens:* 1,378
+- *Prompt throughput (raw):* 975 tok/s
+- *Generation throughput (raw):* 35.6 tok/s
 - *Peak memory (GB):* 18
 - *Active memory (GB):* 15
-- *Cache memory (GB):* 0.23
+- *Cache memory (GB):* 0.28
 - *Model-load active memory (GB):* 15.1
 - *Post-cleanup active memory (GB):* 0.0141
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1336
+- *Rendered prompt characters:* 1326
 - *Processor:* mlx_vlm.models.mistral3.processing_mistral3.Mistral3Processor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
@@ -2119,13 +2159,13 @@ Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Ni
 
 <pre class="model-output-readable">
 Title:
-Wightlink Ferry at Night in Portsmouth
+Christmas Lights on Beaconsfield High Street
 
 Description:
-The Wightlink ferry "Victoria of Wight" is moored at the Portsmouth terminal at night, illuminated by dockside lights and interior fixtures.
+Vehicles drive along a high street in Beaconsfield, Buckinghamshire, illuminated with Christmas lights and snowflake decorations at dusk on 5 December 2026.
 
 Keywords:
-Wightlink, Victoria of Wight, Portsmouth, ferry, night, harbor, dock, mooring, gangway, water reflections, transportation, vessel, hybrid-energy, terminal, seascape, nightscape, illuminated, boat, port
+Beaconsfield, Buckinghamshire, England, high street, Christmas lights, snowflake decorations, dusk, vehicles, traffic, street scene, town centre, headlights, road signs, pedestrian pavement, SUV, architecture, United Kingdom, traffic lights, illuminated shop windows
 </pre>
 
 </details>
@@ -2147,17 +2187,17 @@ Wightlink, Victoria of Wight, Portsmouth, ferry, night, harbor, dock, mooring, g
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type
   nemotronh_nano_omni_reasoning_v3 via nemotron_h_nano_omni)
-- *Model load time:* 2.17s
-- *Generation time:* 8.86s
-- *Total time:* 11.85s
-- *Prompt preparation time:* 0.675
-- *First-token latency:* 2.67
-- *Cleanup time:* 0.124
-- *Prompt tokens:* 3,651
-- *Generation tokens:* 890
-- *Total tokens:* 4,541
-- *Prompt throughput (raw):* 1,366 tok/s
-- *Generation throughput (raw):* 163 tok/s
+- *Model load time:* 2.20s
+- *Generation time:* 9.24s
+- *Total time:* 12.21s
+- *Prompt preparation time:* 0.614
+- *First-token latency:* 3.11
+- *Cleanup time:* 0.129
+- *Prompt tokens:* 3,625
+- *Generation tokens:* 923
+- *Total tokens:* 4,548
+- *Prompt throughput (raw):* 1,166 tok/s
+- *Generation throughput (raw):* 169 tok/s
 - *Peak memory (GB):* 23
 - *Active memory (GB):* 20
 - *Cache memory (GB):* 0.15
@@ -2166,7 +2206,7 @@ Wightlink, Victoria of Wight, Portsmouth, ferry, night, harbor, dock, mooring, g
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1411
+- *Rendered prompt characters:* 1401
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.nemotron_h_nano_omni.processing_nemotron_h_nano_omni.NemotronHNanoOmniProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -2182,77 +2222,58 @@ Wightlink, Victoria of Wight, Portsmouth, ferry, night, harbor, dock, mooring, g
 #### Final answer
 
 ```text
-Title:
-Nighttime Mooring of Wightlink Ferry Victoria of Wight
-
-Description:
-At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of Wight is moored at the illuminated terminal berth in Portsmouth, its lights reflecting on the water.
-
-Keywords:
-Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, Water Reflections, Dockside Lights, Hybrid Energy, Transportation, Ship, Vessel, Gangway, Port
+Title: Evening traffic on a Christmas-decorated high street  
+Description: At 17:11:56 on 5 December 2026, cars drive along Beaconsfield’s high street as festive string lights and illuminated snowflakes hang overhead at dusk. Street lamps cast a warm glow over the pavement and parked vehicles.  
+Keywords: high street, Christmas lights, snowflake decorations, dusk, traffic, vehicles, SUV, street lamps, pavement, bollards, shop fronts, United Kingdom, Beaconsfield, architecture
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-We need to produce title (5-10 words), description (1-2 sentences factual, combine context with main visible subject, setting, action, lighting, distinctive details), and keywords (10-18 unique, comma-separated). Must use British English (so "favourite" etc, but not needed). Use provided context: capture date/time 2026-11-28 18:06:38 UTC+01:00, GPS 50.794167°N, 1.106944°W. Also description hint: Wightlink hybrid-energy car and passenger ferry Victoria of Wight moored at terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Keywords hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink.
+We need to produce title (5-10 words), description (1-2 sentences factual, combine context with main visible subject, setting, action, lighting, distinctive details), and keywords (10-18 unique, comma-separated). Must be British English. Use given context: capture date/time, GPS, description hint. Also visible details: high street, Christmas lights, snowflake decorations, dusk, vehicles, traffic, street lamps, shops, pavement, bollards, etc.
 
-We need to produce exactly three sections: Title, Description, Keywords.
+Title: maybe "Dusk-lit High Street with Christmas Lights". That's 6 words. Need 5-10 words. Let's craft: "Evening traffic on a Christmas-decorated high street". Count words: Evening(1) traffic(2) on(3) a(4) Christmas-decorated(5) high(6) street(7). That's 7 words. Good.
 
-Title: 5-10 words. Something like "Nighttime Mooring of Wightlink Ferry Victoria of Wight". Count words: Nighttime(1) Mooring(2) of(3) Wightlink(4) Ferry(5) Victoria(6) of(7) Wight(8). That's 8 words, okay.
+Description: 1-2 sentences. Should combine context (date/time, location) with visible details. Let's write: "At 17:11:56 on 5 December 2026, cars travel along Beaconsfield’s high street as festive string lights and illuminated snowflakes hang overhead at dusk." That's one sentence. Could add second sentence: "Street lamps cast a warm glow over the pavement and parked vehicles." But that might be too many sentences; we need 1-2 sentences total. We'll keep two sentences.
 
-Description: 1-2 sentences factual, combine context with main visible subject, setting, action, lighting, distinctive details. Must include date/time maybe? Not required but can incorporate. Should be British English. Let's craft: "At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of Wight is moored at the illuminated terminal berth in Portsmouth, its lights reflecting on the water." That's one sentence. Might be okay.
+Keywords: need 10-18 unique, comma-separated. Let's list: high street, Christmas lights, snowflake decorations, dusk, traffic, vehicles, SUV, street lamps, pavement, bollards, shop fronts, United Kingdom, Beaconsfield, Buckinghamshire, England, road sign, traffic light, architecture. Count them: high(1) street(2) Christmas(3) lights(4) snowflake(5) decorations(6) dusk(7) traffic(8) vehicles(9) SUV(10) street(11) lamps(12) pavement(13) bollards(14) shop(15) fronts(16) United(17) Kingdom(18) Beaconsfield(19) Buckinghamshire(20) England(21) road(22) sign(23) traffic(24) light(25) architecture(26). That's more than 18; we need 10-18 unique. Let's select 14-16. Ensure uniqueness. Let's pick: high street, Christmas lights, snowflake decorations, dusk, traffic, vehicles, SUV, street lamps, pavement, bollards, shop fronts, United Kingdom, Beaconsfield, architecture. That's 15. Check uniqueness: yes.
 
-Check length: It's factual, includes date/time, subject, setting, action (moored), lighting (illuminated), distinctive details (hybrid-energy, lights reflecting). Good.
+Now ensure title 5-10 words. "Evening traffic on a Christmas-decorated high street" = 7 words. Good.
 
-Keywords: need 10-18 unique, comma-separated. Let's list: Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, Water Reflections, Dockside Lights, Hybrid Energy, Transportation, Ship, Vessel, Gangway, Port. Count: 18? Let's count: Boat(1), Ferry(2), Victoria(3) of(4) Wight(5) maybe treat as one phrase? But keywords need unique items; we can separate with commas. Let's make each phrase distinct: "Boat", "Ferry", "Victoria of Wight", "Wightlink", "Dock", "Mooring", "Night", "Portsmouth", "Harbor", "Seascape", "Water Reflections", "Dockside Lights", "Hybrid Energy", "Transportation", "Ship", "Vessel", "Gangway", "Port". That's 18 items. Ensure uniqueness: "Victoria of Wight" is phrase; "Wightlink" distinct; "Dockside Lights" distinct. Good.
+Now description: Must be factual, combine context with main visible subject, setting, action, lighting, distinctive details. Let's craft: "At 17:11:56 on 5 December 2026, cars drive along Beaconsfield’s high street as festive string lights and illuminated snowflakes hang overhead at dusk." That's one sentence. Could add second: "Street lamps cast a warm glow over the pavement and parked vehicles." That's two sentences. That fits 1-2 sentences.
 
-Now ensure title length 5-10 words. Our title "Nighttime Mooring of Wightlink Ferry Victoria of Wight" is 8 words. Good.
+Check that we mention main visible subject (cars), setting (high street), action (drive), lighting (festive string lights, illuminated snowflakes, dusk, street lamps), distinctive details (Christmas lights, snowflakes). Good.
 
-Check description: 1-2 sentences. We have one sentence. It's okay.
-
-Now produce final answer exactly as required.
+Now keywords: need 10-18 unique, comma-separated
 &lt;/think&gt;
-Title:
-Nighttime Mooring of Wightlink Ferry Victoria of Wight
-
-Description:
-At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of Wight is moored at the illuminated terminal berth in Portsmouth, its lights reflecting on the water.
-
-Keywords:
-Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, Water Reflections, Dockside Lights, Hybrid Energy, Transportation, Ship, Vessel, Gangway, Port
+Title: Evening traffic on a Christmas-decorated high street
+Description: At 17:11:56 on 5 December 2026, cars drive along Beaconsfield’s high street as festive string lights and illuminated snowflakes hang overhead at dusk. Street lamps cast a warm glow over the pavement and parked vehicles.
+Keywords: high street, Christmas lights, snowflake decorations, dusk, traffic, vehicles, SUV, street lamps, pavement, bollards, shop fronts, United Kingdom, Beaconsfield, architecture
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-We need to produce title (5-10 words), description (1-2 sentences factual, combine context with main visible subject, setting, action, lighting, distinctive details), and keywords (10-18 unique, comma-separated). Must use British English (so "favourite" etc, but not needed). Use provided context: capture date/time 2026-11-28 18:06:38 UTC+01:00, GPS 50.794167°N, 1.106944°W. Also description hint: Wightlink hybrid-energy car and passenger ferry Victoria of Wight moored at terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Keywords hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink.
+We need to produce title (5-10 words), description (1-2 sentences factual, combine context with main visible subject, setting, action, lighting, distinctive details), and keywords (10-18 unique, comma-separated). Must be British English. Use given context: capture date/time, GPS, description hint. Also visible details: high street, Christmas lights, snowflake decorations, dusk, vehicles, traffic, street lamps, shops, pavement, bollards, etc.
 
-We need to produce exactly three sections: Title, Description, Keywords.
+Title: maybe "Dusk-lit High Street with Christmas Lights". That's 6 words. Need 5-10 words. Let's craft: "Evening traffic on a Christmas-decorated high street". Count words: Evening(1) traffic(2) on(3) a(4) Christmas-decorated(5) high(6) street(7). That's 7 words. Good.
 
-Title: 5-10 words. Something like "Nighttime Mooring of Wightlink Ferry Victoria of Wight". Count words: Nighttime(1) Mooring(2) of(3) Wightlink(4) Ferry(5) Victoria(6) of(7) Wight(8). That's 8 words, okay.
+Description: 1-2 sentences. Should combine context (date/time, location) with visible details. Let's write: "At 17:11:56 on 5 December 2026, cars travel along Beaconsfield’s high street as festive string lights and illuminated snowflakes hang overhead at dusk." That's one sentence. Could add second sentence: "Street lamps cast a warm glow over the pavement and parked vehicles." But that might be too many sentences; we need 1-2 sentences total. We'll keep two sentences.
 
-Description: 1-2 sentences factual, combine context with main visible subject, setting, action, lighting, distinctive details. Must include date/time maybe? Not required but can incorporate. Should be British English. Let's craft: "At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of Wight is moored at the illuminated terminal berth in Portsmouth, its lights reflecting on the water." That's one sentence. Might be okay.
+Keywords: need 10-18 unique, comma-separated. Let's list: high street, Christmas lights, snowflake decorations, dusk, traffic, vehicles, SUV, street lamps, pavement, bollards, shop fronts, United Kingdom, Beaconsfield, Buckinghamshire, England, road sign, traffic light, architecture. Count them: high(1) street(2) Christmas(3) lights(4) snowflake(5) decorations(6) dusk(7) traffic(8) vehicles(9) SUV(10) street(11) lamps(12) pavement(13) bollards(14) shop(15) fronts(16) United(17) Kingdom(18) Beaconsfield(19) Buckinghamshire(20) England(21) road(22) sign(23) traffic(24) light(25) architecture(26). That's more than 18; we need 10-18 unique. Let's select 14-16. Ensure uniqueness. Let's pick: high street, Christmas lights, snowflake decorations, dusk, traffic, vehicles, SUV, street lamps, pavement, bollards, shop fronts, United Kingdom, Beaconsfield, architecture. That's 15. Check uniqueness: yes.
 
-Check length: It's factual, includes date/time, subject, setting, action (moored), lighting (illuminated), distinctive details (hybrid-energy, lights reflecting). Good.
+Now ensure title 5-10 words. "Evening traffic on a Christmas-decorated high street" = 7 words. Good.
 
-Keywords: need 10-18 unique, comma-separated. Let's list: Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, Water Reflections, Dockside Lights, Hybrid Energy, Transportation, Ship, Vessel, Gangway, Port. Count: 18? Let's count: Boat(1), Ferry(2), Victoria(3) of(4) Wight(5) maybe treat as one phrase? But keywords need unique items; we can separate with commas. Let's make each phrase distinct: "Boat", "Ferry", "Victoria of Wight", "Wightlink", "Dock", "Mooring", "Night", "Portsmouth", "Harbor", "Seascape", "Water Reflections", "Dockside Lights", "Hybrid Energy", "Transportation", "Ship", "Vessel", "Gangway", "Port". That's 18 items. Ensure uniqueness: "Victoria of Wight" is phrase; "Wightlink" distinct; "Dockside Lights" distinct. Good.
+Now description: Must be factual, combine context with main visible subject, setting, action, lighting, distinctive details. Let's craft: "At 17:11:56 on 5 December 2026, cars drive along Beaconsfield’s high street as festive string lights and illuminated snowflakes hang overhead at dusk." That's one sentence. Could add second: "Street lamps cast a warm glow over the pavement and parked vehicles." That's two sentences. That fits 1-2 sentences.
 
-Now ensure title length 5-10 words. Our title "Nighttime Mooring of Wightlink Ferry Victoria of Wight" is 8 words. Good.
+Check that we mention main visible subject (cars), setting (high street), action (drive), lighting (festive string lights, illuminated snowflakes, dusk, street lamps), distinctive details (Christmas lights, snowflakes). Good.
 
-Check description: 1-2 sentences. We have one sentence. It's okay.
-
-Now produce final answer exactly as required.
+Now keywords: need 10-18 unique, comma-separated
 </think>
-Title:
-Nighttime Mooring of Wightlink Ferry Victoria of Wight
-
-Description:
-At 18:06:38 on 28 November 2026, the Wightlink hybrid‑energy car and passenger ferry Victoria of Wight is moored at the illuminated terminal berth in Portsmouth, its lights reflecting on the water.
-
-Keywords:
-Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Harbor, Seascape, Water Reflections, Dockside Lights, Hybrid Energy, Transportation, Ship, Vessel, Gangway, Port
+Title: Evening traffic on a Christmas-decorated high street  
+Description: At 17:11:56 on 5 December 2026, cars drive along Beaconsfield’s high street as festive string lights and illuminated snowflakes hang overhead at dusk. Street lamps cast a warm glow over the pavement and parked vehicles.  
+Keywords: high street, Christmas lights, snowflake decorations, dusk, traffic, vehicles, SUV, street lamps, pavement, bollards, shop fronts, United Kingdom, Beaconsfield, architecture
 ```
 
 </details>
@@ -2276,26 +2297,26 @@ Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Har
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type nemotron_h_omni via
   nemotron_h_nano_omni)
-- *Model load time:* 15.88s
-- *Generation time:* 55.94s
-- *Total time:* 74.52s
-- *Prompt preparation time:* 2.39
-- *First-token latency:* 23.7
-- *Cleanup time:* 0.263
-- *Prompt tokens:* 3,650
-- *Generation tokens:* 919
-- *Total tokens:* 4,569
-- *Prompt throughput (raw):* 154 tok/s
+- *Model load time:* 15.85s
+- *Generation time:* 59.92s
+- *Total time:* 79.16s
+- *Prompt preparation time:* 3.12
+- *First-token latency:* 27.9
+- *Cleanup time:* 0.237
+- *Prompt tokens:* 3,624
+- *Generation tokens:* 922
+- *Total tokens:* 4,546
+- *Prompt throughput (raw):* 130 tok/s
 - *Generation throughput (raw):* 30.5 tok/s
 - *Peak memory (GB):* 87
 - *Active memory (GB):* 78
 - *Cache memory (GB):* 0.30
 - *Model-load active memory (GB):* 78.4
-- *Post-cleanup active memory (GB):* 0.0153
+- *Post-cleanup active memory (GB):* 0.0152
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1410
+- *Rendered prompt characters:* 1400
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.nemotron_h_nano_omni.processing_nemotron_h_nano_omni.NemotronHNanoOmniProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -2312,13 +2333,13 @@ Boat, Ferry, Victoria of Wight, Wightlink, Dock, Mooring, Night, Portsmouth, Har
 
 ```text
 Title:
-Wightlink Victoria of Wight ferry moored at Portsmouth at night
+Beaconsfield high street illuminated with Christmas lights at dusk
 
 Description:
-The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Reflections shimmer on the water as the vessel rests alongside the dock infrastructure.
+Vehicles drive along a high street in Beaconsfield, Buckinghamshire, illuminated by Christmas lights and snowflake decorations suspended across the road at dusk. Street lamps and vehicle headlights light the road as traffic moves past storefronts.
 
 Keywords:
-Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, Hybrid energy, Vessel, Terminal, Gangway, Maritime, Harbour
+Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, dusk, traffic, vehicles, SUV, headlights, street lamps, shops, pavement, road sign, traffic light, street scene
 ```
 
 *Readable output:*
@@ -2327,53 +2348,41 @@ Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water re
 The user wants me to generate British-English catalogue metadata based on an image and provided context.
 
 **1. Analyze the Input:**
-*   **Image:** A large ferry docked at night. The ship is lit up. Text on the side says "WIGHTLINK" and "VICTORIA OF WIGHT" and "PORTSMOUTH". There's a smaller boat to the left. Dockside lights reflect on the water.
+*   **Image:** A street scene at dusk/night. It looks like a high street in a town. There are Christmas lights strung across the road, including snowflake decorations and fairy lights. Cars are driving on the road. Shops are visible on the left and right (e.g., "Savile Row", "Scully Betty", "Cancer Research UK"). Street lamps are on.
 *   **Context:**
-    *   Capture date/time: 2026-11-28 18:06:38 UTC+01:00 (Authoritative).
-    *   GPS: 50.794167°N, 1.106944°W (Authoritative).
-    *   Description hint: Mentions "Wightlink hybrid-energy car and passenger ferry Victoria of Wight", "moored at the terminal berth in Portsmouth at night", "brightly illuminated".
-    *   Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink.
+    *   Capture date/time: 2026-12-05 17:11:56 UTC+01:00 (Wait, UTC+01:00 in December? That's BST, which ends in October. The context says it's authoritative, so I must treat it as fact, even if the timezone seems odd for December. Actually, maybe it's just a specific offset provided. I will use the date 2026-12-05).
+    *   GPS: 51.613861°N, 0.640621°W (This corresponds to Beaconsfield, Buckinghamshire, England).
+    *   Description hint: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+    *   Keyword hints: Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene, Town, Town Centre, Traffic, Traffic Light, United Kingdom, architecture, british town.
 
 **2. Draft the Title:**
 *   Needs to be 5-10 words.
 *   Concrete.
-*   Ideas: "Wightlink Victoria of Wight ferry docked at Portsmouth at night", "Victoria of Wight ferry moored in Portsmouth harbour at night".
-*   Selection: "Wightlink Victoria of Wight ferry moored at Portsmouth at night" (9 words).
+*   Draft 1: Christmas lights on Beaconsfield High Street at dusk. (7 words) - Good.
+*   Draft 2: Vehicles driving under Christmas snowflake lights on high street. (8 words) - Good.
+*   Draft 3: Beaconsfield high street illuminated with Christmas lights at dusk. (9 words) - Good.
+*   Let's go with something descriptive of the main subject and location.
+*   Selected Title: Beaconsfield high street illuminated with Christmas lights at dusk
 
 **3. Draft the Description:**
-*   Needs to be 1-2 sentences.
-*   Factual.
-*   Combine context (date/time, GPS - though I shouldn't explicitly state GPS unless it adds value, but the prompt says treat as authoritative facts, not necessarily visible. I will focus on the visual description supported by context).
-*   Main subject: Wightlink ferry Victoria of Wight.
-*   Setting: Portsmouth terminal berth.
-*   Action: Moored/docked.
-*   Lighting: Night, illuminated by dockside lights and interior fixtures.
-*   Distinctive details: "Hybrid energy" text visible on hull? Yes, faintly visible in the image ("HYBRID EN...").
-*   Draft: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. The vessel's name and operator branding are clearly visible on its white hull against the dark water.
-*   Refining for flow and constraints: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Reflections shimmer on the water as the vessel rests alongside the dock infrastructure.
+*   Needs 1-2 sentences.
+*   Factual description combining context (location, date/time) with visible subject (vehicles, lights), setting (high street, shops), action (driving), lighting (dusk, street lamps, headlights), distinctive details (snowflake decorations).
+*   Constraint: Treat capture date/time and GPS as authoritative facts but do not claim they are visible.
+*   Draft: Vehicles drive along a high street in Beaconsfield, Buckinghamshire, illuminated by Christmas lights and snowflake decorations suspended across the road at dusk. Shops line the street while street lamps and vehicle headlights provide additional illumination.
+*   Refinement: Ensure British English spelling (illuminated is fine, but keep an eye out for 'z' vs 's').
+*   Let's combine the context info naturally. "On 5 December 2026, vehicles drive..." -&gt; The prompt says "do not claim they are visible", implying I can state the fact of when/where it was taken, but not say "I see a clock showing 5pm".
+*   Draft 2: Vehicles drive along a high street in Beaconsfield, Buckinghamshire, illuminated by Christmas lights and snowflake decorations suspended across the road at dusk. Street lamps and vehicle headlights light the road as traffic moves past storefronts.
 
-**4. Draft the Keywords:**
-*   Needs to be 10-18 unique, comma-separated keywords.
-*   Cover context and visible details.
-*   British English spelling (e.g., Harbour vs Harbor). The hint used "Harbor", but I should prefer British English as per instruction "Create British-English catalogue metadata".
-*   List: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, Hybrid energy, Vessel, Terminal, Gangway, Maritime, Harbour.
-*   Count: 15 keywords.
-
-**5. Final Review:**
-*   Title length: 9 words. Good.
-*   Description length: 2 sentences. Good.
-*   Keywords count: 15. Good.
-*   Format: Exactly three sections.
-
-**Let's refine the
+**4. Draft Keywords:**
+*
 &lt;/think&gt;Title:
-Wightlink Victoria of Wight ferry moored at Portsmouth at night
+Beaconsfield high street illuminated with Christmas lights at dusk
 
 Description:
-The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Reflections shimmer on the water as the vessel rests alongside the dock infrastructure.
+Vehicles drive along a high street in Beaconsfield, Buckinghamshire, illuminated by Christmas lights and snowflake decorations suspended across the road at dusk. Street lamps and vehicle headlights light the road as traffic moves past storefronts.
 
 Keywords:
-Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, Hybrid energy, Vessel, Terminal, Gangway, Maritime, Harbour
+Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, dusk, traffic, vehicles, SUV, headlights, street lamps, shops, pavement, road sign, traffic light, street scene
 </pre>
 
 <details>
@@ -2383,53 +2392,41 @@ Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water re
 The user wants me to generate British-English catalogue metadata based on an image and provided context.
 
 **1. Analyze the Input:**
-*   **Image:** A large ferry docked at night. The ship is lit up. Text on the side says "WIGHTLINK" and "VICTORIA OF WIGHT" and "PORTSMOUTH". There's a smaller boat to the left. Dockside lights reflect on the water.
+*   **Image:** A street scene at dusk/night. It looks like a high street in a town. There are Christmas lights strung across the road, including snowflake decorations and fairy lights. Cars are driving on the road. Shops are visible on the left and right (e.g., "Savile Row", "Scully Betty", "Cancer Research UK"). Street lamps are on.
 *   **Context:**
-    *   Capture date/time: 2026-11-28 18:06:38 UTC+01:00 (Authoritative).
-    *   GPS: 50.794167°N, 1.106944°W (Authoritative).
-    *   Description hint: Mentions "Wightlink hybrid-energy car and passenger ferry Victoria of Wight", "moored at the terminal berth in Portsmouth at night", "brightly illuminated".
-    *   Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink.
+    *   Capture date/time: 2026-12-05 17:11:56 UTC+01:00 (Wait, UTC+01:00 in December? That's BST, which ends in October. The context says it's authoritative, so I must treat it as fact, even if the timezone seems odd for December. Actually, maybe it's just a specific offset provided. I will use the date 2026-12-05).
+    *   GPS: 51.613861°N, 0.640621°W (This corresponds to Beaconsfield, Buckinghamshire, England).
+    *   Description hint: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+    *   Keyword hints: Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene, Town, Town Centre, Traffic, Traffic Light, United Kingdom, architecture, british town.
 
 **2. Draft the Title:**
 *   Needs to be 5-10 words.
 *   Concrete.
-*   Ideas: "Wightlink Victoria of Wight ferry docked at Portsmouth at night", "Victoria of Wight ferry moored in Portsmouth harbour at night".
-*   Selection: "Wightlink Victoria of Wight ferry moored at Portsmouth at night" (9 words).
+*   Draft 1: Christmas lights on Beaconsfield High Street at dusk. (7 words) - Good.
+*   Draft 2: Vehicles driving under Christmas snowflake lights on high street. (8 words) - Good.
+*   Draft 3: Beaconsfield high street illuminated with Christmas lights at dusk. (9 words) - Good.
+*   Let's go with something descriptive of the main subject and location.
+*   Selected Title: Beaconsfield high street illuminated with Christmas lights at dusk
 
 **3. Draft the Description:**
-*   Needs to be 1-2 sentences.
-*   Factual.
-*   Combine context (date/time, GPS - though I shouldn't explicitly state GPS unless it adds value, but the prompt says treat as authoritative facts, not necessarily visible. I will focus on the visual description supported by context).
-*   Main subject: Wightlink ferry Victoria of Wight.
-*   Setting: Portsmouth terminal berth.
-*   Action: Moored/docked.
-*   Lighting: Night, illuminated by dockside lights and interior fixtures.
-*   Distinctive details: "Hybrid energy" text visible on hull? Yes, faintly visible in the image ("HYBRID EN...").
-*   Draft: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. The vessel's name and operator branding are clearly visible on its white hull against the dark water.
-*   Refining for flow and constraints: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Reflections shimmer on the water as the vessel rests alongside the dock infrastructure.
+*   Needs 1-2 sentences.
+*   Factual description combining context (location, date/time) with visible subject (vehicles, lights), setting (high street, shops), action (driving), lighting (dusk, street lamps, headlights), distinctive details (snowflake decorations).
+*   Constraint: Treat capture date/time and GPS as authoritative facts but do not claim they are visible.
+*   Draft: Vehicles drive along a high street in Beaconsfield, Buckinghamshire, illuminated by Christmas lights and snowflake decorations suspended across the road at dusk. Shops line the street while street lamps and vehicle headlights provide additional illumination.
+*   Refinement: Ensure British English spelling (illuminated is fine, but keep an eye out for 'z' vs 's').
+*   Let's combine the context info naturally. "On 5 December 2026, vehicles drive..." -> The prompt says "do not claim they are visible", implying I can state the fact of when/where it was taken, but not say "I see a clock showing 5pm".
+*   Draft 2: Vehicles drive along a high street in Beaconsfield, Buckinghamshire, illuminated by Christmas lights and snowflake decorations suspended across the road at dusk. Street lamps and vehicle headlights light the road as traffic moves past storefronts.
 
-**4. Draft the Keywords:**
-*   Needs to be 10-18 unique, comma-separated keywords.
-*   Cover context and visible details.
-*   British English spelling (e.g., Harbour vs Harbor). The hint used "Harbor", but I should prefer British English as per instruction "Create British-English catalogue metadata".
-*   List: Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, Hybrid energy, Vessel, Terminal, Gangway, Maritime, Harbour.
-*   Count: 15 keywords.
-
-**5. Final Review:**
-*   Title length: 9 words. Good.
-*   Description length: 2 sentences. Good.
-*   Keywords count: 15. Good.
-*   Format: Exactly three sections.
-
-**Let's refine the
+**4. Draft Keywords:**
+*
 </think>Title:
-Wightlink Victoria of Wight ferry moored at Portsmouth at night
+Beaconsfield high street illuminated with Christmas lights at dusk
 
 Description:
-The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures. Reflections shimmer on the water as the vessel rests alongside the dock infrastructure.
+Vehicles drive along a high street in Beaconsfield, Buckinghamshire, illuminated by Christmas lights and snowflake decorations suspended across the road at dusk. Street lamps and vehicle headlights light the road as traffic moves past storefronts.
 
 Keywords:
-Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water reflections, Illuminated, Hybrid energy, Vessel, Terminal, Gangway, Maritime, Harbour
+Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, dusk, traffic, vehicles, SUV, headlights, street lamps, shops, pavement, road sign, traffic light, street scene
 ```
 
 </details>
@@ -2453,17 +2450,17 @@ Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water re
 - *Observations:* none
 - *Arch supported by installed mlx-vlm:* yes (model_type
   prism_hadamard_qwen35)
-- *Model load time:* 1.28s
-- *Generation time:* 80.45s
-- *Total time:* 82.81s
-- *Prompt preparation time:* 0.945
-- *First-token latency:* 57.5
-- *Cleanup time:* 0.117
-- *Prompt tokens:* 16,704
-- *Generation tokens:* 774
-- *Total tokens:* 17,478
-- *Prompt throughput (raw):* 291 tok/s
-- *Generation throughput (raw):* 35.0 tok/s
+- *Model load time:* 1.25s
+- *Generation time:* 88.77s
+- *Total time:* 91.01s
+- *Prompt preparation time:* 0.866
+- *First-token latency:* 61.6
+- *Cleanup time:* 0.109
+- *Prompt tokens:* 16,599
+- *Generation tokens:* 939
+- *Total tokens:* 17,538
+- *Prompt throughput (raw):* 270 tok/s
+- *Generation throughput (raw):* 35.6 tok/s
 - *Peak memory (GB):* 17
 - *Active memory (GB):* 8.6
 - *Cache memory (GB):* 3.4
@@ -2472,7 +2469,7 @@ Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water re
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1653
+- *Rendered prompt characters:* 1643
 - *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -2487,11 +2484,14 @@ Wightlink, Victoria of Wight, Ferry, Portsmouth, Night, Docked, Moored, Water re
 #### Final answer
 
 ```text
-Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night
+Title:
+Christmas-lit high street traffic at dusk in Beaconsfield
 
-Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home port Portsmouth, is moored at a terminal berth at night, brightly illuminated by a tall dockside lamp and the warm light of its cabin windows. A small workboat marked WD 47 floats in the foreground water, with the pier, mooring posts and lit terminal buildings to the right.
+Description:
+Vehicles, including a silver pickup and a black SUV, travel along a busy high street in Beaconsfield, Buckinghamshire, at dusk. The road is draped with strings of warm Christmas lights and white snowflake decorations, while illuminated shopfronts and pedestrians line the pavement under a deep blue twilight sky.
 
-Keywords: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, vessel, transportation, hybrid energy, boat, dockside lighting, passenger ferry, car ferry
+Keywords:
+Christmas lights, snowflake decorations, high street, dusk, Beaconsfield, traffic, vehicles, headlights, SUV, pickup truck, shopfronts, pedestrians, pavement, traffic light, road sign, street scene, town centre, United Kingdom
 ```
 
 *Readable output:*
@@ -2499,30 +2499,29 @@ Keywords: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, moori
 <pre class="model-output-readable">
 The user wants British-English catalogue metadata from the image. I need to produce three sections: Title (5-10 words), Description (1-2 sentences), Keywords (10-18 unique comma-separated).
 
-Let me look at the image carefully. There's a large ferry named "VICTORIA OF WIGHT" with "PORTSMOUTH" below it, and "WIGHTLINK" branding on the hull. There's also "HYBRID EN..." (hybrid energy) text on the lower hull. It's at night, moored at a terminal berth. There's a bright dockside lamp on the right. There's a smaller boat on the left with "WD 47" on it. Water in foreground with reflections. A pier/dock with mooring posts on the right. Buildings on the right with lit windows.
+Let me look at the image carefully. It's a high street at dusk/twilight with Christmas lights strung across the road, snowflake decorations. There are cars driving, a silver pickup truck in foreground with headlights on, a black SUV parked on left, white Mercedes sedan, black hatchback. Shops on left: "HOWLEY bespoke kitchens", "Sweaty Betty", "savills", "CANCER RESEARCH UK", "WHISTLES". On right: "sport scene", "BODYSET", "COUNTRY HOUSE". There's a road sign "Penn Hazlemere B 474". Traffic lights showing amber/orange. Pedestrians on right pavement. White bollards on right. The sky is deep blue (dusk).
 
-Capture date/time: 2026-11-28 18:06:38 UTC+01:00. GPS: 50.794167°N, 1.106944°W (Portsmouth area).
+Context: capture date 2026-12-05 17:11:56 UTC+01:00, GPS 51.613861°N, 0.640621°W. The hint says Beaconsfield, Buckinghamshire. The GPS coordinates 51.613861, -0.640621 — let me check: that's roughly near Beaconsfield? Beaconsfield is around 51.61, -0.64. Yes plausible. The hint says Beaconsfield. I'll retain that as supported by context.
 
-I should treat date/time and GPS as authoritative but not claim they're visible. The description should combine context with visible subject.
+I should not claim date/time or GPS are visible. I can mention them as context in description? The instruction: "Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible." So I can include them but not say they're visible. The description should combine relevant context with main visible subject. I can mention the location (Beaconsfield) and the time of day (dusk) which is visible. The date/time I could mention as the capture time but it's not visible; better to keep description focused on visible scene and maybe note location. The instruction says combine relevant context with main visible subject. I'll mention Beaconsfield high street at dusk.
 
-Title: 5-10 words. Something like "Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night" — count: Wightlink(1) Victoria(2) of(3) Wight(4) Ferry(5) Moored(6) at(7) Portsmouth(8) at(9) Night(10). That's 10 words. Good.
+Title 5-10 words: "Christmas-lit high street traffic at dusk in Beaconsfield" — count: Christmas-lit(1) high(2) street(3) traffic(4) at(5) dusk(6) in(7) Beaconsfield(8). 8 words. Good.
 
-Description: 1-2 sentences factual. Combine context (date/time, location) with visible subject. E.g., "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home port Portsmouth, is moored at a terminal berth at night, brightly lit by a dockside lamp and interior cabin lights. A small workboat marked WD 47 sits in the foreground water, with the pier and mooring posts to the right."
+Description: 1-2 sentences. "Vehicles, including a silver pickup and a black SUV, travel along a busy high street in Beaconsfield, Buckinghamshire, at dusk. The road is draped with strings of warm Christmas lights and white snowflake decorations, while shopfronts and pedestrians line the pavement under a deep blue twilight sky." That's two sentences. Good.
 
-Keywords: 10-18 unique. Use British English. Include: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, vessel, transportation, hybrid energy, boat, dockside lighting, passenger ferry, car ferry.
+Keywords 10-18 unique: Christmas lights, snowflake decorations, high street, dusk, Beaconsfield, traffic, vehicles, headlights, SUV, pickup truck, shopfronts, pedestrians, pavement, traffic light, road sign, street scene, town centre, United Kingdom. Count: let's list: 1 Christmas lights, 2 snowflake decorations, 3 high street, 4 dusk, 5 Beaconsfield, 6 traffic, 7 vehicles, 8 headlights, 9 SUV, 10 pickup truck, 11 shopfronts, 12 pedestrians, 13 pavement, 14 traffic light, 15 road sign, 16 street scene, 17 town centre, 18 United Kingdom. That's 18. Good.
 
-Let me ensure British spelling: harbour, mooring, etc.
 
-Count keywords: ferry(1), Wightlink(2), Victoria of Wight(3), Portsmouth(4), night(5), harbour(6), mooring(7), dock(8), pier(9), water reflections(10), vessel(11), transportation(12), hybrid energy(13), boat(14), dockside lighting(15), passenger ferry(16), car ferry(17). That's 17. Good.
-
-Now produce exactly three sections.
 &lt;/think&gt;
 
-Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night
+Title:
+Christmas-lit high street traffic at dusk in Beaconsfield
 
-Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home port Portsmouth, is moored at a terminal berth at night, brightly illuminated by a tall dockside lamp and the warm light of its cabin windows. A small workboat marked WD 47 floats in the foreground water, with the pier, mooring posts and lit terminal buildings to the right.
+Description:
+Vehicles, including a silver pickup and a black SUV, travel along a busy high street in Beaconsfield, Buckinghamshire, at dusk. The road is draped with strings of warm Christmas lights and white snowflake decorations, while illuminated shopfronts and pedestrians line the pavement under a deep blue twilight sky.
 
-Keywords: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, vessel, transportation, hybrid energy, boat, dockside lighting, passenger ferry, car ferry
+Keywords:
+Christmas lights, snowflake decorations, high street, dusk, Beaconsfield, traffic, vehicles, headlights, SUV, pickup truck, shopfronts, pedestrians, pavement, traffic light, road sign, street scene, town centre, United Kingdom
 </pre>
 
 <details>
@@ -2531,30 +2530,29 @@ Keywords: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, moori
 ```text
 The user wants British-English catalogue metadata from the image. I need to produce three sections: Title (5-10 words), Description (1-2 sentences), Keywords (10-18 unique comma-separated).
 
-Let me look at the image carefully. There's a large ferry named "VICTORIA OF WIGHT" with "PORTSMOUTH" below it, and "WIGHTLINK" branding on the hull. There's also "HYBRID EN..." (hybrid energy) text on the lower hull. It's at night, moored at a terminal berth. There's a bright dockside lamp on the right. There's a smaller boat on the left with "WD 47" on it. Water in foreground with reflections. A pier/dock with mooring posts on the right. Buildings on the right with lit windows.
+Let me look at the image carefully. It's a high street at dusk/twilight with Christmas lights strung across the road, snowflake decorations. There are cars driving, a silver pickup truck in foreground with headlights on, a black SUV parked on left, white Mercedes sedan, black hatchback. Shops on left: "HOWLEY bespoke kitchens", "Sweaty Betty", "savills", "CANCER RESEARCH UK", "WHISTLES". On right: "sport scene", "BODYSET", "COUNTRY HOUSE". There's a road sign "Penn Hazlemere B 474". Traffic lights showing amber/orange. Pedestrians on right pavement. White bollards on right. The sky is deep blue (dusk).
 
-Capture date/time: 2026-11-28 18:06:38 UTC+01:00. GPS: 50.794167°N, 1.106944°W (Portsmouth area).
+Context: capture date 2026-12-05 17:11:56 UTC+01:00, GPS 51.613861°N, 0.640621°W. The hint says Beaconsfield, Buckinghamshire. The GPS coordinates 51.613861, -0.640621 — let me check: that's roughly near Beaconsfield? Beaconsfield is around 51.61, -0.64. Yes plausible. The hint says Beaconsfield. I'll retain that as supported by context.
 
-I should treat date/time and GPS as authoritative but not claim they're visible. The description should combine context with visible subject.
+I should not claim date/time or GPS are visible. I can mention them as context in description? The instruction: "Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible." So I can include them but not say they're visible. The description should combine relevant context with main visible subject. I can mention the location (Beaconsfield) and the time of day (dusk) which is visible. The date/time I could mention as the capture time but it's not visible; better to keep description focused on visible scene and maybe note location. The instruction says combine relevant context with main visible subject. I'll mention Beaconsfield high street at dusk.
 
-Title: 5-10 words. Something like "Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night" — count: Wightlink(1) Victoria(2) of(3) Wight(4) Ferry(5) Moored(6) at(7) Portsmouth(8) at(9) Night(10). That's 10 words. Good.
+Title 5-10 words: "Christmas-lit high street traffic at dusk in Beaconsfield" — count: Christmas-lit(1) high(2) street(3) traffic(4) at(5) dusk(6) in(7) Beaconsfield(8). 8 words. Good.
 
-Description: 1-2 sentences factual. Combine context (date/time, location) with visible subject. E.g., "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home port Portsmouth, is moored at a terminal berth at night, brightly lit by a dockside lamp and interior cabin lights. A small workboat marked WD 47 sits in the foreground water, with the pier and mooring posts to the right."
+Description: 1-2 sentences. "Vehicles, including a silver pickup and a black SUV, travel along a busy high street in Beaconsfield, Buckinghamshire, at dusk. The road is draped with strings of warm Christmas lights and white snowflake decorations, while shopfronts and pedestrians line the pavement under a deep blue twilight sky." That's two sentences. Good.
 
-Keywords: 10-18 unique. Use British English. Include: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, vessel, transportation, hybrid energy, boat, dockside lighting, passenger ferry, car ferry.
+Keywords 10-18 unique: Christmas lights, snowflake decorations, high street, dusk, Beaconsfield, traffic, vehicles, headlights, SUV, pickup truck, shopfronts, pedestrians, pavement, traffic light, road sign, street scene, town centre, United Kingdom. Count: let's list: 1 Christmas lights, 2 snowflake decorations, 3 high street, 4 dusk, 5 Beaconsfield, 6 traffic, 7 vehicles, 8 headlights, 9 SUV, 10 pickup truck, 11 shopfronts, 12 pedestrians, 13 pavement, 14 traffic light, 15 road sign, 16 street scene, 17 town centre, 18 United Kingdom. That's 18. Good.
 
-Let me ensure British spelling: harbour, mooring, etc.
 
-Count keywords: ferry(1), Wightlink(2), Victoria of Wight(3), Portsmouth(4), night(5), harbour(6), mooring(7), dock(8), pier(9), water reflections(10), vessel(11), transportation(12), hybrid energy(13), boat(14), dockside lighting(15), passenger ferry(16), car ferry(17). That's 17. Good.
-
-Now produce exactly three sections.
 </think>
 
-Title: Wightlink Victoria of Wight Ferry Moored at Portsmouth at Night
+Title:
+Christmas-lit high street traffic at dusk in Beaconsfield
 
-Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight, home port Portsmouth, is moored at a terminal berth at night, brightly illuminated by a tall dockside lamp and the warm light of its cabin windows. A small workboat marked WD 47 floats in the foreground water, with the pier, mooring posts and lit terminal buildings to the right.
+Description:
+Vehicles, including a silver pickup and a black SUV, travel along a busy high street in Beaconsfield, Buckinghamshire, at dusk. The road is draped with strings of warm Christmas lights and white snowflake decorations, while illuminated shopfronts and pedestrians line the pavement under a deep blue twilight sky.
 
-Keywords: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, mooring, dock, pier, water reflections, vessel, transportation, hybrid energy, boat, dockside lighting, passenger ferry, car ferry
+Keywords:
+Christmas lights, snowflake decorations, high street, dusk, Beaconsfield, traffic, vehicles, headlights, SUV, pickup truck, shopfronts, pedestrians, pavement, traffic light, road sign, street scene, town centre, United Kingdom
 ```
 
 </details>
@@ -2563,69 +2561,12 @@ Keywords: ferry, Wightlink, Victoria of Wight, Portsmouth, night, harbour, moori
 
 ---
 
-<a id="model-mlx-community-diffusiongemma-26b-a4b-it-mxfp8"></a>
+<a id="model-ibm-granite-granite-vision-41-4b"></a>
 
-### mlx-community/diffusiongemma-26B-A4B-it-mxfp8
-
-<details>
-<summary>Complete evidence: mlx-community/diffusiongemma-26B-A4B-it-mxfp8</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* Duplicate keywords: transportation; Repeats the prompt's
-  hint text: description
-- *Arch supported by installed mlx-vlm:* yes (model_type diffusion_gemma)
-- *Model load time:* 3.23s
-- *Generation time:* 3.11s
-- *Total time:* 7.12s
-- *Prompt preparation time:* 0.635
-- *First-token latency:* 0.865
-- *Cleanup time:* 0.123
-- *Prompt tokens:* 601
-- *Generation tokens:* 83
-- *Total tokens:* 684
-- *Prompt throughput (raw):* 695 tok/s
-- *Generation throughput (raw):* 58.1 tok/s
-- *Peak memory (GB):* 28
-- *Active memory (GB):* 27
-- *Cache memory (GB):* 0.01
-- *Model-load active memory (GB):* 27.2
-- *Post-cleanup active memory (GB):* 0.0107
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1362
-- *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.diffusion_gemma.processing_diffusion_gemma.DiffusionGemma4Processor
-- *Tokenizer:* transformers.models.gemma.tokenization_gemma.GemmaTokenizer
-- *Requested model revision:* not requested
-- *Resolved model revision:* ded389e478f86d498ad9e7f47666e83b166a28f1
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--diffusiongemma-26B-A4B-it-mxfp8/snapshots/ded389e478f86d498ad9e7f47666e83b166a28f1
-- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
-- *EOS token:* &lt;eos&gt;
-
-*Readable output:*
-
-<pre class="model-output-readable">
-Title: Wightlink ferry Victoria of Wight moored at Portsmouth at night
-Description: The hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth, brightly illuminated by dockside and interior lights.
-Keywords: Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Harbor, Dock, Night, Vessel, Transportation, Transportation, Water, Reflections, Port
-</pre>
-
-</details>
-
----
-
-<a id="model-mlx-community-granite-40-3b-vision-4bit"></a>
-
-### mlx-community/granite-4.0-3b-vision-4bit
+### ibm-granite/granite-vision-4.1-4b
 
 <details>
-<summary>Complete evidence: mlx-community/granite-4.0-3b-vision-4bit</summary>
+<summary>Complete evidence: ibm-granite/granite-vision-4.1-4b</summary>
 
 - *Execution:* completed
 - *Mechanical checks:* concerns detected
@@ -2634,32 +2575,32 @@ Keywords: Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Harbor, Dock, N
 - *Maintainer status:* none
 - *Observations:* Repeats the prompt's hint text: description
 - *Arch supported by installed mlx-vlm:* yes (model_type granite4_vision)
-- *Model load time:* 0.65s
-- *Generation time:* 1.62s
-- *Total time:* 3.19s
-- *Prompt preparation time:* 0.816
-- *First-token latency:* 0.402
-- *Cleanup time:* 0.0922
-- *Prompt tokens:* 1,528
-- *Generation tokens:* 82
-- *Total tokens:* 1,610
-- *Prompt throughput (raw):* 3,801 tok/s
-- *Generation throughput (raw):* 185 tok/s
-- *Peak memory (GB):* 4.8
-- *Active memory (GB):* 3.0
-- *Cache memory (GB):* 0.25
-- *Model-load active memory (GB):* 3.03
-- *Post-cleanup active memory (GB):* 0.0125
+- *Model load time:* 1.03s
+- *Generation time:* 3.47s
+- *Total time:* 5.40s
+- *Prompt preparation time:* 0.794
+- *First-token latency:* 1.22
+- *Cleanup time:* 0.0823
+- *Prompt tokens:* 1,374
+- *Generation tokens:* 96
+- *Total tokens:* 1,470
+- *Prompt throughput (raw):* 1,130 tok/s
+- *Generation throughput (raw):* 63.7 tok/s
+- *Peak memory (GB):* 9.7
+- *Active memory (GB):* 8.0
+- *Cache memory (GB):* 0.21
+- *Model-load active memory (GB):* 8
+- *Post-cleanup active memory (GB):* 0.00135
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1560
+- *Rendered prompt characters:* 1550
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.granite4_vision.processing_granite4_vision.Granite4VisionProcessor
-- *Tokenizer:* transformers.models.gpt2.tokenization_gpt2.GPT2Tokenizer
+- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
-- *Resolved model revision:* 70fe1d89f42c71b5635cd945ed304bed438fa1e3
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--granite-4.0-3b-vision-4bit/snapshots/70fe1d89f42c71b5635cd945ed304bed438fa1e3
+- *Resolved model revision:* d5c696eaa9a233bdc6b7fb84b20f67355f0420b4
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--ibm-granite--granite-vision-4.1-4b/snapshots/d5c696eaa9a233bdc6b7fb84b20f67355f0420b4
 - *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
   "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
 - *EOS token:* <\|end_of_text\|>
@@ -2667,485 +2608,82 @@ Keywords: Ferry, Ship, Wightlink, Victoria of Wight, Portsmouth, Harbor, Dock, N
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: "Nighttime Mooring of Wightlink Ferry"
-Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth, illuminated by dockside lights and interior fixtures.
-Keywords: Ferry, Dock, Mooring, Wightlink, Victoria of Wight, Portsmouth, Night, Illumination, Terminal, Water Reflections
+Title: "Christmas Lights on Beaconsfield High Street"
+Description: "Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England."
+Keywords: Christmas lights, Beaconsfield, Buckinghamshire, England, high street, dusk, vehicles, driving, headlamps, road, traffic, street scene, festive decorations, snowflakes, urban setting, evening atmosphere.
 </pre>
 
 </details>
 
 ---
 
-<a id="model-mlx-community-minicpm-v-47-1b-4bit"></a>
+<a id="model-liquidai-lfm25-vl-450m-mlx-bf16"></a>
 
-### mlx-community/MiniCPM-V-4.7-1B-4bit
+### LiquidAI/LFM2.5-VL-450M-MLX-bf16
 
 <details>
-<summary>Complete evidence: mlx-community/MiniCPM-V-4.7-1B-4bit</summary>
+<summary>Complete evidence: LiquidAI/LFM2.5-VL-450M-MLX-bf16</summary>
 
 - *Execution:* completed
 - *Mechanical checks:* concerns detected
 - *Assessment:* General checks + metadata fields and duplicate keywords;
   length limits and factual accuracy not assessed
 - *Maintainer status:* none
-- *Observations:* Repeats the prompt's hint text: description
-- *Arch supported by installed mlx-vlm:* yes (model_type minicpmv4_7)
-- *Model load time:* 1.06s
-- *Generation time:* 4.08s
-- *Total time:* 5.96s
-- *Prompt preparation time:* 0.706
-- *First-token latency:* 0.533
-- *Cleanup time:* 0.0964
-- *Prompt tokens:* 941
-- *Generation tokens:* 913
-- *Total tokens:* 1,854
-- *Prompt throughput (raw):* 1,765 tok/s
-- *Generation throughput (raw):* 319 tok/s
-- *Peak memory (GB):* 3.6
-- *Active memory (GB):* 2.7
-- *Cache memory (GB):* 0.07
-- *Model-load active memory (GB):* 2.67
-- *Post-cleanup active memory (GB):* 0.00408
+- *Observations:* Duplicate keywords: traffic
+- *Arch supported by installed mlx-vlm:* yes (model_type lfm2-vl via lfm2_vl)
+- *Model load time:* 0.32s
+- *Generation time:* 1.01s
+- *Total time:* 2.19s
+- *Prompt preparation time:* 0.466
+- *First-token latency:* 0.355
+- *Cleanup time:* 0.0674
+- *Prompt tokens:* 2,111
+- *Generation tokens:* 105
+- *Total tokens:* 2,216
+- *Prompt throughput (raw):* 5,947 tok/s
+- *Generation throughput (raw):* 522 tok/s
+- *Peak memory (GB):* 1.6
+- *Active memory (GB):* 0.90
+- *Cache memory (GB):* 0.08
+- *Model-load active memory (GB):* 0.897
+- *Post-cleanup active memory (GB):* 0.000134
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1387
-- *Processor:* mlx_vlm.models.minicpmv4_7.processing_minicpmv4_7.MiniCPMV4_7Processor
-- *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
-- *Requested model revision:* not requested
-- *Resolved model revision:* 13caa569f70e4b68b0ad7dd9574f15a241b34a7d
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--MiniCPM-V-4.7-1B-4bit/snapshots/13caa569f70e4b68b0ad7dd9574f15a241b34a7d
-- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
-  "prefill_step_size": 2048, "seed": 0, "temperature": 0.0, "thinking_budget":
-  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
-  "&lt;think&gt;", "top_k": 0, "top_p": 1.0}
-- *EOS token:* <\|im_end\|>
-
-#### Final answer
-
-```text
-Title: Wightlink Ferry at Night in Portsmouth  
-
-Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures, with water reflections enhancing the nightscape.  
-
-Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections
-```
-
-*Readable output:*
-
-<pre class="model-output-readable">
-Okay, so I need to create the metadata based on the image. Let me start by extracting the details. The title should be concise. The main subject is the Wightlink hybrid-energy car and passenger ferry Victoria of Wight. It’s moored at the terminal berth in Portsmouth at night, illuminated by dockside lights and interior fixtures.
-
-Now, the description needs to combine relevant context. The setting is Portsmouth at night, with the ferry lit up. Details like the bright lighting, interior fixtures, and the water reflections. The action is mooring, so the boat is docked.
-
-For the keywords, I need to list 10-18 unique terms. Let’s think: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink. Wait, let’s count them to make sure it’s 10-18. Let’s list them:
-
-- Boat
-- Dock
-- Docking
-- Ferry
-- Gangway
-- Harbor
-- Mooring
-- Mooring Post
-- Night
-- Nightscape
-- Port
-- Portsmouth
-- Seascape
-- Ship
-- Transportation
-- Vessel
-- Victoria of Wight
-- Water Reflections
-- Water Transport
-- Wightlink
-
-Wait, let’s count the keywords to ensure they’re unique and cover the context. Let’s go through the description: the ferry (Victoria of Wight), moored at dock (Dock, Docking), night scene (Night, Nightscape), Portsmouth port (Port, Portsmouth), water reflections (Water Reflections), ship (Ship), transportation (Transportation), vessel (Vessel), Wightlink (Wightlink). That’s a few. Let’s make sure it’s 10-18. Let’s list:
-
-1. Boat
-2. Dock
-3. Docking
-4. Ferry
-5. Gangway
-6. Harbor
-7. Mooring
-8. Mooring Post
-9. Night
-10. Nightscape
-11. Port
-12. Portsmouth
-13. Seascape
-14. Ship
-15. Transportation
-16. Vessel
-17. Victoria of Wight
-18. Water Reflections
-18. Water Transport? Wait, wait, the keywords should be unique. Let’s check the context again. The description has "night," "nightscape," "port," " Portsmouth," "seascape," "ship," "transportation," "vessel," "Wightlink," "water reflections," etc. Let’s count the keywords:
-
-- Boat (1)
-- Dock (2)
-- Docking (3)
-- Ferry (4)
-- Gangway (5)
-- Harbor (6)
-- Mooring (7)
-- Mooring Post (8)
-- Night (9)
-- Nightscape (10)
-- Port (11)
-- Portsmouth (12)
-- Seascape (13)
-- Ship (14)
-- Transportation (15)
-- Vessel (16)
-- Victoria of Wight (17)
-- Water Reflections (18)
-- Water Transport (19? Wait, maybe the last one is redundant. Wait, the keywords should be 10-18, so let’s adjust. Let’s list the relevant ones:
-
-1. Boat
-2. Dock
-3. Docking
-4. Ferry
-5. Gangway
-6. Harbor
-7. Mooring
-8. Mooring Post
-9. Night
-10. Nightscape
-11. Port
-12
-&lt;/think&gt;
-
-Title: Wightlink Ferry at Night in Portsmouth
-
-Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures, with water reflections enhancing the nightscape.
-
-Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections
-</pre>
-
-<details>
-<summary>Exact raw output</summary>
-
-```text
-Okay, so I need to create the metadata based on the image. Let me start by extracting the details. The title should be concise. The main subject is the Wightlink hybrid-energy car and passenger ferry Victoria of Wight. It’s moored at the terminal berth in Portsmouth at night, illuminated by dockside lights and interior fixtures.
-
-Now, the description needs to combine relevant context. The setting is Portsmouth at night, with the ferry lit up. Details like the bright lighting, interior fixtures, and the water reflections. The action is mooring, so the boat is docked.
-
-For the keywords, I need to list 10-18 unique terms. Let’s think: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink. Wait, let’s count them to make sure it’s 10-18. Let’s list them:
-
-- Boat
-- Dock
-- Docking
-- Ferry
-- Gangway
-- Harbor
-- Mooring
-- Mooring Post
-- Night
-- Nightscape
-- Port
-- Portsmouth
-- Seascape
-- Ship
-- Transportation
-- Vessel
-- Victoria of Wight
-- Water Reflections
-- Water Transport
-- Wightlink
-
-Wait, let’s count the keywords to ensure they’re unique and cover the context. Let’s go through the description: the ferry (Victoria of Wight), moored at dock (Dock, Docking), night scene (Night, Nightscape), Portsmouth port (Port, Portsmouth), water reflections (Water Reflections), ship (Ship), transportation (Transportation), vessel (Vessel), Wightlink (Wightlink). That’s a few. Let’s make sure it’s 10-18. Let’s list:
-
-1. Boat
-2. Dock
-3. Docking
-4. Ferry
-5. Gangway
-6. Harbor
-7. Mooring
-8. Mooring Post
-9. Night
-10. Nightscape
-11. Port
-12. Portsmouth
-13. Seascape
-14. Ship
-15. Transportation
-16. Vessel
-17. Victoria of Wight
-18. Water Reflections
-18. Water Transport? Wait, wait, the keywords should be unique. Let’s check the context again. The description has "night," "nightscape," "port," " Portsmouth," "seascape," "ship," "transportation," "vessel," "Wightlink," "water reflections," etc. Let’s count the keywords:
-
-- Boat (1)
-- Dock (2)
-- Docking (3)
-- Ferry (4)
-- Gangway (5)
-- Harbor (6)
-- Mooring (7)
-- Mooring Post (8)
-- Night (9)
-- Nightscape (10)
-- Port (11)
-- Portsmouth (12)
-- Seascape (13)
-- Ship (14)
-- Transportation (15)
-- Vessel (16)
-- Victoria of Wight (17)
-- Water Reflections (18)
-- Water Transport (19? Wait, maybe the last one is redundant. Wait, the keywords should be 10-18, so let’s adjust. Let’s list the relevant ones:
-
-1. Boat
-2. Dock
-3. Docking
-4. Ferry
-5. Gangway
-6. Harbor
-7. Mooring
-8. Mooring Post
-9. Night
-10. Nightscape
-11. Port
-12
-</think>
-
-Title: Wightlink Ferry at Night in Portsmouth  
-
-Description: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures, with water reflections enhancing the nightscape.  
-
-Keywords: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections
-```
-
-</details>
-
-</details>
-
----
-
-<a id="model-mlx-community-phi-35-vision-instruct-bf16"></a>
-
-### mlx-community/Phi-3.5-vision-instruct-bf16
-
-<details>
-<summary>Complete evidence: mlx-community/Phi-3.5-vision-instruct-bf16</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* Duplicate keywords: dock
-- *Arch supported by installed mlx-vlm:* yes (model_type phi3_v)
-- *Model load time:* 0.91s
-- *Generation time:* 2.96s
-- *Total time:* 4.51s
-- *Prompt preparation time:* 0.542
-- *First-token latency:* 0.418
-- *Cleanup time:* 0.0877
-- *Prompt tokens:* 1,142
-- *Generation tokens:* 114
-- *Total tokens:* 1,256
-- *Prompt throughput (raw):* 2,731 tok/s
-- *Generation throughput (raw):* 56.7 tok/s
-- *Peak memory (GB):* 9.3
-- *Active memory (GB):* 8.3
-- *Cache memory (GB):* 0.52
-- *Model-load active memory (GB):* 8.3
-- *Post-cleanup active memory (GB):* 0.00762
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1357
+- *Rendered prompt characters:* 1377
 - *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.phi3_v.processing_phi3_v.Phi3VProcessor
+- *Processor:* transformers.models.lfm2_vl.processing_lfm2_vl.Lfm2VlProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
-- *Resolved model revision:* d8da684308c275a86659e2b36a9189b2f4aec8ea
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--Phi-3.5-vision-instruct-bf16/snapshots/d8da684308c275a86659e2b36a9189b2f4aec8ea
+- *Resolved model revision:* ed71acdae0799c98cb450787d049d1343b65cd52
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--LiquidAI--LFM2.5-VL-450M-MLX-bf16/snapshots/ed71acdae0799c98cb450787d049d1343b65cd52
 - *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
   "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
-- *EOS token:* <\|endoftext\|>
-
-*Readable output:*
-
-<pre class="model-output-readable">
-Title: Victoria of Wight at Portsmouth Dock
-
-Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth, illuminated by dock lights at night.
-
-Keywords: Victoria of Wight, Wightlink, Dock, Ferry, Portsmouth, Night, Docking, Harbor, Mooring, Seascape, Water Transport, Hybrid-Energy, Nightscape, Transportation, Vessel, Water Reflections, Dock, Mooring Post
-</pre>
-
-</details>
-
----
-
-<a id="model-mlx-community-qwen36-35b-a3b-4bit"></a>
-
-### mlx-community/Qwen3.6-35B-A3B-4bit
-
-<details>
-<summary>Complete evidence: mlx-community/Qwen3.6-35B-A3B-4bit</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* concerns detected
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* none
-- *Observations:* Duplicate keywords: portsmouth
-- *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5_moe)
-- *Model load time:* 2.53s
-- *Generation time:* 42.81s
-- *Total time:* 46.53s
-- *Prompt preparation time:* 1.04
-- *First-token latency:* 33.5
-- *Cleanup time:* 0.124
-- *Prompt tokens:* 16,662
-- *Generation tokens:* 930
-- *Total tokens:* 17,592
-- *Prompt throughput (raw):* 497 tok/s
-- *Generation throughput (raw):* 111 tok/s
-- *Peak memory (GB):* 25
-- *Active memory (GB):* 20
-- *Cache memory (GB):* 0.92
-- *Model-load active memory (GB):* 20.4
-- *Post-cleanup active memory (GB):* 0.00957
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* completed
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1416
-- *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
-- *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
-- *Requested model revision:* not requested
-- *Resolved model revision:* 38740b847e4cb78f352aba30aa41c76e08e6eb46
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--Qwen3.6-35B-A3B-4bit/snapshots/38740b847e4cb78f352aba30aa41c76e08e6eb46
-- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
-  "prefill_step_size": 2048, "seed": 0, "temperature": 1.0, "thinking_budget":
-  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
-  "&lt;think&gt;", "top_k": 20, "top_p": 0.95}
 - *EOS token:* <\|im_end\|>
 
-#### Final answer
-
-```text
-Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Night
-Description: The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright interior cabin lights and a tall dockside lamp. A smaller blue and yellow workboat rests nearby on the dark, rippling water reflecting the artificial glow.
-Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Harbour, Mooring, Water Reflections, Dock, Workboat, Vessel, Light, Pier, Transport, Hull, Portsmouth, Nighttime, Seascape
-```
-
 *Readable output:*
 
 <pre class="model-output-readable">
-The user wants metadata based on the provided image and context.
+Title:
+High Street Christmas Lights
 
-**1. Analyze the Image:**
-- **Subject:** A large white ferry with green hull markings. The text "WIGHTLINK" is clearly visible on the side. Further down, "VICTORIA OF WIGHT" and "PORTSMOUTH" are visible.
-- **Time of day:** Night. It's dark, streetlights are on.
-- **Setting:** A harbor or dock. There's a pier/dock structure on the right with bollards. There's water in the foreground with reflections.
-- **Lighting:** Bright artificial lights from the ferry (interior lights visible through windows) and a strong street lamp illuminating the dock area.
-- **Details:**
-    - The ferry name: "VICTORIA OF WIGHT".
-    - The operator: "WIGHTLINK".
-    - Hull markings: "HYBRID ENERGY" is partially visible on the lower hull (green text).
-    - Smaller boat: A blue and yellow boat (looks like a workboat or tug) is visible on the far left, labeled "WD 47".
-    - Dock infrastructure: Wooden bollards, gangway/ramp structure connecting to the ship, a building on the right (modern architecture, glass/metal cladding).
-    - Water: Rippled surface reflecting the lights.
+Description:
+A bustling British town street illuminated by twinkling Christmas lights and snowflake decorations, with cars driving along a well-lit road under a darkening sky.
 
-**2. Analyze the Context:**
-- **Capture Date/Time:** 2026-11-28 18:06:38 UTC+01:00. (Note: This is in the future relative to now, but I must treat it as a fact).
-- **GPS:** 50.794167°N, 1.106944°W. (This corresponds to Portsmouth Harbor, specifically near the Wightlink terminal).
-- **Hint:** "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures." -&gt; This aligns perfectly with the visual evidence.
-
-**3. Draft the Title:**
-- Needs to be concrete, 5-10 words.
-- "Wightlink Ferry Victoria of Wight Moored at Portsmouth Night" (8 words) - Good.
-- "Wightlink Victoria of Wight Ferry Illuminated at Night in Portsmouth" (9 words) - Good.
-- "Moored Wightlink Ferry Victoria of Wight at Portsmouth Harbour Night" (9 words) - Good.
-
-**4. Draft the Description:**
-- Needs to be 1-2 sentences.
-- Combine context + visible details.
-- "The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright deck lights and a tall dockside lamp."
-- Add detail about the smaller boat? "A smaller blue and yellow workboat is visible to the left."
-- Add detail about the hull? "Its hull displays 'Hybrid Energy' lettering."
-- Refined: "The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright interior cabin lights and a tall dockside lamp. A smaller blue and yellow workboat rests nearby on the dark, rippling water."
-
-**5. Draft the Keywords:**
-- Need 10-18 unique, comma-separated keywords.
-- From hints: Boat, Dock, Ferry, Night, Portsmouth, Water Reflections, Wightlink, Victoria of Wight.
-- From image: Workboat, Harbour, Pier, Hull, Lights, Reflections, Mooring, Vessel.
-- Selection: Wightlink, Victoria of Wight
-&lt;/think&gt;
-
-Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Night
-Description: The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright interior cabin lights and a tall dockside lamp. A smaller blue and yellow workboat rests nearby on the dark, rippling water reflecting the artificial glow.
-Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Harbour, Mooring, Water Reflections, Dock, Workboat, Vessel, Light, Pier, Transport, Hull, Portsmouth, Nighttime, Seascape
+Keywords:
+Christmas lights, town street, holiday decorations, car, traffic, nighttime, British town, Christmas, snowflakes, street lights, high street, traffic, lights, buildings, windows, windowsills, street scene, town center, vehicles, road, traffic light, United Kingdom
 </pre>
-
-<details>
-<summary>Exact raw output</summary>
-
-```text
-The user wants metadata based on the provided image and context.
-
-**1. Analyze the Image:**
-- **Subject:** A large white ferry with green hull markings. The text "WIGHTLINK" is clearly visible on the side. Further down, "VICTORIA OF WIGHT" and "PORTSMOUTH" are visible.
-- **Time of day:** Night. It's dark, streetlights are on.
-- **Setting:** A harbor or dock. There's a pier/dock structure on the right with bollards. There's water in the foreground with reflections.
-- **Lighting:** Bright artificial lights from the ferry (interior lights visible through windows) and a strong street lamp illuminating the dock area.
-- **Details:**
-    - The ferry name: "VICTORIA OF WIGHT".
-    - The operator: "WIGHTLINK".
-    - Hull markings: "HYBRID ENERGY" is partially visible on the lower hull (green text).
-    - Smaller boat: A blue and yellow boat (looks like a workboat or tug) is visible on the far left, labeled "WD 47".
-    - Dock infrastructure: Wooden bollards, gangway/ramp structure connecting to the ship, a building on the right (modern architecture, glass/metal cladding).
-    - Water: Rippled surface reflecting the lights.
-
-**2. Analyze the Context:**
-- **Capture Date/Time:** 2026-11-28 18:06:38 UTC+01:00. (Note: This is in the future relative to now, but I must treat it as a fact).
-- **GPS:** 50.794167°N, 1.106944°W. (This corresponds to Portsmouth Harbor, specifically near the Wightlink terminal).
-- **Hint:** "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures." -> This aligns perfectly with the visual evidence.
-
-**3. Draft the Title:**
-- Needs to be concrete, 5-10 words.
-- "Wightlink Ferry Victoria of Wight Moored at Portsmouth Night" (8 words) - Good.
-- "Wightlink Victoria of Wight Ferry Illuminated at Night in Portsmouth" (9 words) - Good.
-- "Moored Wightlink Ferry Victoria of Wight at Portsmouth Harbour Night" (9 words) - Good.
-
-**4. Draft the Description:**
-- Needs to be 1-2 sentences.
-- Combine context + visible details.
-- "The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright deck lights and a tall dockside lamp."
-- Add detail about the smaller boat? "A smaller blue and yellow workboat is visible to the left."
-- Add detail about the hull? "Its hull displays 'Hybrid Energy' lettering."
-- Refined: "The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright interior cabin lights and a tall dockside lamp. A smaller blue and yellow workboat rests nearby on the dark, rippling water."
-
-**5. Draft the Keywords:**
-- Need 10-18 unique, comma-separated keywords.
-- From hints: Boat, Dock, Ferry, Night, Portsmouth, Water Reflections, Wightlink, Victoria of Wight.
-- From image: Workboat, Harbour, Pier, Hull, Lights, Reflections, Mooring, Vessel.
-- Selection: Wightlink, Victoria of Wight
-</think>
-
-Title: Wightlink Ferry Victoria of Wight Moored at Portsmouth Night
-Description: The Wightlink car and passenger ferry Victoria of Wight is moored at the Portsmouth harbour terminal at night, illuminated by bright interior cabin lights and a tall dockside lamp. A smaller blue and yellow workboat rests nearby on the dark, rippling water reflecting the artificial glow.
-Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Harbour, Mooring, Water Reflections, Dock, Workboat, Vessel, Light, Pier, Transport, Hull, Portsmouth, Nighttime, Seascape
-```
-
-</details>
 
 </details>
 
 ---
 
-<a id="model-sahilchachra-lensvlm-9b-mxfp4"></a>
+<a id="model-mlx-community-glm-46v-flash-4bit"></a>
 
-### sahilchachra/LensVLM-9B-MXFP4
+### mlx-community/GLM-4.6V-Flash-4bit
 
 <details>
-<summary>Complete evidence: sahilchachra/LensVLM-9B-MXFP4</summary>
+<summary>Complete evidence: mlx-community/GLM-4.6V-Flash-4bit</summary>
 
 - *Execution:* completed
 - *Mechanical checks:* concerns detected
@@ -3153,80 +2691,318 @@ Keywords: Wightlink, Victoria of Wight, Portsmouth, Ferry, Night, Harbour, Moori
   length limits and factual accuracy not assessed
 - *Maintainer status:* none
 - *Observations:* Repeats the prompt's hint text: description
-- *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5)
-- *Model load time:* 1.24s
-- *Generation time:* 3.81s
-- *Total time:* 6.34s
-- *Prompt preparation time:* 1.17
-- *First-token latency:* 0.84
-- *Cleanup time:* 0.105
-- *Prompt tokens:* 1,850
-- *Generation tokens:* 236
-- *Total tokens:* 2,086
-- *Prompt throughput (raw):* 2,203 tok/s
-- *Generation throughput (raw):* 101 tok/s
-- *Peak memory (GB):* 7.4
-- *Active memory (GB):* 5.7
-- *Cache memory (GB):* 0.21
-- *Model-load active memory (GB):* 5.69
-- *Post-cleanup active memory (GB):* 0.0158
+- *Arch supported by installed mlx-vlm:* yes (model_type glm4v)
+- *Model load time:* 1.10s
+- *Generation time:* 10.40s
+- *Total time:* 12.13s
+- *Prompt preparation time:* 0.515
+- *First-token latency:* 6.02
+- *Cleanup time:* 0.0939
+- *Prompt tokens:* 6,444
+- *Generation tokens:* 306
+- *Total tokens:* 6,750
+- *Prompt throughput (raw):* 1,070 tok/s
+- *Generation throughput (raw):* 78.1 tok/s
+- *Peak memory (GB):* 8.8
+- *Active memory (GB):* 7.1
+- *Cache memory (GB):* 0.48
+- *Model-load active memory (GB):* 7.08
+- *Post-cleanup active memory (GB):* 0.00269
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1416
-- *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
-- *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
+- *Rendered prompt characters:* 1383
+- *Image placeholders:* 1
+- *Processor:* mlx_vlm.models.glm4v.processing.Glm46VProcessor
+- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
-- *Resolved model revision:* 23ae80ae9a7d0b8ce975f5a409ba6f017699af6c
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--sahilchachra--LensVLM-9B-MXFP4/snapshots/23ae80ae9a7d0b8ce975f5a409ba6f017699af6c
-- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
-  "prefill_step_size": 2048, "seed": 0, "temperature": 0.0, "thinking_budget":
-  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
-  "&lt;think&gt;", "top_k": 0, "top_p": 1.0}
-- *EOS token:* <\|im_end\|>
+- *Resolved model revision:* bd7b20686e8cbf22ad221a3de8399cdc5a2a7e0e
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--GLM-4.6V-Flash-4bit/snapshots/bd7b20686e8cbf22ad221a3de8399cdc5a2a7e0e
+- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
+  "seed": 0, "temperature": 0.8, "top_k": 2, "top_p": 0.6}
+- *EOS token:* <\|endoftext\|>
 
 #### Final answer
 
 ```text
-Title:
-Victoria of Wight moored at Portsmouth terminal
-
-Description:
-The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
-
-Keywords:
-Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+Title: Beaconsfield High Street at Dusk
+Description: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+Keywords: Beaconsfield, High Street, Christmas Lights, Dusk, Vehicles, Snowflake Decorations, Buckinghamshire, England, Traffic, Headlights, Road Sign, SUV
 ```
 
 *Readable output:*
 
 <pre class="model-output-readable">
-The image shows a large ferry named "VICTORIA OF WIGHT" with "WIGHTLINK" branding, moored at a terminal in Portsmouth at night. The scene is brightly illuminated by dockside lights and interior fixtures, with reflections visible on the water surface. A smaller boat is present in the foreground to the left, and the background includes multi-story buildings associated with the port. The capture date and GPS coordinates provided in the context confirm the location and time, but the metadata should focus on the visual content. I will create a title, description, and keyword list based on these observations.
-&lt;/think&gt;
-Title:
-Victoria of Wight moored at Portsmouth terminal
+&lt;think&gt;Got it, let's tackle this. First, the title needs to be 5-10 words. Looking at the image: high street with Christmas lights, vehicles. So maybe "Beaconsfield High Street at Dusk".
 
-Description:
-The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
+Then the description: need to combine context (date/time, location) with visible elements. The image shows vehicles driving on a high street at dusk, with Christmas lights (snowflake decorations) strung across the road. The context gives the date/time and location (Beaconsfield, Buckinghamshire, England). So the description should include that.
 
-Keywords:
-Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+For keywords, need 10-18 unique ones. Let's list from hints and image:
+
+- Beaconsfield (location)
+- High Street (setting)
+- Christmas Lights (decorations)
+- Dusk (time of day)
+- Vehicles (main subject)
+- Snowflake Decorations (distinctive detail)
+- Buckinghamshire (county)
+- England (country)
+- Traffic (action)
+- Headlights (visible detail)
+- Road Sign (visible element)
+- SUV (type of vehicle)
+
+Now, structure each section as required.&lt;/think&gt;
+Title: Beaconsfield High Street at Dusk
+Description: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+Keywords: Beaconsfield, High Street, Christmas Lights, Dusk, Vehicles, Snowflake Decorations, Buckinghamshire, England, Traffic, Headlights, Road Sign, SUV
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-The image shows a large ferry named "VICTORIA OF WIGHT" with "WIGHTLINK" branding, moored at a terminal in Portsmouth at night. The scene is brightly illuminated by dockside lights and interior fixtures, with reflections visible on the water surface. A smaller boat is present in the foreground to the left, and the background includes multi-story buildings associated with the port. The capture date and GPS coordinates provided in the context confirm the location and time, but the metadata should focus on the visual content. I will create a title, description, and keyword list based on these observations.
+<think>Got it, let's tackle this. First, the title needs to be 5-10 words. Looking at the image: high street with Christmas lights, vehicles. So maybe "Beaconsfield High Street at Dusk".
+
+Then the description: need to combine context (date/time, location) with visible elements. The image shows vehicles driving on a high street at dusk, with Christmas lights (snowflake decorations) strung across the road. The context gives the date/time and location (Beaconsfield, Buckinghamshire, England). So the description should include that.
+
+For keywords, need 10-18 unique ones. Let's list from hints and image:
+
+- Beaconsfield (location)
+- High Street (setting)
+- Christmas Lights (decorations)
+- Dusk (time of day)
+- Vehicles (main subject)
+- Snowflake Decorations (distinctive detail)
+- Buckinghamshire (county)
+- England (country)
+- Traffic (action)
+- Headlights (visible detail)
+- Road Sign (visible element)
+- SUV (type of vehicle)
+
+Now, structure each section as required.</think>
+Title: Beaconsfield High Street at Dusk
+Description: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+Keywords: Beaconsfield, High Street, Christmas Lights, Dusk, Vehicles, Snowflake Decorations, Buckinghamshire, England, Traffic, Headlights, Road Sign, SUV
+```
+
+</details>
+
+</details>
+
+---
+
+<a id="model-mlx-community-lfm25-vl-3b-optiq-4bit"></a>
+
+### mlx-community/LFM2.5-VL-3B-OptiQ-4bit
+
+<details>
+<summary>Complete evidence: mlx-community/LFM2.5-VL-3B-OptiQ-4bit</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* concerns detected
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* none
+- *Observations:* Repeats the prompt's hint text: description
+- *Arch supported by installed mlx-vlm:* yes (model_type lfm2_vl)
+- *Model load time:* 0.81s
+- *Generation time:* 1.68s
+- *Total time:* 3.23s
+- *Prompt preparation time:* 0.64
+- *First-token latency:* 0.641
+- *Cleanup time:* 0.0987
+- *Prompt tokens:* 2,103
+- *Generation tokens:* 90
+- *Total tokens:* 2,193
+- *Prompt throughput (raw):* 3,282 tok/s
+- *Generation throughput (raw):* 213 tok/s
+- *Peak memory (GB):* 3.9
+- *Active memory (GB):* 2.8
+- *Cache memory (GB):* 0.08
+- *Model-load active memory (GB):* 2.82
+- *Post-cleanup active memory (GB):* 0.00357
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* completed
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1377
+- *Image placeholders:* 1
+- *Processor:* transformers.models.lfm2_vl.processing_lfm2_vl.Lfm2VlProcessor
+- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Requested model revision:* not requested
+- *Resolved model revision:* b6311011d95c8894a57289bba8b916e6fbae9a61
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--LFM2.5-VL-3B-OptiQ-4bit/snapshots/b6311011d95c8894a57289bba8b916e6fbae9a61
+- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
+  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
+- *EOS token:* <\|im_end\|>
+
+*Readable output:*
+
+<pre class="model-output-readable">
+Title: Christmas lights on high street in Beaconsfield, England
+Description: Cars drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk.
+Keywords: Adobe Stock, Any Vision, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, Town, Town Centre, Traffic, United Kingdom, architecture, british town, Christmas lights
+</pre>
+
+</details>
+
+---
+
+<a id="model-mlx-community-smolvlm2-22b-instruct-mlx"></a>
+
+### mlx-community/SmolVLM2-2.2B-Instruct-mlx
+
+<details>
+<summary>Complete evidence: mlx-community/SmolVLM2-2.2B-Instruct-mlx</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* concerns detected
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* none
+- *Observations:* Repeats the prompt's hint text: description
+- *Arch supported by installed mlx-vlm:* yes (model_type smolvlm)
+- *Model load time:* 0.66s
+- *Generation time:* 2.48s
+- *Total time:* 3.98s
+- *Prompt preparation time:* 0.748
+- *First-token latency:* 0.617
+- *Cleanup time:* 0.0884
+- *Prompt tokens:* 1,423
+- *Generation tokens:* 140
+- *Total tokens:* 1,563
+- *Prompt throughput (raw):* 2,305 tok/s
+- *Generation throughput (raw):* 120 tok/s
+- *Peak memory (GB):* 5.6
+- *Active memory (GB):* 4.5
+- *Cache memory (GB):* 0.40
+- *Model-load active memory (GB):* 4.5
+- *Post-cleanup active memory (GB):* 0.0102
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* completed
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1358
+- *Image placeholders:* 1
+- *Processor:* mlx_vlm.models.smolvlm.processing_smolvlm.SmolVLMProcessor
+- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Requested model revision:* not requested
+- *Resolved model revision:* 844516024a1c4400d34489b89ee067d794e432ed
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--SmolVLM2-2.2B-Instruct-mlx/snapshots/844516024a1c4400d34489b89ee067d794e432ed
+- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
+  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
+- *EOS token:* <end_of_utterance>
+
+*Readable output:*
+
+<pre class="model-output-readable">
+ Title: Beaconsfield, Buckinghamshire, England, High Street, Christmas Lights, Snowflakes, Vehicles, Driving, Pavement, Pedestrian, Road Sign, SUV, Town, Town Centre, Traffic, Traffic Light, United Kingdom, Architecture, British Town
+Description: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+Keywords: Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Town, Town Centre, Traffic, Traffic Light, United Kingdom, Architecture, British Town
+</pre>
+
+</details>
+
+---
+
+<a id="model-mlx-community-ernie-45-vl-28b-a3b-thinking-4bit"></a>
+
+### mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit
+
+<details>
+<summary>Complete evidence: mlx-community/ERNIE-4.5-VL-28B-A3B-Thinking-4bit</summary>
+
+- *Execution:* completed
+- *Mechanical checks:* major concerns
+- *Assessment:* General checks + metadata fields and duplicate keywords;
+  length limits and factual accuracy not assessed
+- *Maintainer status:* observation needs reproduction
+- *Observations:* Response repeats the same text; Generation was stopped early
+  after sustained repeated output; Duplicate keywords: uktown, uktown centre,
+  uk street, uk town, uk town centre
+- *Arch supported by installed mlx-vlm:* yes (model_type ernie4_5_moe_vl)
+- *Model load time:* 1.68s
+- *Generation time:* 5.50s
+- *Total time:* 7.96s
+- *Prompt preparation time:* 0.641
+- *First-token latency:* 1.32
+- *Cleanup time:* 0.118
+- *Prompt tokens:* 1,632
+- *Generation tokens:* 475
+- *Total tokens:* 2,107
+- *Prompt throughput (raw):* 1,239 tok/s
+- *Generation throughput (raw):* 132 tok/s
+- *Peak memory (GB):* 19
+- *Active memory (GB):* 17
+- *Cache memory (GB):* 0.29
+- *Model-load active memory (GB):* 17.4
+- *Post-cleanup active memory (GB):* 0.00207
+- *Post-cleanup cache memory (GB):* 0.0
+- *Stop reason:* repetition_abort
+- *Requested maximum tokens:* 1000
+- *Rendered prompt characters:* 1516
+- *Processor:* mlx_vlm.models.ernie4_5_moe_vl.processing_ernie4_5_moe_vl.Ernie4_5_VLProcessor
+- *Tokenizer:* mlx_vlm.models.ernie4_5_moe_vl.processing_ernie4_5_moe_vl.Ernie4_5_VLTokenizer
+- *Requested model revision:* not requested
+- *Resolved model revision:* 846ea5576854468f25af3767d769b0805b1b08b6
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--ERNIE-4.5-VL-28B-A3B-Thinking-4bit/snapshots/846ea5576854468f25af3767d769b0805b1b08b6
+- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
+  "prefill_step_size": 2048, "seed": 0, "temperature": 0.6, "thinking_budget":
+  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
+  "&lt;think&gt;", "top_k": 0, "top_p": 0.95}
+- *EOS token:* &lt;/s&gt;
+
+#### Final answer
+
+```text
+Title: Christmas lights in Beaconsfield High Street
+
+Description: A dusk scene on a high street in Beaconsfield, Buckinghamshire, England, on December 5th, 2026. The road is illuminated with festive Christmas lights and snowflake decorations, with traffic navigating the illuminated street.
+
+Keywords: Beaconsfield, Buckinghamshire, Christmas, high street, dusk, lights, car, headlights, UK, England, UKtown, town centre, pavement, traffic, decorated, festive, snowflake, December, UKtown centre, UKtown, UK street, UKtown centre, UKtown, UK street, UK town, UK town centre, UKtown centre, UKtown, UK street, UK town, UK town centre, UKtown centre, UKtown, UK street, UK town, UK town centre, UKtown centre, UKtown, UK street, UK town, UK town centre,
+```
+
+*Readable output:*
+
+<pre class="model-output-readable">
+Alright, let's get this done. I need to create some metadata for this image, and it's got to be spot-on.
+
+First, the title. It needs to be short, catchy, and relevant. "Christmas lights in Beaconsfield High Street" sounds good. Concise and descriptive.
+
+Now for the description. I'll start with the core: a high street in Beaconsfield, Buckinghamshire. Then, add the key elements: dusk, Christmas lights, snowflake decorations, headlights, and the general scene. The context is crucial here, so I'll include the date, time, and GPS coordinates. That's what the user wants.
+
+Finally, the keywords. This is where I need to be comprehensive. I'll pull from the hints provided, making sure to include everything relevant. The location, the time of day, the lighting, the vehicles, the decorations, and the general feel. I'll make sure to include "UK," "UKtown," and "UKtown centre" as they were suggested.
+
+Let's review. The title's good. The description accurately reflects the image and the provided context. The keywords cover all the bases. Perfect.
+&lt;/think&gt;
+
+Title: Christmas lights in Beaconsfield High Street
+
+Description: A dusk scene on a high street in Beaconsfield, Buckinghamshire, England, on December 5th, 2026. The road is illuminated with festive Christmas lights and snowflake decorations, with traffic navigating the illuminated street.
+
+Keywords: Beaconsfield, Buckinghamshire, Christmas, high street, dusk, lights, car, headlights, UK, England, UKtown, town centre, pavement, traffic, decorated, festive, snowflake, December, UKtown centre, UKtown, UK street, UKtown centre, UKtown, UK street, UK town, UK town centre, UKtown centre, UKtown, UK street, UK town, UK town centre, UKtown centre, UKtown, UK street, UK town, UK town centre, UKtown centre, UKtown, UK street, UK town, UK town centre,
+</pre>
+
+<details>
+<summary>Exact raw output</summary>
+
+```text
+Alright, let's get this done. I need to create some metadata for this image, and it's got to be spot-on.
+
+First, the title. It needs to be short, catchy, and relevant. "Christmas lights in Beaconsfield High Street" sounds good. Concise and descriptive.
+
+Now for the description. I'll start with the core: a high street in Beaconsfield, Buckinghamshire. Then, add the key elements: dusk, Christmas lights, snowflake decorations, headlights, and the general scene. The context is crucial here, so I'll include the date, time, and GPS coordinates. That's what the user wants.
+
+Finally, the keywords. This is where I need to be comprehensive. I'll pull from the hints provided, making sure to include everything relevant. The location, the time of day, the lighting, the vehicles, the decorations, and the general feel. I'll make sure to include "UK," "UKtown," and "UKtown centre" as they were suggested.
+
+Let's review. The title's good. The description accurately reflects the image and the provided context. The keywords cover all the bases. Perfect.
 </think>
-Title:
-Victoria of Wight moored at Portsmouth terminal
 
-Description:
-The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
+Title: Christmas lights in Beaconsfield High Street
 
-Keywords:
-Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+Description: A dusk scene on a high street in Beaconsfield, Buckinghamshire, England, on December 5th, 2026. The road is illuminated with festive Christmas lights and snowflake decorations, with traffic navigating the illuminated street.
+
+Keywords: Beaconsfield, Buckinghamshire, Christmas, high street, dusk, lights, car, headlights, UK, England, UKtown, town centre, pavement, traffic, decorated, festive, snowflake, December, UKtown centre, UKtown, UK street, UKtown centre, UKtown, UK street, UK town, UK town centre, UKtown centre, UKtown, UK street, UK town, UK town centre, UKtown centre, UKtown, UK street, UK town, UK town centre, UKtown centre, UKtown, UK street, UK town, UK town centre,
 ```
 
 </details>
@@ -3252,17 +3028,17 @@ Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Night
 - *Arch supported by installed mlx-vlm:* yes (model_type llava_qwen2 via
   fastvlm)
 - *Model load time:* 0.69s
-- *Generation time:* 1.62s
-- *Total time:* 3.58s
-- *Prompt preparation time:* 1.18
-- *First-token latency:* 0.237
-- *Cleanup time:* 0.0835
-- *Prompt tokens:* 339
-- *Generation tokens:* 95
-- *Total tokens:* 434
-- *Prompt throughput (raw):* 1,431 tok/s
-- *Generation throughput (raw):* 381 tok/s
-- *Peak memory (GB):* 2.1
+- *Generation time:* 2.05s
+- *Total time:* 3.96s
+- *Prompt preparation time:* 1.13
+- *First-token latency:* 0.874
+- *Cleanup time:* 0.084
+- *Prompt tokens:* 330
+- *Generation tokens:* 38
+- *Total tokens:* 368
+- *Prompt throughput (raw):* 377 tok/s
+- *Generation throughput (raw):* 388 tok/s
+- *Peak memory (GB):* 1.8
 - *Active memory (GB):* 1.2
 - *Cache memory (GB):* 0.03
 - *Model-load active memory (GB):* 1.25
@@ -3270,7 +3046,7 @@ Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Night
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1431
+- *Rendered prompt characters:* 1421
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.fastvlm.processing.FastVLMProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
@@ -3284,7 +3060,7 @@ Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Night
 *Readable output:*
 
 <pre class="model-output-readable">
-A night-time photograph captures the Wightlink hybrid-energy car and passenger ferry Victoria of Wight moored at the terminal berth in Portsmouth, illuminated by dockside lights and interior fixtures, with a concrete 5-10-word title, a 1-2-sentence factual description combining relevant context with the main visible subject, setting, action, lighting, and distinctive details, 10-18 unique, comma-separated keywords covering relevant context and visible details.
+A concrete 5-10-word title: "Dusk on a British High Street in Beaconsfield, Buckinghamshire, England, with festive Christmas lights and snowflake decorations."
 </pre>
 
 </details>
@@ -3304,28 +3080,30 @@ A night-time photograph captures the Wightlink hybrid-energy car and passenger f
   length limits and factual accuracy not assessed
 - *Maintainer status:* observation needs reproduction
 - *Observations:* Response repeats the same text; Generation was stopped early
-  after sustained repeated output; Duplicate keywords: lights, lights on
+  after sustained repeated output; Duplicate keywords: snowflakes, evening,
+  street scene, uk, cars, driving, traffic, town center, traffic light, suv,
+  street, holiday, christmas, town
 - *Arch supported by installed mlx-vlm:* yes (model_type internvl)
 - *Model load time:* 0.58s
-- *Generation time:* 1.51s
-- *Total time:* 2.86s
-- *Prompt preparation time:* 0.674
-- *First-token latency:* 0.261
-- *Cleanup time:* 0.0874
-- *Prompt tokens:* 2,633
-- *Generation tokens:* 250
-- *Total tokens:* 2,883
-- *Prompt throughput (raw):* 10,087 tok/s
-- *Generation throughput (raw):* 427 tok/s
-- *Peak memory (GB):* 2.2
+- *Generation time:* 1.48s
+- *Total time:* 2.78s
+- *Prompt preparation time:* 0.608
+- *First-token latency:* 0.399
+- *Cleanup time:* 0.0888
+- *Prompt tokens:* 2,112
+- *Generation tokens:* 225
+- *Total tokens:* 2,337
+- *Prompt throughput (raw):* 5,297 tok/s
+- *Generation throughput (raw):* 449 tok/s
+- *Peak memory (GB):* 2.1
 - *Active memory (GB):* 1.1
-- *Cache memory (GB):* 0.72
+- *Cache memory (GB):* 0.60
 - *Model-load active memory (GB):* 1.08
 - *Post-cleanup active memory (GB):* 0.00331
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* repetition_abort
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1379
+- *Rendered prompt characters:* 1369
 - *Processor:* mlx_vlm.models.internvl.processing_internvl.InternVLProcessor
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Requested model revision:* not requested
@@ -3338,11 +3116,11 @@ A night-time photograph captures the Wightlink hybrid-energy car and passenger f
 *Readable output:*
 
 <pre class="model-output-readable">
-Title: Nighttime mooring of the Victoria of Wight at Portsmouth
+Title: Evening street scene with Christmas lights and snowflakes in Beaconsfield, UK
 
-Description: The Victoria of Wight, a hybrid-energy ferry, is moored at Portsmouth's dock, illuminated by bright lights and interior fixtures, with water reflections visible in the foreground.
+Description: The image captures a bustling street illuminated with festive Christmas lights and snowflake decorations, featuring a mix of cars and pedestrians, with a focus on a high street in a British town.
 
-Keywords: Night, Mooring, Portsmouth, Victoria of Wight, Dock, Docking, Ferry, Gangway, Harbor, Vessel, Water Transport, Hybrid Energy, GPS, 50.794167°N, 1.106944°W, Wightlink, Interior Lighting, Seascapes, Transportation, Port, Lights, Mooring Post, Water Reflections, Nighttime, Vessel Mooring, Signage, Lights, Lights on, Lights Off, Lights On, Lights Off Off, Lights On Off, Lights On Off Off, Lights On Off Off Off, Lights On Off Off Off Off, Lights On Off Off Off Off Off, Lights On Off Off Off Off Off Off, Lights On Off Off Off Off Off Off Off, Lights On Off Off Off Off Off Off Off Off, Lights On Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off
+Keywords: Christmas lights, snowflakes, evening, street scene, Beaconsfield, UK, cars, driving, traffic, high street, town center, traffic light, architecture, British town, SUV, SUV, street, road sign, pedestrian, open, cars, vehicles, traffic light, town center, holiday, street lighting, UK, cars, driving, traffic, street scene, holiday, Christmas, snowflakes, festive, evening, street, town, cars, driving, traffic, street scene, holiday, Christmas, street, town, cars, driving, traffic, street, holiday, Christmas, street, town, cars, driving, traffic, street, holiday, Christmas, street, town, cars, driving, traffic, street, holiday, Christmas, street, town, cars, driving, traffic, street,
 </pre>
 
 </details>
@@ -3364,26 +3142,26 @@ Keywords: Night, Mooring, Portsmouth, Victoria of Wight, Dock, Docking, Ferry, G
 - *Observations:* Unrecognised model control tokens remain visible; Required
   labelled fields not detected: title, description, keywords
 - *Arch supported by installed mlx-vlm:* yes (model_type llmjpvl)
-- *Model load time:* 0.87s
-- *Generation time:* 1.75s
-- *Total time:* 3.49s
-- *Prompt preparation time:* 0.713
-- *First-token latency:* 0.881
-- *Cleanup time:* 0.148
-- *Prompt tokens:* 2,711
-- *Generation tokens:* 19
-- *Total tokens:* 2,730
-- *Prompt throughput (raw):* 3,077 tok/s
-- *Generation throughput (raw):* 103 tok/s
-- *Peak memory (GB):* 6.8
+- *Model load time:* 0.86s
+- *Generation time:* 1.42s
+- *Total time:* 3.07s
+- *Prompt preparation time:* 0.628
+- *First-token latency:* 0.67
+- *Cleanup time:* 0.147
+- *Prompt tokens:* 2,197
+- *Generation tokens:* 16
+- *Total tokens:* 2,213
+- *Prompt throughput (raw):* 3,281 tok/s
+- *Generation throughput (raw):* 109 tok/s
+- *Peak memory (GB):* 6.7
 - *Active memory (GB):* 5.7
-- *Cache memory (GB):* 0.43
+- *Cache memory (GB):* 0.35
 - *Model-load active memory (GB):* 5.69
 - *Post-cleanup active memory (GB):* 0.0129
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1595
+- *Rendered prompt characters:* 1585
 - *Image placeholders:* 1
 - *Processor:* transformers_modules._9c056d48b1e611dc586139a5deb927ae363cfe6f.0e62407644efd7c3.processing_llmjpvl.LLMjpVLProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -3397,136 +3175,14 @@ Keywords: Night, Mooring, Portsmouth, Victoria of Wight, Dock, Docking, Ferry, G
 *Readable output:*
 
 <pre class="model-output-readable">
-&lt;|channel|&gt; analysis&lt;|message|&gt; The image shows a large white ship docked at a night time port.
+&lt;|channel|&gt; analysis&lt;|message|&gt; The image shows a street with cars driving under Christmas lights.
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-<|channel|> analysis<|message|> The image shows a large white ship docked at a night time port.
-```
-
-</details>
-
-</details>
-
----
-
-<a id="model-mlx-community-minicpm-o-45-4bit"></a>
-
-### mlx-community/MiniCPM-o-4_5-4bit
-
-<details>
-<summary>Complete evidence: mlx-community/MiniCPM-o-4_5-4bit</summary>
-
-- *Execution:* completed
-- *Mechanical checks:* major concerns
-- *Assessment:* General checks + metadata fields and duplicate keywords;
-  length limits and factual accuracy not assessed
-- *Maintainer status:* observation needs reproduction
-- *Observations:* Response appears cut off at the token limit; Internal
-  reasoning block appears incomplete
-- *Arch supported by installed mlx-vlm:* yes (model_type minicpmo)
-- *Model load time:* 1.12s
-- *Generation time:* 10.75s
-- *Total time:* 12.54s
-- *Prompt preparation time:* 0.543
-- *First-token latency:* 0.202
-- *Cleanup time:* 0.106
-- *Prompt tokens:* 392
-- *Generation tokens:* 1,000
-- *Total tokens:* 1,392
-- *Prompt throughput (raw):* 1,944 tok/s
-- *Generation throughput (raw):* 99.7 tok/s
-- *Peak memory (GB):* 7.0
-- *Active memory (GB):* 6.1
-- *Cache memory (GB):* 0.23
-- *Model-load active memory (GB):* 6.15
-- *Post-cleanup active memory (GB):* 0.0049
-- *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* max_tokens
-- *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1372
-- *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.minicpmo.processing_minicpmo.MiniCPMOProcessor
-- *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
-- *Requested model revision:* not requested
-- *Resolved model revision:* 592c09d85e7bffbc8f8e45a417aa8e9a96119814
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--MiniCPM-o-4_5-4bit/snapshots/592c09d85e7bffbc8f8e45a417aa8e9a96119814
-- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.6, "top_k": 20, "top_p": 0.95}
-- *EOS token:* <\|im_end\|>
-
-*Readable output:*
-
-<pre class="model-output-readable">
-&lt;think&gt;
-User is asking to create British-English catalogue metadata from an image and some context. The goal is to follow a specific format with a title, description, and keywords.
-
-First, I need to look at the image. It shows a large ferry, the Victoria of Wight, docked at night. The ferry is illuminated, with lights on both the vessel and the dock. There's a reflection in the water. The setting is a port, likely Portsmouth, as per the context. The ferry is moored, and there are structures around it, like gangways or terminal buildings.
-
-Now, the context provides capture date/time (2026-11-28 18:06:38 UTC+01:00) and GPS coordinates (50.794167°N, 1.106944°W). The descriptive hint mentions it's the Wightlink hybrid-energy ferry moored at Portsmouth at night, illuminated.
-
-For the title, it should be concise, 5-10 words. Maybe something like "Victoria of Wight Ferry Moored at Night in Portsmouth."
-
-The description should be factual, combining context and visible details. The ferry is the main subject, docked at night, illuminated, with water reflections. Mention the Wightlink, hybrid-energy, but only if visible or implied. Since the context says it's hybrid-energy, but does the image show that? The image might not explicitly state it, but the context is authoritative, so I can include it if it's part of the supplied context. Wait, the instructions say: "Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible." So I shouldn't say "as seen in the image" for those, but other details like the ferry's name and appearance should be based on visible evidence.
-
-Looking at the image: the ferry is clearly the Victoria of Wight, as written on its side. It's docked, night scene, lights on, water reflection. So the description should state that the Victoria of Wight is moored at the terminal, illuminated at night, with reflections.
-
-Keywords should be 10-18 unique, comma-separated. From the hints and image: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections.
-
-Wait, the keyword hints include those. Also, "Wightlink" is mentioned in the context and might be visible? The ferry name is Victoria of Wight, and Wightlink is the operator. The context says "Wightlink hybrid-energy car and passenger ferry", so maybe include Wightlink as a keyword if it's relevant. But does the image show Wightlink? The side of the ferry has "WIGHTLINK" written, so yes. So that's visible.
-
-Also, "hybrid-energy" is in the context, but is it visible? Probably not, but since the context is authoritative, maybe include it as a keyword if it's part of the supplied context. Wait, the instruction says: "descriptive hints may be incomplete or wrong; retain details supported by the image, correct conflicts, and add important visible details. Omit uncertain details." So if the hybrid-energy is part of the context, but not visible, maybe not include it as a keyword unless the image supports it. But the context says it's hybrid-energy, and the descriptive hint mentions it. However, the user's instruction is to use image evidence when hints conflict. Since the image might not show the hybrid aspect, perhaps omit that unless visible. But the ferry's name and operator are visible.
-
-So compiling:
-
-Title: Victoria of Wight Ferry Moored at Night in Portsmouth
-
-Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth's terminal at night, brightly lit with reflections shimmering on the water's surface.
-
-Keywords: Ferry, Dock, Mooring, Night, Portsmouth, Victoria of Wight, Water Reflections, Harbor, Docking, Ship, Wightlink, Illuminated, Terminal, Nighttime, Seascape, Transportation, Vessel, Gangway
-
-Wait, let me count: that's 17, which is within 10-18. Also, check for uniqueness. All seem distinct based on the image and context.
-
-Make sure not to include anything not visible or not in context. For example, "hybrid-energy" isn't visible, so omit unless the image has a sign or something. Since the context says it's hybrid-energy, but the instruction says to rely on image evidence when hints conflict, and since it's not visible, I should omit it from keywords unless the image shows it. The image might
-</pre>
-
-<details>
-<summary>Exact raw output</summary>
-
-```text
-<think>
-User is asking to create British-English catalogue metadata from an image and some context. The goal is to follow a specific format with a title, description, and keywords.
-
-First, I need to look at the image. It shows a large ferry, the Victoria of Wight, docked at night. The ferry is illuminated, with lights on both the vessel and the dock. There's a reflection in the water. The setting is a port, likely Portsmouth, as per the context. The ferry is moored, and there are structures around it, like gangways or terminal buildings.
-
-Now, the context provides capture date/time (2026-11-28 18:06:38 UTC+01:00) and GPS coordinates (50.794167°N, 1.106944°W). The descriptive hint mentions it's the Wightlink hybrid-energy ferry moored at Portsmouth at night, illuminated.
-
-For the title, it should be concise, 5-10 words. Maybe something like "Victoria of Wight Ferry Moored at Night in Portsmouth."
-
-The description should be factual, combining context and visible details. The ferry is the main subject, docked at night, illuminated, with water reflections. Mention the Wightlink, hybrid-energy, but only if visible or implied. Since the context says it's hybrid-energy, but does the image show that? The image might not explicitly state it, but the context is authoritative, so I can include it if it's part of the supplied context. Wait, the instructions say: "Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible." So I shouldn't say "as seen in the image" for those, but other details like the ferry's name and appearance should be based on visible evidence.
-
-Looking at the image: the ferry is clearly the Victoria of Wight, as written on its side. It's docked, night scene, lights on, water reflection. So the description should state that the Victoria of Wight is moored at the terminal, illuminated at night, with reflections.
-
-Keywords should be 10-18 unique, comma-separated. From the hints and image: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections.
-
-Wait, the keyword hints include those. Also, "Wightlink" is mentioned in the context and might be visible? The ferry name is Victoria of Wight, and Wightlink is the operator. The context says "Wightlink hybrid-energy car and passenger ferry", so maybe include Wightlink as a keyword if it's relevant. But does the image show Wightlink? The side of the ferry has "WIGHTLINK" written, so yes. So that's visible.
-
-Also, "hybrid-energy" is in the context, but is it visible? Probably not, but since the context is authoritative, maybe include it as a keyword if it's part of the supplied context. Wait, the instruction says: "descriptive hints may be incomplete or wrong; retain details supported by the image, correct conflicts, and add important visible details. Omit uncertain details." So if the hybrid-energy is part of the context, but not visible, maybe not include it as a keyword unless the image supports it. But the context says it's hybrid-energy, and the descriptive hint mentions it. However, the user's instruction is to use image evidence when hints conflict. Since the image might not show the hybrid aspect, perhaps omit that unless visible. But the ferry's name and operator are visible.
-
-So compiling:
-
-Title: Victoria of Wight Ferry Moored at Night in Portsmouth
-
-Description: The Wightlink ferry Victoria of Wight is docked at Portsmouth's terminal at night, brightly lit with reflections shimmering on the water's surface.
-
-Keywords: Ferry, Dock, Mooring, Night, Portsmouth, Victoria of Wight, Water Reflections, Harbor, Docking, Ship, Wightlink, Illuminated, Terminal, Nighttime, Seascape, Transportation, Vessel, Gangway
-
-Wait, let me count: that's 17, which is within 10-18. Also, check for uniqueness. All seem distinct based on the image and context.
-
-Make sure not to include anything not visible or not in context. For example, "hybrid-energy" isn't visible, so omit unless the image has a sign or something. Since the context says it's hybrid-energy, but the instruction says to rely on image evidence when hints conflict, and since it's not visible, I should omit it from keywords unless the image shows it. The image might
+<|channel|> analysis<|message|> The image shows a street with cars driving under Christmas lights.
 ```
 
 </details>
@@ -3550,17 +3206,17 @@ Make sure not to include anything not visible or not in context. For example, "h
 - *Observations:* Required labelled fields not detected: title, description,
   keywords
 - *Arch supported by installed mlx-vlm:* yes (model_type molmo_point)
-- *Model load time:* 1.38s
-- *Generation time:* 6.10s
-- *Total time:* 8.40s
-- *Prompt preparation time:* 0.801
-- *First-token latency:* 2.38
-- *Cleanup time:* 0.103
-- *Prompt tokens:* 3,131
-- *Generation tokens:* 87
-- *Total tokens:* 3,218
-- *Prompt throughput (raw):* 1,313 tok/s
-- *Generation throughput (raw):* 30.0 tok/s
+- *Model load time:* 1.33s
+- *Generation time:* 6.82s
+- *Total time:* 9.04s
+- *Prompt preparation time:* 0.77
+- *First-token latency:* 3.02
+- *Cleanup time:* 0.114
+- *Prompt tokens:* 3,122
+- *Generation tokens:* 91
+- *Total tokens:* 3,213
+- *Prompt throughput (raw):* 1,033 tok/s
+- *Generation throughput (raw):* 30.1 tok/s
 - *Peak memory (GB):* 13
 - *Active memory (GB):* 8.6
 - *Cache memory (GB):* 3.9
@@ -3569,7 +3225,7 @@ Make sure not to include anything not visible or not in context. For example, "h
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1374
+- *Rendered prompt characters:* 1364
 - *Image placeholders:* 1
 - *Processor:* mlx_vlm.models.molmo_point.processing_molmo_point.MolmoPointProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
@@ -3583,11 +3239,11 @@ Make sure not to include anything not visible or not in context. For example, "h
 *Readable output:*
 
 <pre class="model-output-readable">
-Victoria of Wight Ferry at Portsmouth Night Berth
+Beaconsfield High Street Christmas Lights at Dusk
 
-The Wightlink hybrid-energy ferry Victoria of Wight is docked at Portsmouth's nighttime terminal, its name clearly visible on the hull. The vessel is brightly lit against the dark sky, with reflections shimmering on the water's surface.
+A bustling Beaconsfield high street at dusk, adorned with festive Christmas lights and snowflake decorations. Vehicles drive through the illuminated shopping area, with pedestrians visible on the pavement.
 
-Boat, Dock, Ferry, Harbor, Night, Portsmouth, Ship, Victoria of Wight, Water Reflections, Wightlink
+Christmas lights, snowflakes, high street, Beaconsfield, Buckinghamshire, England, dusk, vehicles, SUVs, traffic, street scene, town centre, pavements, pedestrians, road signs, British town
 </pre>
 
 </details>
@@ -3608,18 +3264,19 @@ Boat, Dock, Ferry, Harbor, Night, Portsmouth, Ship, Victoria of Wight, Water Ref
 - *Maintainer status:* observation needs reproduction
 - *Observations:* Unrecognised model control tokens remain visible; Required
   labelled fields not detected: title, description; Response appears cut off
-  at the token limit; Conversation-role control tokens remain visible
+  at the token limit; Conversation-role control tokens remain visible;
+  Duplicate keywords: buckinghamshire
 - *Arch supported by installed mlx-vlm:* yes (model_type muse_glimmer)
-- *Model load time:* 2.70s
-- *Generation time:* 48.78s
-- *Total time:* 52.32s
-- *Prompt preparation time:* 0.703
-- *First-token latency:* 7.64
+- *Model load time:* 2.69s
+- *Generation time:* 47.34s
+- *Total time:* 50.82s
+- *Prompt preparation time:* 0.642
+- *First-token latency:* 6.27
 - *Cleanup time:* 0.121
-- *Prompt tokens:* 4,433
+- *Prompt tokens:* 4,401
 - *Generation tokens:* 1,000
-- *Total tokens:* 5,433
-- *Prompt throughput (raw):* 580 tok/s
+- *Total tokens:* 5,401
+- *Prompt throughput (raw):* 701 tok/s
 - *Generation throughput (raw):* 24.7 tok/s
 - *Peak memory (GB):* 25
 - *Active memory (GB):* 24
@@ -3629,7 +3286,7 @@ Boat, Dock, Ferry, Harbor, Night, Portsmouth, Ship, Victoria of Wight, Water Ref
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* max_tokens
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1574
+- *Rendered prompt characters:* 1564
 - *Processor:* mlx_vlm.models.muse_glimmer.processing_muse_glimmer.MuseGlimmerProcessor
 - *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
 - *Requested model revision:* not requested
@@ -3647,12 +3304,12 @@ Boat, Dock, Ferry, Harbor, Night, Portsmouth, Ship, Victoria of Wight, Water Ref
 Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by the image, correct conflicts, and add important visible details. Prefer image evidence when a hint conflicts, and omit uncertain details.
 
 Context: Authoritative context:
-- Capture date/time: 2026-11-28 18:06:38 UTC+01:00
-- GPS: 50.794167°N, 1.106944°W
+- Capture date/time: 2026-12-05 17:11:56 UTC+01:00
+- GPS: 51.613861°N, 0.640621°W
 
 Descriptive hints:
-- Description hint: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
-- Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+- Description hint: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+- Keyword hints: Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene, Town, Town Centre, Traffic, Traffic Light, United Kingdom, architecture, british town
 
 Write:
 - a concrete 5-10-word title;
@@ -3664,33 +3321,47 @@ Title:
 Description:
 Keywords:
 
-Need British English.
+We need title 5-10 words. Concrete.
 
-Title: 5-10 words. Concrete. Maybe "Victoria of Wight Ferry Moored at Portsmouth at Night". That's 8 words? Victoria(1) of(2) Wight(3) Ferry(4) Moored(5) at(6) Portsmouth(7) at(8) Night(9). OK.
+Image shows high street at dusk with Christmas lights and snowflake decorations. Cars driving. Shops on both sides. Street in Beaconsfield? GPS 51.613861°N, 0.640621°W. Let's check: Beaconsfield is around 51.613... 0.64... Yes. So location is Beaconsfield, Buckinghamshire, England. Time 2026-12-05 17:11:56 UTC+01:00. That's 16:11 UTC? Actually UTC+1. So dusk.
 
-Description: 1-2 sentences factual description combining relevant context with main visible subject, setting, action, lighting, distinctive details.
+Descriptive hint says vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England. That's consistent.
 
-We have capture date/time: 2026-11-28 18:06:38 UTC+01:00. GPS: 50.794167°N, 1.106944°W. Should not claim they are visible. So we can say captured on... or mention? Probably incorporate date/time as authoritative fact. "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored..." The hint says hybrid-energy car and passenger ferry. Image shows WIGHTLINK logo, VICTORIA OF WIGHT PORTSMOUTH. Yes. Moored at terminal berth in Portsmouth at night, brightly illuminated. Visible details: dockside lights, interior fixtures lit, gangway (?) there is a gangway structure, mooring posts, water reflections, another vessel WD 47 on left, building on right, street lamp. Also "HYBRID ENERGY" visible on hull. Distinctive details: illuminated windows, lifeboat on deck, tall mast.
+We need description 1-2 sentences factual description combining relevant context with main visible subject, setting, action, lighting, distinctive details.
 
-We must prefer image evidence when hint conflicts. Hint says brightly illuminated by dockside lights and interior fixtures. True.
+Don't claim capture date/time and GPS are visible. So we can say captured on 2026-12-05... maybe mention? It says treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. So we can include in description? It says combining relevant context with main visible subject... The context includes date/time and GPS. Possibly mention location. Probably okay to say in Beaconsfield... The GPS is authoritative. Might not need to mention exact coordinates. Could mention location.
 
-Make description 1-2 sentences.
+Probably description: At dusk on 5 December 2026, a busy high street in Beaconsfield, Buckinghamshire, England is strung with warm fairy lights and illuminated snowflake decorations, with vehicles with headlights on moving along the road past lit shopfronts. Or similar.
 
-Maybe: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at a Portsmouth terminal berth at night on 28 November 2026, its white superstructure and illuminated passenger decks lit by dockside lighting and interior lights with reflections on the water. The ferry is alongside a pier with mooring posts and a passenger gangway, with a smaller vessel moored nearby and waterfront buildings in the background.
+Make sure not claim date/time visible. So say "Captured on..." or "On 2026-12-05..." That's okay as metadata.
 
-That's two sentences. Could include GPS? Might be too much. Could mention location coordinates? Probably not necessary but could be part of description? The instruction: combining relevant context with main visible subject, setting, action, lighting, and distinctive details. Relevant context includes capture date/time and GPS. Maybe include date. GPS maybe not needed in description but can be implied by Portsmouth. Might be okay to omit GPS from description, but it's authoritative fact. Might be okay to just use date. Might include location. Probably safe to mention captured at Portsmouth, which matches GPS.
+Keywords: 10-18 unique comma-separated.
 
-Better to keep one sentence? 1-2 sentences.
+Include: Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, street scene, traffic, cars, SUV, headlights, shops, pavement, pedestrians, traffic light, road sign, dusk, evening, town centre.
 
-Keywords: 10-18 unique comma-separated keywords covering relevant context and visible details.
+Need 10-18 unique.
 
-Keyword hints list: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+Let's produce title: 5-10 words. Eg "High Street at Dusk with Christmas Lights Beaconsfield". That's 7 words? High(1) Street(2) at(3) Dusk(4) with(5) Christmas(6) Lights(7) Beaconsfield(8). Good.
 
-We need 10-18 unique. Use some. Also add hybrid ferry? maybe Hybrid energy. Add illuminated windows? Add dockside lights? Add water reflections etc.
+Maybe "Vehicles on Illuminated High Street at Dusk Beaconsfield". Count.
 
-Let's create keywords: Wightlink, Victoria of Wight, ferry, Portsmouth, dock, mooring, night, nightscape, harbour, vessel, ship, water reflections, gangway, mooring posts, hybrid ferry
+Let's craft final output exactly sections.
 
-That's 14. Ensure comma
+Title:
+Description:
+Keywords:
+
+Ensure no extra text.
+
+Let's produce.
+
+Title: Evening High Street Traffic Under Christmas Lights Beaconsfield
+
+Count words: Evening(1) High(2) Street(3) Traffic(4) Under(5) Christmas(6) Lights(7) Beaconsfield(8). Good.
+
+Description: One to two sentences. Let's do one sentence.
+
+Captured on 2026-12-05 at 17:11:56 UTC+01:00 at GPS 51.613861°N, 0.640621°W, the scene shows a busy high street in Beaconsfield, Buckinghamshire, England at dusk with vehicles with headlights on driving beneath warm festive fairy lights and illuminated snowflake decorations strung between buildings, with lit shopfronts,
 </pre>
 
 <details>
@@ -3702,12 +3373,12 @@ That's 14. Ensure comma
 Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by the image, correct conflicts, and add important visible details. Prefer image evidence when a hint conflicts, and omit uncertain details.
 
 Context: Authoritative context:
-- Capture date/time: 2026-11-28 18:06:38 UTC+01:00
-- GPS: 50.794167°N, 1.106944°W
+- Capture date/time: 2026-12-05 17:11:56 UTC+01:00
+- GPS: 51.613861°N, 0.640621°W
 
 Descriptive hints:
-- Description hint: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at the terminal berth in Portsmouth at night, brightly illuminated by dockside lights and interior fixtures.
-- Keyword hints: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+- Description hint: Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+- Keyword hints: Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene, Town, Town Centre, Traffic, Traffic Light, United Kingdom, architecture, british town
 
 Write:
 - a concrete 5-10-word title;
@@ -3719,33 +3390,47 @@ Title:
 Description:
 Keywords:
 
-Need British English.
+We need title 5-10 words. Concrete.
 
-Title: 5-10 words. Concrete. Maybe "Victoria of Wight Ferry Moored at Portsmouth at Night". That's 8 words? Victoria(1) of(2) Wight(3) Ferry(4) Moored(5) at(6) Portsmouth(7) at(8) Night(9). OK.
+Image shows high street at dusk with Christmas lights and snowflake decorations. Cars driving. Shops on both sides. Street in Beaconsfield? GPS 51.613861°N, 0.640621°W. Let's check: Beaconsfield is around 51.613... 0.64... Yes. So location is Beaconsfield, Buckinghamshire, England. Time 2026-12-05 17:11:56 UTC+01:00. That's 16:11 UTC? Actually UTC+1. So dusk.
 
-Description: 1-2 sentences factual description combining relevant context with main visible subject, setting, action, lighting, distinctive details.
+Descriptive hint says vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England. That's consistent.
 
-We have capture date/time: 2026-11-28 18:06:38 UTC+01:00. GPS: 50.794167°N, 1.106944°W. Should not claim they are visible. So we can say captured on... or mention? Probably incorporate date/time as authoritative fact. "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored..." The hint says hybrid-energy car and passenger ferry. Image shows WIGHTLINK logo, VICTORIA OF WIGHT PORTSMOUTH. Yes. Moored at terminal berth in Portsmouth at night, brightly illuminated. Visible details: dockside lights, interior fixtures lit, gangway (?) there is a gangway structure, mooring posts, water reflections, another vessel WD 47 on left, building on right, street lamp. Also "HYBRID ENERGY" visible on hull. Distinctive details: illuminated windows, lifeboat on deck, tall mast.
+We need description 1-2 sentences factual description combining relevant context with main visible subject, setting, action, lighting, distinctive details.
 
-We must prefer image evidence when hint conflicts. Hint says brightly illuminated by dockside lights and interior fixtures. True.
+Don't claim capture date/time and GPS are visible. So we can say captured on 2026-12-05... maybe mention? It says treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. So we can include in description? It says combining relevant context with main visible subject... The context includes date/time and GPS. Possibly mention location. Probably okay to say in Beaconsfield... The GPS is authoritative. Might not need to mention exact coordinates. Could mention location.
 
-Make description 1-2 sentences.
+Probably description: At dusk on 5 December 2026, a busy high street in Beaconsfield, Buckinghamshire, England is strung with warm fairy lights and illuminated snowflake decorations, with vehicles with headlights on moving along the road past lit shopfronts. Or similar.
 
-Maybe: The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored at a Portsmouth terminal berth at night on 28 November 2026, its white superstructure and illuminated passenger decks lit by dockside lighting and interior lights with reflections on the water. The ferry is alongside a pier with mooring posts and a passenger gangway, with a smaller vessel moored nearby and waterfront buildings in the background.
+Make sure not claim date/time visible. So say "Captured on..." or "On 2026-12-05..." That's okay as metadata.
 
-That's two sentences. Could include GPS? Might be too much. Could mention location coordinates? Probably not necessary but could be part of description? The instruction: combining relevant context with main visible subject, setting, action, lighting, and distinctive details. Relevant context includes capture date/time and GPS. Maybe include date. GPS maybe not needed in description but can be implied by Portsmouth. Might be okay to omit GPS from description, but it's authoritative fact. Might be okay to just use date. Might include location. Probably safe to mention captured at Portsmouth, which matches GPS.
+Keywords: 10-18 unique comma-separated.
 
-Better to keep one sentence? 1-2 sentences.
+Include: Beaconsfield, Buckinghamshire, England, United Kingdom, high street, Christmas lights, snowflake decorations, street scene, traffic, cars, SUV, headlights, shops, pavement, pedestrians, traffic light, road sign, dusk, evening, town centre.
 
-Keywords: 10-18 unique comma-separated keywords covering relevant context and visible details.
+Need 10-18 unique.
 
-Keyword hints list: Boat, Dock, Docking, Ferry, Gangway, Harbor, Mooring, Mooring Post, Night, Nightscape, Port, Portsmouth, Seascape, Ship, Transportation, Vessel, Victoria of Wight, Water Reflections, Water Transport, Wightlink
+Let's produce title: 5-10 words. Eg "High Street at Dusk with Christmas Lights Beaconsfield". That's 7 words? High(1) Street(2) at(3) Dusk(4) with(5) Christmas(6) Lights(7) Beaconsfield(8). Good.
 
-We need 10-18 unique. Use some. Also add hybrid ferry? maybe Hybrid energy. Add illuminated windows? Add dockside lights? Add water reflections etc.
+Maybe "Vehicles on Illuminated High Street at Dusk Beaconsfield". Count.
 
-Let's create keywords: Wightlink, Victoria of Wight, ferry, Portsmouth, dock, mooring, night, nightscape, harbour, vessel, ship, water reflections, gangway, mooring posts, hybrid ferry
+Let's craft final output exactly sections.
 
-That's 14. Ensure comma
+Title:
+Description:
+Keywords:
+
+Ensure no extra text.
+
+Let's produce.
+
+Title: Evening High Street Traffic Under Christmas Lights Beaconsfield
+
+Count words: Evening(1) High(2) Street(3) Traffic(4) Under(5) Christmas(6) Lights(7) Beaconsfield(8). Good.
+
+Description: One to two sentences. Let's do one sentence.
+
+Captured on 2026-12-05 at 17:11:56 UTC+01:00 at GPS 51.613861°N, 0.640621°W, the scene shows a busy high street in Beaconsfield, Buckinghamshire, England at dusk with vehicles with headlights on driving beneath warm festive fairy lights and illuminated snowflake decorations strung between buildings, with lit shopfronts,
 ```
 
 </details>
@@ -3766,21 +3451,20 @@ That's 14. Ensure comma
 - *Assessment:* General checks + metadata fields and duplicate keywords;
   length limits and factual accuracy not assessed
 - *Maintainer status:* none
-- *Observations:* Required labelled fields not detected: title, description,
-  keywords
+- *Observations:* Required labelled fields not detected: keywords
 - *Arch supported by installed mlx-vlm:* yes (model_type llava-qwen2 via
   llava_bunny)
 - *Model load time:* 0.51s
-- *Generation time:* 0.71s
-- *Total time:* 1.95s
-- *Prompt preparation time:* 0.626
-- *First-token latency:* 0.0804
-- *Cleanup time:* 0.102
-- *Prompt tokens:* 335
-- *Generation tokens:* 8
-- *Total tokens:* 343
-- *Prompt throughput (raw):* 4,166 tok/s
-- *Generation throughput (raw):* 506 tok/s
+- *Generation time:* 1.12s
+- *Total time:* 2.31s
+- *Prompt preparation time:* 0.576
+- *First-token latency:* 0.256
+- *Cleanup time:* 0.0974
+- *Prompt tokens:* 326
+- *Generation tokens:* 137
+- *Total tokens:* 463
+- *Prompt throughput (raw):* 1,275 tok/s
+- *Generation throughput (raw):* 430 tok/s
 - *Peak memory (GB):* 1.8
 - *Active memory (GB):* 0.61
 - *Cache memory (GB):* 0.29
@@ -3789,7 +3473,7 @@ That's 14. Ensure comma
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1422
+- *Rendered prompt characters:* 1412
 - *Image placeholders:* 1
 - *Processor:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
 - *Tokenizer:* transformers.models.qwen2.tokenization_qwen2.Qwen2Tokenizer
@@ -3803,67 +3487,123 @@ That's 14. Ensure comma
 *Readable output:*
 
 <pre class="model-output-readable">
-"Viking Maritime Nighttime"
+Title: "Christmas Lights and Snowflake Decorations on a High Street in Beaconsfield, Buckinghamshire, England"
+Description: A detailed view of a Christmas street scene, featuring vehicles illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, England. The image captures the essence of the holiday season, with the Christmas lights and snowflake decorations adding a festive touch to the scene. The setting is a high street, and the image is taken at dusk, with the street scene illuminated by the artificial lights. The image is a representation of the holiday season in Beaconsfield, with the Christmas lights and snowflake decorations being the focal point.
 </pre>
 
 </details>
 
 ---
 
-<a id="model-mlx-community-smolvlm2-22b-instruct-mlx"></a>
+<a id="model-sahilchachra-lensvlm-9b-mxfp4"></a>
 
-### mlx-community/SmolVLM2-2.2B-Instruct-mlx
+### sahilchachra/LensVLM-9B-MXFP4
 
 <details>
-<summary>Complete evidence: mlx-community/SmolVLM2-2.2B-Instruct-mlx</summary>
+<summary>Complete evidence: sahilchachra/LensVLM-9B-MXFP4</summary>
 
 - *Execution:* completed
 - *Mechanical checks:* major concerns
 - *Assessment:* General checks + metadata fields and duplicate keywords;
   length limits and factual accuracy not assessed
 - *Maintainer status:* observation needs reproduction
-- *Observations:* Response repeats the same text; Generation was stopped early
-  after sustained repeated output; Duplicate keywords: ferry, dock, ship,
-  harbor, mooring, mooring post, harbor scene, nighttime, water reflection,
-  water transport, transportation, vessel
-- *Arch supported by installed mlx-vlm:* yes (model_type smolvlm)
-- *Model load time:* 0.69s
-- *Generation time:* 2.92s
-- *Total time:* 4.61s
-- *Prompt preparation time:* 0.888
-- *First-token latency:* 0.396
-- *Cleanup time:* 0.0989
-- *Prompt tokens:* 1,433
-- *Generation tokens:* 200
-- *Total tokens:* 1,633
-- *Prompt throughput (raw):* 3,620 tok/s
-- *Generation throughput (raw):* 117 tok/s
-- *Peak memory (GB):* 5.6
-- *Active memory (GB):* 4.5
-- *Cache memory (GB):* 0.72
-- *Model-load active memory (GB):* 4.5
-- *Post-cleanup active memory (GB):* 0.0102
+- *Observations:* Response repeats the same text; Duplicate keywords: adobe
+  stock, any vision, car, cars, driving, england, headlights, high street,
+  pavement, pedestrian, road sign, suv, street scene, town, town centre,
+  traffic, traffic light, united kingdom, think, buckinghamshire; Repeats the
+  prompt's hint text: description
+- *Arch supported by installed mlx-vlm:* yes (model_type qwen3_5)
+- *Model load time:* 1.25s
+- *Generation time:* 4.70s
+- *Total time:* 7.17s
+- *Prompt preparation time:* 1.1
+- *First-token latency:* 0.862
+- *Cleanup time:* 0.107
+- *Prompt tokens:* 1,869
+- *Generation tokens:* 328
+- *Total tokens:* 2,197
+- *Prompt throughput (raw):* 2,168 tok/s
+- *Generation throughput (raw):* 100 tok/s
+- *Peak memory (GB):* 7.4
+- *Active memory (GB):* 5.7
+- *Cache memory (GB):* 0.21
+- *Model-load active memory (GB):* 5.69
+- *Post-cleanup active memory (GB):* 0.0158
 - *Post-cleanup cache memory (GB):* 0.0
-- *Stop reason:* repetition_abort
+- *Stop reason:* completed
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1368
-- *Image placeholders:* 1
-- *Processor:* mlx_vlm.models.smolvlm.processing_smolvlm.SmolVLMProcessor
-- *Tokenizer:* transformers.tokenization_utils_tokenizers.TokenizersBackend
+- *Rendered prompt characters:* 1406
+- *Processor:* mlx_vlm.models.qwen3_vl.processing_qwen3_vl.Qwen3VLProcessor
+- *Tokenizer:* transformers.models.qwen3_5.tokenization_qwen3_5.Qwen3_5Tokenizer
 - *Requested model revision:* not requested
-- *Resolved model revision:* 844516024a1c4400d34489b89ee067d794e432ed
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--mlx-community--SmolVLM2-2.2B-Instruct-mlx/snapshots/844516024a1c4400d34489b89ee067d794e432ed
-- *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
-  "seed": 0, "temperature": 0.0, "top_k": 0, "top_p": 1.0}
-- *EOS token:* <end_of_utterance>
+- *Resolved model revision:* 23ae80ae9a7d0b8ce975f5a409ba6f017699af6c
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--sahilchachra--LensVLM-9B-MXFP4/snapshots/23ae80ae9a7d0b8ce975f5a409ba6f017699af6c
+- *Generation settings:* {"enable_thinking": true, "max_tokens": 1000,
+  "prefill_step_size": 2048, "seed": 0, "temperature": 0.0, "thinking_budget":
+  800, "thinking_end_token": "&lt;/think&gt;", "thinking_start_token":
+  "&lt;think&gt;", "top_k": 0, "top_p": 1.0}
+- *EOS token:* <\|im_end\|>
+
+#### Final answer
+
+```text
+Title:
+High Street Illuminated with Christmas Lights and Snowflake Decorations Suspended Across the Road at Dusk in Beaconsfield, Buckinghamshire, England
+
+Description:
+Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+
+Keywords:
+Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene, Town, Town Centre, Traffic, Traffic Light, United Kingdom
+</think>
+</think>
+High Street Illuminated with Christmas Lights and Snowflake Decorations Suspended Across the Road at Dusk in Beaconsfield, Buckinghamshire, England
+Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene, Town, Town Centre, Traffic, Traffic Light, United Kingdom
+```
 
 *Readable output:*
 
 <pre class="model-output-readable">
- Title: Wightlink Victoria of Wight
-Description: A large ferry is docked at night in Portsmouth.
-Keywords: Wightlink, Victoria of Wight, ferry, dock, night, water, ship, harbor, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring, mooring post, harbor scene, nighttime, water reflection, water transport, ship, transportation, vessel, ferry, harbor, dock, mooring,
+The image depicts a high street scene at dusk, illuminated by extensive Christmas lights and snowflake decorations suspended across the road. Vehicles are visible driving along the street, with headlights on, suggesting evening traffic in a town setting. The descriptive hint mentions Beaconsfield, Buckinghamshire, which aligns with the UK location implied by the architecture and vehicle licenses. I will craft a title and description that capture the essence of the illuminated high street and the specific holiday decorations.
+&lt;/think&gt;
+Title:
+High Street Illuminated with Christmas Lights and Snowflake Decorations Suspended Across the Road at Dusk in Beaconsfield, Buckinghamshire, England
+
+Description:
+Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+
+Keywords:
+Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene, Town, Town Centre, Traffic, Traffic Light, United Kingdom
+&lt;/think&gt;
+&lt;/think&gt;
+High Street Illuminated with Christmas Lights and Snowflake Decorations Suspended Across the Road at Dusk in Beaconsfield, Buckinghamshire, England
+Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene, Town, Town Centre, Traffic, Traffic Light, United Kingdom
 </pre>
+
+<details>
+<summary>Exact raw output</summary>
+
+```text
+The image depicts a high street scene at dusk, illuminated by extensive Christmas lights and snowflake decorations suspended across the road. Vehicles are visible driving along the street, with headlights on, suggesting evening traffic in a town setting. The descriptive hint mentions Beaconsfield, Buckinghamshire, which aligns with the UK location implied by the architecture and vehicle licenses. I will craft a title and description that capture the essence of the illuminated high street and the specific holiday decorations.
+</think>
+Title:
+High Street Illuminated with Christmas Lights and Snowflake Decorations Suspended Across the Road at Dusk in Beaconsfield, Buckinghamshire, England
+
+Description:
+Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+
+Keywords:
+Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene, Town, Town Centre, Traffic, Traffic Light, United Kingdom
+</think>
+</think>
+High Street Illuminated with Christmas Lights and Snowflake Decorations Suspended Across the Road at Dusk in Beaconsfield, Buckinghamshire, England
+Vehicles drive along a high street illuminated with Christmas lights and snowflake decorations suspended across the road at dusk in Beaconsfield, Buckinghamshire, England.
+Adobe Stock, Any Vision, Car, Cars, Driving, England, Headlights, High Street, Pavement, Pedestrian, Road Sign, SUV, Street Scene, Town, Town Centre, Traffic, Traffic Light, United Kingdom
+```
+
+</details>
 
 </details>
 
@@ -3882,35 +3622,35 @@ Keywords: Wightlink, Victoria of Wight, ferry, dock, night, water, ship, harbor,
   length limits and factual accuracy not assessed
 - *Maintainer status:* observation needs reproduction
 - *Observations:* Unrecognised model control tokens remain visible; Required
-  labelled fields not detected: title, description, keywords; Response appears
-  cut off at the token limit; Conversation-role control tokens remain visible
+  labelled fields not detected: keywords; Response appears cut off at the
+  token limit; Conversation-role control tokens remain visible
 - *Arch supported by installed mlx-vlm:* yes (model_type inkling2_loop via
   inkling2)
-- *Model load time:* 2.76s
-- *Generation time:* 114.76s
-- *Total time:* 118.82s
-- *Prompt preparation time:* 1.16
-- *First-token latency:* 82.2
-- *Cleanup time:* 0.123
-- *Prompt tokens:* 35,605
+- *Model load time:* 2.27s
+- *Generation time:* 156.72s
+- *Total time:* 160.39s
+- *Prompt preparation time:* 1.26
+- *First-token latency:* 125
+- *Cleanup time:* 0.121
+- *Prompt tokens:* 42,092
 - *Generation tokens:* 1,000
-- *Total tokens:* 36,605
-- *Prompt throughput (raw):* 433 tok/s
-- *Generation throughput (raw):* 31.8 tok/s
-- *Peak memory (GB):* 35
+- *Total tokens:* 43,092
+- *Prompt throughput (raw):* 336 tok/s
+- *Generation throughput (raw):* 33.2 tok/s
+- *Peak memory (GB):* 37
 - *Active memory (GB):* 21
-- *Cache memory (GB):* 2.1
+- *Cache memory (GB):* 2.4
 - *Model-load active memory (GB):* 19.5
 - *Post-cleanup active memory (GB):* 0.0166
 - *Post-cleanup cache memory (GB):* 0.0
 - *Stop reason:* max_tokens
 - *Requested maximum tokens:* 1000
-- *Rendered prompt characters:* 1502
+- *Rendered prompt characters:* 1492
 - *Processor:* mlx_vlm.models.inkling2.processing_inkling2.Inkling2Processor
 - *Tokenizer:* mlx_vlm.models.inkling2.processing_inkling2._Inkling2Tokenizer
 - *Requested model revision:* not requested
-- *Resolved model revision:* c9d028302cd0f035fdf8e7e91f089a4ce94d2195
-- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--thinkingmachines--Inkling-2-Mini/snapshots/c9d028302cd0f035fdf8e7e91f089a4ce94d2195
+- *Resolved model revision:* fcd43a4241eb71e9f56f5f4d4bb125438cc613d9
+- *Resolved snapshot path:* ~/.cache/huggingface/hub/models--thinkingmachines--Inkling-2-Mini/snapshots/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9
 - *Generation settings:* {"max_tokens": 1000, "prefill_step_size": 2048,
   "seed": 0, "temperature": 1.0, "top_k": 0, "top_p": 1.0}
 - *EOS token:* <\|content_model_end_sampling\|>
@@ -3918,38 +3658,50 @@ Keywords: Wightlink, Victoria of Wight, ferry, dock, night, water, ship, harbor,
 *Readable output:*
 
 <pre class="model-output-readable">
-&lt;|message_model|&gt;&lt;|content_thinking|&gt;The user wants British-English catalogue metadata from the image and context. Need produce exact three sections.
+&lt;|message_model|&gt;&lt;|content_thinking|&gt;The user wants British-English catalogue metadata from the image and context. Need produce exact three sections. Need inspect image. We can reason here.
 
-Need analyze image content carefully. Image shows large modern passenger/car ferry moored alongside dock at night. Night port, illuminated. Visible text on hull: "VIC... ?" Actually image includes mirrored/duplicated? Let's inspect visually.
+Image shows urban high street at dusk/night, chain/snowflake lights strung across road, brick shopping parade, shops with illuminated signs (Savills, Cheltenham, WHISTLES? Spencer? etc), cars/SUVs on road, pedestrians, cyclists, traffic signs and traffic lights, lamp posts. The context says Beaconsfield, Buckinghamshire, England; capture date/time 2026-12-05 17:11:56 UTC+01:00; GPS 51.613861 N, 0.640621 W. Need not claim visible capture date/time/GPS. Title 5-10 words concrete. Description 1-2 sentences factual combining relevant context with main visible subject, setting, action, lighting, distinctive details. British spelling. Keywords 10-18 unique comma-separated.
 
-Image: night scene, large ferry docked, with white/grey hull, multiple decks with lit windows/balconies, orange/wood slatted superstructure, glass accommodation. On right side hull text "VICTORIA OF WIGHT" and "PORTSMOUTH". Dock/pier with mooring posts, gangways/jet-ski? There is a small boat lower-left with yellow fenders, left edge. Water with reflections. Helicopter? top left? Let's focus.
+Need ensure not overclaim exact town? It says context authoritative, description hint says Beaconsfield Buckinghamshire England. GPS 51.61386, -0.64062 likely Beaconsfield. We can include British town/high street. Mention dusk, Christmas lights, snowflakes across road. Avoid claiming capture date/time visible. The description can mention "at dusk" not date. Could mention "on a high street in Beaconsfield, Buckinghamshire, England" as context. British English: illuminated, decorations, pedestrians, tyres? no.
 
-The image appears to have a mirror effect / glass reflection overlay with a vertical pole on right, maybe shot through a glass façade. There is bright lamp glare upper right. Text may be mirrored/doubled. But authoritative context says Victoria of Wight moored at terminal berth in Portsmouth at night. Keyword hints include British keywords. Need generate metadata.
+Title: "Christmas-lit high street traffic at dusk in Beaconsfield" count Christmas-lit(1) high2 street3 traffic4 at5 dusk6 in7 Beaconsfield8 = 8 words. Good. British English? Christmas lit maybe hyphenated okay.
 
-Need title 5-10 words concrete British English. Something like "Victoria of Wight ferry moored at Portsmouth terminal at night". Count: Victoria(1) of2 Wight3 ferry4 moored5 at6 Portsmouth7 terminal8 at9 night10. Good.
+Description: "Cars and SUVs queue and pass along a pedestrianised high street at dusk, beneath strings of warm fairy lights and illuminated snowflake and foil-foil? Actually decorations: warm-white/gold bokeh? White snowflakes and gold foil ribbon/serpentine ornaments suspended across the road." Need be factual: image has strings of golden lights and white snowflakes across road, some foil-style gold shaped decorations. Brick shopfronts with illuminated signs, pavement pedestrians and cyclists, traffic lights and road signs. Capture date/time/GPS not visible. Mention Beaconsfield, Buckinghamshire? Yes context.
 
-Description 1-2 sentences factual. Combine context with main visible subject, setting, action, lighting, distinctive details. Need not claim capture date/time or GPS visible. Could say: "The Wightlink hybrid-energy passenger ferry Victoria of Wight is moored alongside the Portsmouth terminal berth at night, lit by warm cabin and dockside lights, with illuminated decks, slatted superstructure and bright reflections on the rippled water." Need maybe mention " hybrid-energy" from context (hint says hybrid-energy) supported by description hint and context? The authoritative context only gives date/time/GPS, descriptive hint says hybrid-energy. It is acceptable to use context? User says supplied context and image; descriptive hints may be incomplete/wrong. Description hint: "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored..." That's a hint, not authoritative? It says Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by image, correct conflicts, and add important visible details. So "hybrid-energy car and passenger ferry" comes from hint; image supports ferry/car? It shows ferry with car deck? We can retain as context but maybe avoid overclaim? Since description hint is supplied context and likely true (Wightlink Victoria of Wight). We can say "passenger ferry" rather than hybrid-energy car if uncertain, but hint explicitly says it. Image shows car/passenger? There is text on hull maybe "Deck 1" etc, large hull, class? It is a ro-pax ferry. Use "Wightlink passenger ferry" safe. Could include hybrid-energy as context? Better not claim hybrid if image doesn't show. But user likely expects metadata from hint. The context only lists date/GPS; hints list description/keywords. Need create British-English catalogue metadata; can use hints.retain details supported by image. "hybrid-energy" not visible; omit or say "Wightlink" maybe visible via name? "Wightlink" is in hint not image? There is text Wightlink on hull? Actually image large hull characters appear mirrored/reversed? I see on hull center maybe "WIGHT LINK" large letters? Looking at image, along grey hull there are large dark capitals "WIGHT LINK" but reversed/mirrored? Let's parse: left-center hull has orange-ish wall with vertical slits; behind/under it large black letters maybe "WIGTLINK"? On right glass/mirror there is "VICTORIA OF WIGHT" and "PORTSMOUTH" clear but right side perhaps mirrored reflection. It likely shows both names: on hull "VICTORIA OF WIGHT" and "PORTSMOUTH". The left side of ship hull has big letters "WIGHT LINK" maybe. So Wightlink supported.
+Need 10-18 unique keywords covering relevant context and visible details. Include Adobe Stock, Any Vision? The context keyword hints include Adobe Stock, Any Vision (likely stock provider). Should we include "Adobe Stock" and "Any Vision"? Catalogue metadata maybe include source? The user says supplied context keyword hints; likely generate keywords. But "Adobe Stock" and "Any Vision" are not necessarily visible; can include if hint? They say treat capture date/time and GPS authoritative but do not claim visible; descriptive hints may be incomplete or wrong, retain supported details, correct conflicts, add important visible details. Keyword hints include Adobe Stock, Any Vision. Should these be included as keywords? They are context from catalogue maybe provider. Could include in keywords? It says keywords covering relevant context and visible details. Adobe Stock/Any Vision are catalogue sources not image content; however hint explicitly lists them. Need decide. Usually tasks in this benchmark expect to use hints but correct conflicts. Keyword hints are not authoritative context? They are given under context. We can include provider? The output should be catalogue metadata; including Adobe Stock/Any Vision is okay if supplied. But they asked unique comma-separated keywords relevant context and visible details. Adobe Stock and Any Vision are publisher/provider, maybe should include exactly? Hmm.
 
-Need keywords 10-18 unique comma-separated. Must cover context
+Need be careful with "British-English catalogue metadata". Keywords should be lower? fine. Avoid duplicates.
+
+Need final only three sections and nothing else. Ensure exactly three sections.
+
+Need not state date/time in description? Could say "At dusk" only. GPS not visible. Description not claim date.
+
+Need include "Christmas" since lights/snowflakes. Could say "At dusk on a Beaconsfield high street, cars and SUVs move along the road while pedestrians and cyclists occupy the pavements beneath suspended Christmas fairy lights, white snowflake ornaments and gold foil decorations, with glowing brick shopfronts, road signs and traffic signals forming a festive town-centre scene." That's one
 </pre>
 
 <details>
 <summary>Exact raw output</summary>
 
 ```text
-<|message_model|><|content_thinking|>The user wants British-English catalogue metadata from the image and context. Need produce exact three sections.
+<|message_model|><|content_thinking|>The user wants British-English catalogue metadata from the image and context. Need produce exact three sections. Need inspect image. We can reason here.
 
-Need analyze image content carefully. Image shows large modern passenger/car ferry moored alongside dock at night. Night port, illuminated. Visible text on hull: "VIC... ?" Actually image includes mirrored/duplicated? Let's inspect visually.
+Image shows urban high street at dusk/night, chain/snowflake lights strung across road, brick shopping parade, shops with illuminated signs (Savills, Cheltenham, WHISTLES? Spencer? etc), cars/SUVs on road, pedestrians, cyclists, traffic signs and traffic lights, lamp posts. The context says Beaconsfield, Buckinghamshire, England; capture date/time 2026-12-05 17:11:56 UTC+01:00; GPS 51.613861 N, 0.640621 W. Need not claim visible capture date/time/GPS. Title 5-10 words concrete. Description 1-2 sentences factual combining relevant context with main visible subject, setting, action, lighting, distinctive details. British spelling. Keywords 10-18 unique comma-separated.
 
-Image: night scene, large ferry docked, with white/grey hull, multiple decks with lit windows/balconies, orange/wood slatted superstructure, glass accommodation. On right side hull text "VICTORIA OF WIGHT" and "PORTSMOUTH". Dock/pier with mooring posts, gangways/jet-ski? There is a small boat lower-left with yellow fenders, left edge. Water with reflections. Helicopter? top left? Let's focus.
+Need ensure not overclaim exact town? It says context authoritative, description hint says Beaconsfield Buckinghamshire England. GPS 51.61386, -0.64062 likely Beaconsfield. We can include British town/high street. Mention dusk, Christmas lights, snowflakes across road. Avoid claiming capture date/time visible. The description can mention "at dusk" not date. Could mention "on a high street in Beaconsfield, Buckinghamshire, England" as context. British English: illuminated, decorations, pedestrians, tyres? no.
 
-The image appears to have a mirror effect / glass reflection overlay with a vertical pole on right, maybe shot through a glass façade. There is bright lamp glare upper right. Text may be mirrored/doubled. But authoritative context says Victoria of Wight moored at terminal berth in Portsmouth at night. Keyword hints include British keywords. Need generate metadata.
+Title: "Christmas-lit high street traffic at dusk in Beaconsfield" count Christmas-lit(1) high2 street3 traffic4 at5 dusk6 in7 Beaconsfield8 = 8 words. Good. British English? Christmas lit maybe hyphenated okay.
 
-Need title 5-10 words concrete British English. Something like "Victoria of Wight ferry moored at Portsmouth terminal at night". Count: Victoria(1) of2 Wight3 ferry4 moored5 at6 Portsmouth7 terminal8 at9 night10. Good.
+Description: "Cars and SUVs queue and pass along a pedestrianised high street at dusk, beneath strings of warm fairy lights and illuminated snowflake and foil-foil? Actually decorations: warm-white/gold bokeh? White snowflakes and gold foil ribbon/serpentine ornaments suspended across the road." Need be factual: image has strings of golden lights and white snowflakes across road, some foil-style gold shaped decorations. Brick shopfronts with illuminated signs, pavement pedestrians and cyclists, traffic lights and road signs. Capture date/time/GPS not visible. Mention Beaconsfield, Buckinghamshire? Yes context.
 
-Description 1-2 sentences factual. Combine context with main visible subject, setting, action, lighting, distinctive details. Need not claim capture date/time or GPS visible. Could say: "The Wightlink hybrid-energy passenger ferry Victoria of Wight is moored alongside the Portsmouth terminal berth at night, lit by warm cabin and dockside lights, with illuminated decks, slatted superstructure and bright reflections on the rippled water." Need maybe mention " hybrid-energy" from context (hint says hybrid-energy) supported by description hint and context? The authoritative context only gives date/time/GPS, descriptive hint says hybrid-energy. It is acceptable to use context? User says supplied context and image; descriptive hints may be incomplete/wrong. Description hint: "The Wightlink hybrid-energy car and passenger ferry Victoria of Wight is moored..." That's a hint, not authoritative? It says Treat any capture date/time and GPS as authoritative facts, but do not claim they are visible. Descriptive hints may be incomplete or wrong: retain details supported by image, correct conflicts, and add important visible details. So "hybrid-energy car and passenger ferry" comes from hint; image supports ferry/car? It shows ferry with car deck? We can retain as context but maybe avoid overclaim? Since description hint is supplied context and likely true (Wightlink Victoria of Wight). We can say "passenger ferry" rather than hybrid-energy car if uncertain, but hint explicitly says it. Image shows car/passenger? There is text on hull maybe "Deck 1" etc, large hull, class? It is a ro-pax ferry. Use "Wightlink passenger ferry" safe. Could include hybrid-energy as context? Better not claim hybrid if image doesn't show. But user likely expects metadata from hint. The context only lists date/GPS; hints list description/keywords. Need create British-English catalogue metadata; can use hints.retain details supported by image. "hybrid-energy" not visible; omit or say "Wightlink" maybe visible via name? "Wightlink" is in hint not image? There is text Wightlink on hull? Actually image large hull characters appear mirrored/reversed? I see on hull center maybe "WIGHT LINK" large letters? Looking at image, along grey hull there are large dark capitals "WIGHT LINK" but reversed/mirrored? Let's parse: left-center hull has orange-ish wall with vertical slits; behind/under it large black letters maybe "WIGTLINK"? On right glass/mirror there is "VICTORIA OF WIGHT" and "PORTSMOUTH" clear but right side perhaps mirrored reflection. It likely shows both names: on hull "VICTORIA OF WIGHT" and "PORTSMOUTH". The left side of ship hull has big letters "WIGHT LINK" maybe. So Wightlink supported.
+Need 10-18 unique keywords covering relevant context and visible details. Include Adobe Stock, Any Vision? The context keyword hints include Adobe Stock, Any Vision (likely stock provider). Should we include "Adobe Stock" and "Any Vision"? Catalogue metadata maybe include source? The user says supplied context keyword hints; likely generate keywords. But "Adobe Stock" and "Any Vision" are not necessarily visible; can include if hint? They say treat capture date/time and GPS authoritative but do not claim visible; descriptive hints may be incomplete or wrong, retain supported details, correct conflicts, add important visible details. Keyword hints include Adobe Stock, Any Vision. Should these be included as keywords? They are context from catalogue maybe provider. Could include in keywords? It says keywords covering relevant context and visible details. Adobe Stock/Any Vision are catalogue sources not image content; however hint explicitly lists them. Need decide. Usually tasks in this benchmark expect to use hints but correct conflicts. Keyword hints are not authoritative context? They are given under context. We can include provider? The output should be catalogue metadata; including Adobe Stock/Any Vision is okay if supplied. But they asked unique comma-separated keywords relevant context and visible details. Adobe Stock and Any Vision are publisher/provider, maybe should include exactly? Hmm.
 
-Need keywords 10-18 unique comma-separated. Must cover context
+Need be careful with "British-English catalogue metadata". Keywords should be lower? fine. Avoid duplicates.
+
+Need final only three sections and nothing else. Ensure exactly three sections.
+
+Need not state date/time in description? Could say "At dusk" only. GPS not visible. Description not claim date. 
+
+Need include "Christmas" since lights/snowflakes. Could say "At dusk on a Beaconsfield high street, cars and SUVs move along the road while pedestrians and cyclists occupy the pavements beneath suspended Christmas fairy lights, white snowflake ornaments and gold foil decorations, with glowing brick shopfronts, road signs and traffic signals forming a festive town-centre scene." That's one
 ```
 
 </details>
