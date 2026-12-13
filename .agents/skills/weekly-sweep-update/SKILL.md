@@ -82,3 +82,12 @@ Inspect these artifacts in order before writing prose:
 - Put any unrun native follow-up commands in a `<details>` block marked clearly
   as **not run**, naming whether they require the unpublished original image or
   a digest-verified stand-in preview.
+
+## 6. Markdown style
+
+The draft lives under `src/output/issues/`, so `make quality` lints it.
+Write tables with a space inside every pipe, delimiter row included
+(`| Measure | Before | Now |` over `| --- | --- | --- |`); compact rows
+such as `|---|---|` fail markdownlint MD060. Run
+`src/node_modules/.bin/markdownlint-cli2 <draft>` from the repository root
+before handing the draft over.

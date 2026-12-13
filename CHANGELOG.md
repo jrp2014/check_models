@@ -2040,6 +2040,9 @@ Notable changes to this project will be documented in this file.
 
 ### Fixed
 
+- The weekly-sweep-update skill now asks for padded Markdown tables
+  (`| --- | --- |` delimiter rows) and a markdownlint run on the draft:
+  compact `|---|---|` rows in `draft_weekly_sweep_20261211.md` failed MD060.
 - The next-Python probe checks the complete conda environment list once,
   matches names literally, and stops before creating or removing an
   environment if the listing fails.
