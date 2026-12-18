@@ -134,30 +134,25 @@ clean_directory() {
 		if [[ $DRY_RUN -eq 1 ]]; then
 			echo "  [DRY RUN] Would remove: $(basename "$egginfo")"
 		else
-			rm -rf "$egginfo"
+			rm -rf "${dir:?}/$(basename "$egginfo")"
 			echo "  ✓ Removed: $(basename "$egginfo")"
 		fi
 		cleaned=$((cleaned + 1))
 	done < <(find "$dir" -maxdepth 1 -type d -name '*.egg-info' -print0 2>/dev/null)
 	
-	# Cache directories (including linter caches)
+	# Cache directories (including linter caches). find removes them itself
+	# (-prune: a cache's own subdirectories are not visited or counted).
 	for cache in "__pycache__" ".pytest_cache" ".mypy_cache" ".ruff_cache"; do
 		local count=0
-		if [[ $DRY_RUN -eq 1 ]]; then
-			count=$(find "$dir" -type d -name "$cache" 2>/dev/null | wc -l | tr -d ' ')
-			if [[ $count -gt 0 ]]; then
+		count=$(find "$dir" -type d -name "$cache" -prune -print 2>/dev/null | wc -l | tr -d ' ')
+		if [[ $count -gt 0 ]]; then
+			if [[ $DRY_RUN -eq 1 ]]; then
 				echo "  [DRY RUN] Would remove: $count $cache directories"
-				cleaned=$((cleaned + 1))
-			fi
-		else
-			while IFS= read -r -d '' cachedir; do
-				rm -rf "$cachedir"
-				count=$((count + 1))
-			done < <(find "$dir" -type d -name "$cache" -print0 2>/dev/null)
-			if [[ $count -gt 0 ]]; then
+			else
+				find "$dir" -type d -name "$cache" -prune -exec rm -rf -- {} +
 				echo "  ✓ Removed: $count $cache directories"
-				cleaned=$((cleaned + 1))
 			fi
+			cleaned=$((cleaned + 1))
 		fi
 	done
 	
@@ -229,7 +224,7 @@ if [[ -d "$OUTPUT_DIR" ]]; then
 		if [[ $DRY_RUN -eq 1 ]]; then
 			echo "  [DRY RUN] Would remove: $(basename "$testfile")"
 		else
-			rm -rf "$testfile"
+			rm -rf "${OUTPUT_DIR:?}/$(basename "$testfile")"
 			echo "  ✓ Removed: $(basename "$testfile")"
 		fi
 		test_cleaned=$((test_cleaned + 1))

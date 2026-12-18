@@ -535,18 +535,17 @@ def load_quality_config(config_path: Path | None = None) -> None:
             return
 
         try:
-            with config_path.open("r", encoding="utf-8") as f:
-                config = yaml.safe_load(f)
-                if config is None:
-                    return
-                config_mapping = _require_str_object_mapping(
-                    config,
-                    "quality_config.yaml top-level document must be a mapping",
-                )
-                new_quality = QualityThresholds.from_config(config_mapping)
-                global QUALITY  # noqa: PLW0603 - single rebinding point for the config-loaded thresholds
-                QUALITY = new_quality
-                logger.debug("Loaded quality configuration from %s", config_path)
+            config = yaml.safe_load(_read_text_file(config_path))
+            if config is None:
+                return
+            config_mapping = _require_str_object_mapping(
+                config,
+                "quality_config.yaml top-level document must be a mapping",
+            )
+            new_quality = QualityThresholds.from_config(config_mapping)
+            global QUALITY  # noqa: PLW0603 - single rebinding point for the config-loaded thresholds
+            QUALITY = new_quality
+            logger.debug("Loaded quality configuration from %s", config_path)
         except (OSError, TypeError, ValueError, yaml.YAMLError) as e:
             logger.warning("Failed to load quality config from %s: %s", config_path, e)
 
@@ -5999,7 +5998,7 @@ def find_most_recent_file(folder: PathLike) -> Path | None:
         # Find all regular image files, excluding hidden files (starting with '.')
         regular_files = [
             f
-            for f in folder_path.iterdir()
+            for f in folder_path.iterdir()  # skylos: ignore[SKY-D215] listing the folder the user named is the point; only image files are kept.
             if f.is_file()
             and not f.name.startswith(".")
             and f.suffix.lower() in SUPPORTED_IMAGE_EXTENSIONS

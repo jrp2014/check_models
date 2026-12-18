@@ -1061,6 +1061,25 @@ class TestLoadQualityConfig:
             mod.load_quality_config(config_file)
         assert "Failed to load" in caplog.text
 
+    def test_symlinked_config_is_refused_and_defaults_kept(
+        self,
+        mod: types.ModuleType,
+        tmp_path: Path,
+        caplog: pytest.LogCaptureFixture,
+    ) -> None:
+        """A config path that is a symlink is not followed; thresholds stay unchanged."""
+        original_ratio = mod.QUALITY.repetition_ratio
+        target = tmp_path / "real.yaml"
+        target.write_text("thresholds:\n  repetition_ratio: 0.5\n", encoding="utf-8")
+        link = tmp_path / "quality_config.yaml"
+        link.symlink_to(target)
+
+        with caplog.at_level(logging.WARNING):
+            mod.load_quality_config(link)
+
+        assert "Refusing to follow symlink" in caplog.text
+        assert mod.QUALITY.repetition_ratio == original_ratio
+
     def test_non_mapping_yaml_warns(
         self,
         mod: types.ModuleType,

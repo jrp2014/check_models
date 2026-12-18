@@ -2040,6 +2040,17 @@ Notable changes to this project will be documented in this file.
 
 ### Fixed
 
+- Skylos danger gate (5.12.1 and 5.12.2 added five findings; 5.12.0 reports
+  none on the same commit). `load_quality_config` reads the config through
+  `_read_text_file`, so a symlinked, non-regular or oversized config is
+  refused with the usual "Failed to load" warning (SKY-D325).
+  `clean_builds.sh` no longer passes `find` output read in a loop to
+  `rm -rf` (SKY-D215): egg-info directories and `output/test_*` entries,
+  which are direct children, are removed as `<parent>/$(basename …)`, and
+  `find` deletes cache directories itself (`-prune -exec rm -rf`), so the
+  dry run and the real run count them the same way. Listing the `--folder`
+  directory in `find_most_recent_file` keeps a reasoned `SKY-D215` ignore:
+  the user names that folder and listing it is the point.
 - The weekly-sweep-update skill now asks for padded Markdown tables
   (`| --- | --- |` delimiter rows) and a markdownlint run on the draft:
   compact `|---|---|` rows in `draft_weekly_sweep_20261211.md` failed MD060.
