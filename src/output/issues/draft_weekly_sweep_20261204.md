@@ -1,0 +1,15 @@
+### 4 December: 42/42 checkpoints completed on a 56 MP ferry photograph
+
+Following the [request to keep one sweep overview](https://github.com/Neywa-Labs/mlx-vlm/issues/2845#issuecomment-7262775074), this is a status update, not a new bug report. All 42 checkpoints completed without a crash or OOM on mlx-vlm **0.8.3** (`d3effe6db`), MLX `f581aec46`, Transformers 5.26.0 and an Apple M5 Max (128 GB, Metal).
+
+**Same checkpoints, different task.** Last week used the public 640 × 480 cats image with no hints. This week used a local 9,984 × 5,616 ferry photograph (SHA-256 `50066338707e261bec4fa191aadec08be68b15c0b6e77c5e0b75d2225f06c00a`). We asked for a British-English title, description and keywords, supplying the vessel name, location and descriptive hints. All 42 checkpoint revisions were unchanged. Caption differences and elapsed times are **not** a like-for-like regression comparison.
+
+**Generation observations, not native confirmations:**
+
+- **llm-jp-4-vl-9b** returned 19 tokens: visible analysis/message markers and one sentence about the ship, not the requested fields. This is the symptom tracked in [#2632](https://github.com/Neywa-Labs/mlx-vlm/issues/2632); the earlier native confirmation was on another image and stack.
+- **Muse-Glimmer** echoed the prompt after a role marker. **Inkling-2-Mini** was still reasoning about keywords when it stopped. Both used the full 1,000-token allowance without delivering the final metadata. **MiniCPM-o-4.5** also reached 1,000 inside an unclosed thinking block. The problem for this task is the absent answer, not the presence of reasoning. This raw generation sweep does not test whether Inkling's [response-parser change](https://github.com/Neywa-Labs/mlx-vlm/pull/2849) correctly separates reasoning from final content.
+- **InternVL3.5-1B** and **SmolVLM2-2.2B** repeated text; the *harness* stopped them after 250 and 200 generated tokens respectively. Those are not native mlx-vlm stop decisions.
+
+**Captioning and cost.** Qwen3-VL-8B returned all three fields and described the illuminated decks, mooring posts and reflections visible in the photograph. Its answer reused 15 of 16 keywords from the hints, so this is evidence of useful *assisted* metadata, not blind identification. The sweep took 15m 12s on AC, one pass with no warm-up. About 456 s was prefill (sum of prompt tokens divided by prompt tok/s); Inkling alone received 35,605 prompt tokens. These timings describe this input, not a change in library speed.
+
+No native reproduction is recorded for this exact input and build, so there is no new bug filing from this sweep. If a native run reproduces llm-jp's markers or Muse's prompt echo, the evidence belongs in [#2632](https://github.com/Neywa-Labs/mlx-vlm/issues/2632) or [#2174](https://github.com/Neywa-Labs/mlx-vlm/issues/2174) respectively, with the checkpoint revision, exact prompt, image and effective generation settings. This run did not test an explicit thinking override or reproduce a Gemma loading failure.
