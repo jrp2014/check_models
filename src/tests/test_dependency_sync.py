@@ -257,6 +257,14 @@ def test_dependency_policy_module_tracks_pyproject_stack_floors() -> None:
     assert not any(dep.startswith("mlx-lm") for dep in runtime_deps + extras_deps)
 
 
+def test_readme_tokenizers_range_matches_extras() -> None:
+    """The optional dependency table is outside the generated install blocks."""
+    project = tomllib.loads(PYPROJECT.read_text(encoding="utf-8"))["project"]
+    extras = project["optional-dependencies"]["extras"]
+    tokenizers = next(spec for spec in extras if Requirement(spec).name == "tokenizers")
+    assert f"`{tokenizers}`" in README.read_text(encoding="utf-8")
+
+
 def _normalized_requirement_names(requirements: Iterable[str]) -> set[str]:
     return {
         re.split(r"[\[<>=!~; ]", requirement, maxsplit=1)[0].strip().lower().replace("_", "-")

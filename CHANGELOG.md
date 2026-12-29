@@ -198,6 +198,9 @@ Notable changes to this project will be documented in this file.
 
 ### Changed
 
+- The `extras` group, environment validation and README now agree on
+  `tokenizers>=0.22.0,<1.1.0`. The installed Transformers release can
+  impose a narrower range.
 - Run comparisons stream history with a per-record limit, so crossing 16 MiB
   no longer loses the throughput bands or earlier MLX build counts. Malformed
   history rows remain visible in the unread count; invalid retained comparison
