@@ -1071,7 +1071,7 @@ Optional (enable additional features):
 | Feature | Package | Source | Install Command |
 | ------- | ------- | ------ | --------------- |
 | Extended system metrics (RAM/CPU) | `psutil` | `extras` | `pip install -e "src/[extras]"` |
-| Fast tokenizer backends | `tokenizers>=0.22.0,<0.23.0` | `extras` | `pip install -e "src/[extras]"` |
+| Fast tokenizer backends | `tokenizers>=0.22.0,<1.1.0` | `extras` | `pip install -e "src/[extras]"` |
 | Tensor operations (for some models) | `einops` | `extras` | `pip install -e "src/[extras]"` |
 | Number-to-words conversion (for some models) | `num2words` | `extras` | `pip install -e "src/[extras]"` |
 | SentencePiece tokenizers | `sentencepiece!=0.1.92,>=0.1.91` | `extras` | `pip install -e "src/[extras]"` |
@@ -1113,7 +1113,7 @@ pip install "defusedxml>=0.7.1" "huggingface-hub[typing]>=1.10.1" "Jinja2>=3.1.0
 
 ### With Optional Extras
 
-The `extras` group in `pyproject.toml` pulls in `psutil`, `tokenizers`, `einops`, `num2words`, and `sentencepiece`. The tokenizer specs follow the `transformers>=5.14.0` compatibility floor:
+The `extras` group in `pyproject.toml` pulls in `psutil`, `tokenizers`, `einops`, `num2words`, and `sentencepiece`. The installed `transformers` version may further restrict the allowed `tokenizers` versions.
 
 ```bash
 pip install -e ".[extras,torch]"  # recommended for the widest optional feature/model coverage

@@ -41,7 +41,7 @@ UPSTREAM_MLX_VLM_MINIMUMS: Final[dict[str, str]] = {
 
 PROJECT_OPTIONAL_MODEL_SUPPORT_SPECS: Final[dict[str, str]] = {
     "psutil": ">=5.9.0",
-    "tokenizers": "<0.24.0,>=0.22.0",
+    "tokenizers": "<1.1.0,>=0.22.0",
     "einops": ">=0.6.0",
     "num2words": ">=0.5.0",
     "sentencepiece": "!=0.1.92,>=0.1.91",

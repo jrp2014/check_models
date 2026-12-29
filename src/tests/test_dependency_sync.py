@@ -257,6 +257,14 @@ def test_dependency_policy_module_tracks_pyproject_stack_floors() -> None:
     assert not any(dep.startswith("mlx-lm") for dep in runtime_deps + extras_deps)
 
 
+def test_readme_tokenizers_range_matches_extras() -> None:
+    """The optional dependency table is outside the generated install blocks."""
+    project = tomllib.loads(PYPROJECT.read_text(encoding="utf-8"))["project"]
+    extras = project["optional-dependencies"]["extras"]
+    tokenizers = next(spec for spec in extras if Requirement(spec).name == "tokenizers")
+    assert f"`{tokenizers}`" in README.read_text(encoding="utf-8")
+
+
 def _normalized_requirement_names(requirements: Iterable[str]) -> set[str]:
     return {
         re.split(r"[\[<>=!~; ]", requirement, maxsplit=1)[0].strip().lower().replace("_", "-")
@@ -769,21 +777,6 @@ def _clean_builds_layout(tmp_path: Path) -> tuple[Path, Path, Path]:
     return tools_dir / "clean_builds.sh", mlx, outside
 
 
-def _bash_major(path: str) -> int | None:
-    """Major version of the bash at ``path``, or None when it does not run."""
-    try:
-        completed = subprocess.run(  # noqa: S603 - a bash binary found by the caller, fixed argument
-            [path, "-c", 'printf %s "${BASH_VERSINFO[0]}"'],
-            capture_output=True,
-            text=True,
-            check=False,
-            timeout=_SCRIPT_TIMEOUT_S,
-        )
-    except OSError:
-        return None
-    return int(completed.stdout) if completed.stdout.isdigit() else None
-
-
 def _bash_interpreter(kind: str) -> str:
     """``system``: /bin/bash (3.2 on macOS). ``modern``: a bash 4 or later, else skip.
 
@@ -800,7 +793,18 @@ def _bash_interpreter(kind: str) -> str:
         "/bin/bash",
     ]
     for candidate in candidates:
-        if candidate and Path(candidate).is_file() and (_bash_major(candidate) or 0) >= 4:
+        if not candidate or not Path(candidate).is_file():
+            continue
+        try:
+            result = subprocess.run(  # noqa: S603 - bash from PATH or a standard installation
+                [candidate, "-c", "(( BASH_VERSINFO[0] >= 4 ))"],
+                capture_output=True,
+                check=False,
+                timeout=_SCRIPT_TIMEOUT_S,
+            )
+        except OSError:
+            continue
+        if result.returncode == 0:
             return candidate
     pytest.skip("no bash 4 or later installed")
 
@@ -827,7 +831,10 @@ def test_clean_builds_removes_only_build_litter_and_never_follows_a_link(
     before = sorted(str(path.relative_to(tmp_path)) for path in tmp_path.rglob("*"))
 
     result = _run_bash_script(
-        f'"{interpreter}" "{script}"' + (" --dry-run" if dry_run else ""),
+        'exec "$0" "$@"',
+        interpreter,
+        str(script),
+        *(["--dry-run"] if dry_run else []),
         env={"PATH": f"{fake_bin}:/usr/bin:/bin"},
     )
 
@@ -2146,14 +2153,10 @@ def _run_probe_python_next(
     )
 
     mlx_repo = tmp_path / "mlx"
-    git = ["git", "-C", str(mlx_repo), "-c", "user.name=probe", "-c", "user.email=probe@test"]
-    subprocess.run(  # noqa: S603 - fixed git command on a test-created directory
-        ["git", "init", "-q", str(mlx_repo)],  # noqa: S607 - git from PATH, as the probe uses it
-        check=True,
-    )
+    _git(tmp_path, "init", "-q", str(mlx_repo))
     safe_io.write_text_no_follow(mlx_repo / "setup.py", "# placeholder\n")
-    subprocess.run([*git, "add", "setup.py"], check=True)  # noqa: S603 - fixed git command on a test repo
-    subprocess.run([*git, "commit", "-q", "-m", "init"], check=True)  # noqa: S603 - fixed git command on a test repo
+    _git(mlx_repo, "add", "setup.py")
+    _git(mlx_repo, "commit", "-q", "-m", "init")
 
     scratch = tmp_path / "scratch"
     scratch.mkdir()
@@ -4658,6 +4661,7 @@ def _git(cwd: Path, *args: str) -> str:
         capture_output=True,
         text=True,
         check=True,
+        timeout=_SCRIPT_TIMEOUT_S,
     ).stdout
 
 
@@ -5460,16 +5464,8 @@ def test_update_script_failure_reports_the_steps_already_completed() -> None:
 
 def _git_commit(repo: Path, message: str) -> str:
     """Make an empty commit in ``repo``; return its full revision."""
-    git = ["git", "-C", str(repo), "-c", "user.name=t", "-c", "user.email=t@example.com"]
-    subprocess.run(  # noqa: S603 - fixed git command on a test-created repository
-        [*git, "commit", "-q", "--allow-empty", "-m", message], check=True
-    )
-    return subprocess.run(  # noqa: S603 - fixed git command on a test-created repository
-        ["git", "-C", str(repo), "rev-parse", "HEAD"],  # noqa: S607 - git from PATH, as update.sh
-        capture_output=True,
-        text=True,
-        check=True,
-    ).stdout.strip()
+    _git(repo, "commit", "-q", "--allow-empty", "-m", message)
+    return _git(repo, "rev-parse", "HEAD").strip()
 
 
 def _run_update_change_report(tmp_path: Path, before: str, after: str) -> str:
