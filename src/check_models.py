@@ -598,9 +598,16 @@ def _probe_import_runtime(
     """
     if os.environ.get(IMPORT_PROBE_SKIP_ENV) == "1":
         return None
+    if import_target == "mlx.core":
+        probe_code = "import mlx.core"
+    elif import_target == "mlx_vlm":
+        probe_code = "import mlx_vlm"
+    else:
+        msg = f"Unsupported import probe: {import_target}"
+        raise ValueError(msg)
     try:
-        probe_result = subprocess.run(  # noqa: S603 - fixed interpreter + fixed probe command
-            [sys.executable, "-c", f"import {import_target}"],
+        probe_result = subprocess.run(  # noqa: S603 - current interpreter and fixed import statements
+            [sys.executable, "-c", probe_code],
             capture_output=True,
             text=True,
             encoding="utf-8",

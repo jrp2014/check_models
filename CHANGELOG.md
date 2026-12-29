@@ -2043,6 +2043,10 @@ Notable changes to this project will be documented in this file.
 
 ### Fixed
 
+- The MLX import probes now run only two fixed Python statements. The Bash
+  and Git test helpers select their executables locally and pass paths as
+  separate arguments. This resolves five Skylos 5.14.0 SKY-D212 findings
+  without suppressing the rule.
 - Skylos danger gate (5.12.1 and 5.12.2 added five findings; 5.12.0 reports
   none on the same commit). `load_quality_config` reads the config through
   `_read_text_file`, so a symlinked, non-regular or oversized config is

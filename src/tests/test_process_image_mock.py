@@ -1816,6 +1816,15 @@ class TestIsolatedExecution:
 class TestImportProbe:
     """The subprocess import probe shields the parent from crashes, not from slowness."""
 
+    def test_rejects_unknown_target_before_spawning(self, monkeypatch: pytest.MonkeyPatch) -> None:
+        """Only the two supported runtime modules have import probes."""
+        monkeypatch.delenv(check_models.IMPORT_PROBE_SKIP_ENV, raising=False)
+        with patch.object(check_models.subprocess, "run") as run:
+            run.return_value = subprocess.CompletedProcess(args=[], returncode=0)
+            with pytest.raises(ValueError, match="Unsupported import probe"):
+                check_models._probe_import_runtime(import_target="other", error_prefix="X")
+            run.assert_not_called()
+
     def test_timed_out_probe_is_inconclusive(
         self, caplog: pytest.LogCaptureFixture, monkeypatch: pytest.MonkeyPatch
     ) -> None:
